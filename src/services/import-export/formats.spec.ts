@@ -36,9 +36,9 @@ describe("fromJSON", () => {
 
   it("refuses a file without a usable schema version", () => {
     for (const version of [undefined, 0, 1.5, "1"]) {
-      expect(() => fromJSON(JSON.stringify({ version }))).toThrow(/Not a Voltius export bundle/);
+      expect(() => fromJSON(JSON.stringify({ version }))).toThrow(/Not an Introitus export bundle/);
     }
-    expect(() => fromJSON(JSON.stringify([{ version: 1 }]))).toThrow(/Not a Voltius export bundle/);
+    expect(() => fromJSON(JSON.stringify([{ version: 1 }]))).toThrow(/Not an Introitus export bundle/);
   });
 });
 

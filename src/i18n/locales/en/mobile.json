@@ -114,7 +114,7 @@
       "upgradeTeamsPlain": "Upgrade to Teams",
       "manageBilling": "Manage billing",
       "viewAllPlans": "View all plans",
-      "signInToSync": "Sign in to Voltius",
+      "signInToSync": "Sign in to Introitus",
       "signOutConfirm": "Sign out? Your encrypted vault is removed from this device and re-synced when you sign back in.",
       "signOut": "Sign out"
     },

@@ -252,12 +252,12 @@
       "selectAll": "Vybrat vše",
       "selectNone": "Zrušit výběr",
       "error": {
-        "unsupportedCatalog": "Formát tohoto katalogu úryvků není v této verzi aplikace Voltius podporován. Zkuste aplikaci aktualizovat."
+        "unsupportedCatalog": "Formát tohoto katalogu úryvků není v této verzi aplikace Introitus podporován. Zkuste aplikaci aktualizovat."
       }
     },
     "deepLinkInstall": {
       "title": "Nainstalovat tyto úryvky?",
-      "body": "Tento odkaz instaluje úryvky z komunitního katalogu Voltius. Úryvky jsou příkazy shellu, které se při použití spouštějí na vašich hostech.",
+      "body": "Tento odkaz instaluje úryvky z komunitního katalogu Introitus. Úryvky jsou příkazy shellu, které se při použití spouštějí na vašich hostech.",
       "summary": "{{name}} od {{author}} — úryvků: {{count}}",
       "unknownAuthor": "neznámého autora",
       "destination": "Budou přidány do trezoru „{{vault}}“.",
@@ -308,7 +308,7 @@
         "noPassword": "{{targets}}: není uložené heslo pro sudo.",
         "atPrompt": "{{targets}}: neběží žádný příkaz, takže se nic neptá na heslo."
       },
-      "unknown": "{{targets}}: integrace shellu je vypnutá, takže Voltius nepozná, jestli se sudo ptá. Odešlete jen tehdy, když se ptá.",
+      "unknown": "{{targets}}: integrace shellu je vypnutá, takže Introitus nepozná, jestli se sudo ptá. Odešlete jen tehdy, když se ptá.",
       "sendAnyway": "Přesto odeslat",
       "mixed": "„{{name}}“ se nespustil: {{variable}} funguje jen jako celý snippet spuštěný z terminálu."
     }

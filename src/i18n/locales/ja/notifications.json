@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "組織が Voltius で {{team}} を使用しています",
+        "invite": "組織が Introitus で {{team}} を使用しています",
         "signIn": "サインイン",
         "pending": {
           "approval": "{{team}} の管理者がリクエストを承認するのを待っています",
@@ -102,8 +102,8 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "~/.ssh/config にホストが {{count}} 台見つかりました。Voltius にインポートしますか？ インポート後は自由に編集できます。",
-      "message_other": "~/.ssh/config にホストが {{count}} 台見つかりました。Voltius にインポートしますか？ インポート後は自由に編集できます。",
+      "message_one": "~/.ssh/config にホストが {{count}} 台見つかりました。Introitus にインポートしますか？ インポート後は自由に編集できます。",
+      "message_other": "~/.ssh/config にホストが {{count}} 台見つかりました。Introitus にインポートしますか？ インポート後は自由に編集できます。",
       "import": "インポート…",
       "skip": "インポートしない"
     },
@@ -140,11 +140,11 @@
       "failed": {
         "download": "{{host}} 用の tmux をダウンロードできませんでした",
         "checksum": "{{host}} 用の tmux のダウンロードがチェックサムと一致しなかったため、削除しました",
-        "noSha256": "このホストには sha256sum も shasum もないため、Voltius はダウンロードを検証できません。",
+        "noSha256": "このホストには sha256sum も shasum もないため、Introitus はダウンロードを検証できません。",
         "version": "このホストの ~/.voltius/bin から tmux を実行できませんでした（ホームフォルダーが noexec でマウントされていませんか？）",
-        "unsupported": "{{host}} には対応していません: Voltius が tmux をインストールできるのは Linux の x86_64 と arm64 のみです",
+        "unsupported": "{{host}} には対応していません: Introitus が tmux をインストールできるのは Linux の x86_64 と arm64 のみです",
         "inside": "コンテナーの中ではなく、{{host}} 自体のセッションから tmux をインストールしてください",
-        "newer": "{{host}} には Voltius がインストールしたより新しい tmux がすでにあります",
+        "newer": "{{host}} には Introitus がインストールしたより新しい tmux がすでにあります",
         "other": "{{host}} に tmux をインストールできませんでした"
       }
     }

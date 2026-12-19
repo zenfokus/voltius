@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="src-tauri/icons/128x128.png" alt="Voltius Logo" width="96" />
+  <img src="src-tauri/icons/128x128.png" alt="Introitus Logo" width="96" />
   <br/>
-  <h1>Voltius</h1>
+  <h1>Introitus</h1>
   
   <p><strong>A local-first SSH/SFTP/RDP/VNC client with E2EE sync, plugins, and no account required — a modern alternative to Termius.</strong></p>
   

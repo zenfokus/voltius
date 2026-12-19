@@ -7,7 +7,7 @@
       "sqlitePath": "Файл базы данных",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "Обзор…",
-      "urlInvalid": "Voltius не может прочитать этот URL подключения. Используйте postgres://, mysql://, mariadb://, sqlserver:// или sqlite:.",
+      "urlInvalid": "Introitus не может прочитать этот URL подключения. Используйте postgres://, mysql://, mariadb://, sqlserver:// или sqlite:.",
       "urlNamedInstance": "Именованные экземпляры SQL Server слушают динамический порт: добавьте порт экземпляра в URL.",
       "pgpassImport": "Импортировать из .pgpass",
       "pgpassDesktopOnly": "Чтение .pgpass работает только в настольном приложении.",
@@ -38,11 +38,11 @@
       "caInvalid": "Это не сертификат PEM: он должен начинаться с -----BEGIN CERTIFICATE-----.",
       "caNeedsVerify": "Используется только при проверке сертификата.",
       "clientCertificate": "Клиентский сертификат",
-      "clientHint": "Для серверов, которые просят Voltius подтвердить, кто он. Сертификат сохраняется вместе с хостом, а приватный ключ — в хранилище, как пароль.",
+      "clientHint": "Для серверов, которые просят Introitus подтвердить, кто он. Сертификат сохраняется вместе с хостом, а приватный ключ — в хранилище, как пароль.",
       "clientCertField": "Сертификат",
       "clientKey": "Приватный ключ",
       "clientKeyInvalid": "Это не незашифрованный приватный ключ PEM: он должен начинаться с -----BEGIN PRIVATE KEY----- (или RSA / EC PRIVATE KEY).",
-      "clientCertUnsupported": "{{engine}} не принимает клиентские сертификаты в Voltius.",
+      "clientCertUnsupported": "{{engine}} не принимает клиентские сертификаты в Introitus.",
       "clientCertNeedsTls": "Используется только при включённом TLS.",
       "sectionSafety": "Безопасность",
       "environmentLabel": "Окружение",
@@ -53,7 +53,7 @@
         "production": "Продакшн"
       },
       "readOnly": "Только чтение",
-      "readOnlyHint": "Блокирует изменения из Voltius. Гарантию даёт только учётная запись базы данных с доступом только на чтение.",
+      "readOnlyHint": "Блокирует изменения из Introitus. Гарантию даёт только учётная запись базы данных с доступом только на чтение.",
       "test": "Проверить",
       "testTitle": "Подключиться с этими настройками и закрыть соединение",
       "testSucceeded": "Подключено к {{name}}.",
@@ -1002,7 +1002,7 @@
         },
         "own": {
           "monitor": "Монитор",
-          "workspace": "Voltius",
+          "workspace": "Introitus",
           "workspaceTip": "Подключение этого окна ({{database}})"
         },
         "column": {
@@ -1358,7 +1358,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite не может внести это изменение на месте: таблицу нужно перестроить вручную, поэтому SQL для неё не создаётся",
-        "sqliteRebuildLoses": "При перестройке этой таблицы SQLite будет потеряно: {{features}}. Voltius пока не умеет это переносить. Внесите это изменение через SQL.",
+        "sqliteRebuildLoses": "При перестройке этой таблицы SQLite будет потеряно: {{features}}. Introitus пока не умеет это переносить. Внесите это изменение через SQL.",
         "generatedColumn": "Изменения вычисляемых столбцов и столбцов identity не попадают в скрипт: внесите их вручную",
         "unnamedConstraint": "Безымянное ограничение нельзя удалить по имени: SQL для него не создаётся",
         "indexNotRebuilt": "Индекс {{name}} использует {{method}} и не пересоздаётся скриптом",
@@ -1551,7 +1551,7 @@
         "transaction": "Сначала зафиксируйте или откатите открытую транзакцию.",
         "identitySqlite": "SQLite сам нумерует столбец, только если это INTEGER PRIMARY KEY",
         "identityMssql": "SQL Server не может добавить или убрать IDENTITY у существующего столбца",
-        "notEditable": "Voltius пока не умеет это изменять; оно остаётся как есть.",
+        "notEditable": "Introitus пока не умеет это изменять; оно остаётся как есть.",
         "commentSqlite": "В SQLite нет комментариев",
         "onePrimaryKey": "У таблицы уже есть первичный ключ",
         "pickTableFirst": "Сначала выберите таблицу, на которую ссылается ключ",

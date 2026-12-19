@@ -7,7 +7,7 @@
       "sqlitePath": "Arquivo do banco de dados",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "Procurar…",
-      "urlInvalid": "O Voltius não consegue ler esta URL de conexão. Use postgres://, mysql://, mariadb://, sqlserver:// ou sqlite:.",
+      "urlInvalid": "O Introitus não consegue ler esta URL de conexão. Use postgres://, mysql://, mariadb://, sqlserver:// ou sqlite:.",
       "urlNamedInstance": "Instâncias nomeadas do SQL Server escutam em uma porta dinâmica: adicione a porta da instância à URL.",
       "pgpassImport": "Importar do .pgpass",
       "pgpassDesktopOnly": "A leitura do .pgpass só funciona no app para desktop.",
@@ -38,11 +38,11 @@
       "caInvalid": "Não é um certificado PEM: ele deve começar com -----BEGIN CERTIFICATE-----.",
       "caNeedsVerify": "Usado apenas quando o certificado é verificado.",
       "clientCertificate": "Certificado de cliente",
-      "clientHint": "Para servidores que pedem ao Voltius que prove quem é. O certificado é salvo com o host; a chave privada é salva no cofre como uma senha.",
+      "clientHint": "Para servidores que pedem ao Introitus que prove quem é. O certificado é salvo com o host; a chave privada é salva no cofre como uma senha.",
       "clientCertField": "Certificado",
       "clientKey": "Chave privada",
       "clientKeyInvalid": "Não é uma chave privada PEM sem criptografia: ela deve começar com -----BEGIN PRIVATE KEY----- (ou RSA / EC PRIVATE KEY).",
-      "clientCertUnsupported": "O {{engine}} não aceita certificados de cliente no Voltius.",
+      "clientCertUnsupported": "O {{engine}} não aceita certificados de cliente no Introitus.",
       "clientCertNeedsTls": "Usado apenas com o TLS ativado.",
       "sectionSafety": "Segurança",
       "environmentLabel": "Ambiente",
@@ -53,7 +53,7 @@
         "production": "Produção"
       },
       "readOnly": "Somente leitura",
-      "readOnlyHint": "Bloqueia alterações feitas pelo Voltius. Só uma conta de banco de dados somente leitura garante isso.",
+      "readOnlyHint": "Bloqueia alterações feitas pelo Introitus. Só uma conta de banco de dados somente leitura garante isso.",
       "test": "Testar",
       "testTitle": "Abrir uma conexão com estas configurações e depois fechá-la",
       "testSucceeded": "Conectado a {{name}}.",
@@ -944,7 +944,7 @@
         },
         "own": {
           "monitor": "Monitor",
-          "workspace": "Voltius",
+          "workspace": "Introitus",
           "workspaceTip": "Conexão desta janela ({{database}})"
         },
         "column": {
@@ -1298,7 +1298,7 @@
       },
       "note": {
         "sqliteRebuild": "O SQLite não consegue fazer essa alteração no lugar: a tabela precisa ser reconstruída manualmente, então nenhum SQL é gerado para ela",
-        "sqliteRebuildLoses": "Reconstruir esta tabela SQLite perderia {{features}}, que o Voltius ainda não consegue preservar. Faça essa alteração em SQL.",
+        "sqliteRebuildLoses": "Reconstruir esta tabela SQLite perderia {{features}}, que o Introitus ainda não consegue preservar. Faça essa alteração em SQL.",
         "generatedColumn": "Alterações em colunas geradas e de identidade não entram no script: faça-as manualmente",
         "unnamedConstraint": "Uma restrição sem nome não pode ser removida pelo nome: nenhum SQL é gerado para ela",
         "indexNotRebuilt": "O índice {{name}} usa {{method}} e não é recriado pelo SQL",
@@ -1479,7 +1479,7 @@
         "transaction": "Confirme ou reverta a transação aberta primeiro.",
         "identitySqlite": "O SQLite só numera uma coluna sozinho quando ela é uma INTEGER PRIMARY KEY",
         "identityMssql": "O SQL Server não pode adicionar nem remover a identidade de uma coluna existente",
-        "notEditable": "O Voltius ainda não consegue editar isto; fica como está.",
+        "notEditable": "O Introitus ainda não consegue editar isto; fica como está.",
         "commentSqlite": "O SQLite não tem comentários",
         "onePrimaryKey": "A tabela já tem uma chave primária",
         "pickTableFirst": "Escolha a tabela referenciada primeiro",

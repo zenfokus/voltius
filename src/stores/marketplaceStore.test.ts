@@ -169,7 +169,7 @@ function resetSources() {
 
 const FIRST_PARTY_SOURCE_FIXTURE = {
   id: "voltius",
-  name: "Voltius Marketplace",
+  name: "Introitus Marketplace",
   url: "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins.json",
   enabled: true,
   deletable: false,

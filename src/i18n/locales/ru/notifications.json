@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Ваша организация использует {{team}} в Voltius",
+        "invite": "Ваша организация использует {{team}} в Introitus",
         "signIn": "Войти",
         "pending": {
           "approval": "Ожидание, пока администратор {{team}} одобрит ваш запрос",
@@ -102,10 +102,10 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "В ~/.ssh/config найден {{count}} хост. Импортировать его в Voltius? Потом его можно свободно изменять.",
-      "message_few": "В ~/.ssh/config найдено {{count}} хоста. Импортировать их в Voltius? Потом их можно свободно изменять.",
-      "message_many": "В ~/.ssh/config найдено {{count}} хостов. Импортировать их в Voltius? Потом их можно свободно изменять.",
-      "message_other": "В ~/.ssh/config найдено {{count}} хостов. Импортировать их в Voltius? Потом их можно свободно изменять.",
+      "message_one": "В ~/.ssh/config найден {{count}} хост. Импортировать его в Introitus? Потом его можно свободно изменять.",
+      "message_few": "В ~/.ssh/config найдено {{count}} хоста. Импортировать их в Introitus? Потом их можно свободно изменять.",
+      "message_many": "В ~/.ssh/config найдено {{count}} хостов. Импортировать их в Introitus? Потом их можно свободно изменять.",
+      "message_other": "В ~/.ssh/config найдено {{count}} хостов. Импортировать их в Introitus? Потом их можно свободно изменять.",
       "import": "Импортировать…",
       "skip": "Не импортировать"
     },
@@ -148,11 +148,11 @@
       "failed": {
         "download": "Не удалось загрузить tmux для {{host}}",
         "checksum": "Загруженный для {{host}} tmux не совпал с контрольной суммой и был удалён",
-        "noSha256": "На этом хосте нет ни sha256sum, ни shasum, поэтому Voltius не может проверить загруженный файл.",
+        "noSha256": "На этом хосте нет ни sha256sum, ни shasum, поэтому Introitus не может проверить загруженный файл.",
         "version": "Не удалось запустить tmux из ~/.voltius/bin на этом хосте (домашняя папка смонтирована с noexec?)",
-        "unsupported": "{{host}} не поддерживается: Voltius устанавливает tmux только на Linux x86_64 и arm64",
+        "unsupported": "{{host}} не поддерживается: Introitus устанавливает tmux только на Linux x86_64 и arm64",
         "inside": "Установите tmux из сессии на самом {{host}}, а не внутри контейнера",
-        "newer": "На {{host}} уже есть более новый tmux от Voltius",
+        "newer": "На {{host}} уже есть более новый tmux от Introitus",
         "other": "Не удалось установить tmux на {{host}}"
       }
     }

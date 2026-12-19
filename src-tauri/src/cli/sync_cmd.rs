@@ -50,7 +50,7 @@ fn status(dir: &Path, out: &mut Output) -> Result<(), CliError> {
         .and_then(|m| m.sync.clone())
         .and_then(|v| serde_json::from_value::<SyncReport>(v).ok())
         .ok_or_else(|| {
-            CliError::Refused("No sync result yet. Open Voltius and let it sync once.".into())
+            CliError::Refused("No sync result yet. Open Introitus and let it sync once.".into())
         })?;
     let as_of = mirror.map(|m| m.written_at).unwrap_or_default();
     if out.json {

@@ -144,7 +144,7 @@
       "terminalOutputCopied": "Terminal output copied",
       "databaseTool": "Database: {{tool}}",
       "vaultHistory": "Vault History",
-      "vaultHistoryNeedsCloud": "Vault history needs a Voltius Cloud account",
+      "vaultHistoryNeedsCloud": "Vault history needs an Introitus Cloud account",
       "recentlyDeleted": "Recently deleted"
     },
     "dialogLabel": "Command palette",

@@ -7,7 +7,7 @@
       "sqlitePath": "資料庫檔案",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "瀏覽……",
-      "urlInvalid": "這不是 Voltius 可讀取的連線 URL。請使用 postgres://、mysql://、mariadb://、sqlserver:// 或 sqlite:。",
+      "urlInvalid": "這不是 Introitus 可讀取的連線 URL。請使用 postgres://、mysql://、mariadb://、sqlserver:// 或 sqlite:。",
       "urlNamedInstance": "SQL Server 具名執行個體會監聽動態連接埠：請在 URL 中加入該執行個體的連接埠。",
       "pgpassImport": "從 .pgpass 匯入",
       "pgpassDesktopOnly": "僅桌面應用程式支援讀取 .pgpass。",
@@ -38,11 +38,11 @@
       "caInvalid": "不是有效的 PEM 憑證：開頭必須為 -----BEGIN CERTIFICATE-----。",
       "caNeedsVerify": "僅在啟用憑證驗證時使用。",
       "clientCertificate": "用戶端憑證",
-      "clientHint": "供要求驗證 Voltius 身分的伺服器使用。憑證會與主機一併儲存，私鑰則會像密碼一樣儲存在保險庫中。",
+      "clientHint": "供要求驗證 Introitus 身分的伺服器使用。憑證會與主機一併儲存，私鑰則會像密碼一樣儲存在保險庫中。",
       "clientCertField": "憑證",
       "clientKey": "私鑰",
       "clientKeyInvalid": "不是未加密的 PEM 私鑰：開頭必須為 -----BEGIN PRIVATE KEY-----（或 RSA / EC PRIVATE KEY）。",
-      "clientCertUnsupported": "Voltius 中的 {{engine}} 不支援用戶端憑證。",
+      "clientCertUnsupported": "Introitus 中的 {{engine}} 不支援用戶端憑證。",
       "clientCertNeedsTls": "僅在開啟 TLS 時使用。",
       "sectionSafety": "安全性",
       "environmentLabel": "環境",
@@ -53,7 +53,7 @@
         "production": "正式"
       },
       "readOnly": "唯讀",
-      "readOnlyHint": "封鎖從 Voltius 發出的變更。唯有使用唯讀資料庫帳號才能提供完整保障。",
+      "readOnlyHint": "封鎖從 Introitus 發出的變更。唯有使用唯讀資料庫帳號才能提供完整保障。",
       "test": "測試",
       "testTitle": "使用這些設定開啟連線，然後關閉連線",
       "testSucceeded": "已連線至 {{name}}。",
@@ -828,7 +828,7 @@
         },
         "own": {
           "monitor": "監視器",
-          "workspace": "Voltius",
+          "workspace": "Introitus",
           "workspaceTip": "此視窗連線至 {{database}} 的連線"
         },
         "column": {
@@ -1178,7 +1178,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite 無法就地執行此變更：需手動重建資料表，因此未產生對應 SQL",
-        "sqliteRebuildLoses": "重建此 SQLite 資料表將會遺失 Voltius 尚未支援保留的 {{features}}。請改用 SQL 手動變更。",
+        "sqliteRebuildLoses": "重建此 SQLite 資料表將會遺失 Introitus 尚未支援保留的 {{features}}。請改用 SQL 手動變更。",
         "generatedColumn": "不支援產生欄與識別欄的變更指令碼：請手動修改",
         "unnamedConstraint": "未命名的條件約束無法依名稱卸除：未產生對應 SQL",
         "indexNotRebuilt": "索引 {{name}} 使用 {{method}}，SQL 不會重建此索引",
@@ -1335,7 +1335,7 @@
         "transaction": "請先提交或回復進行中的交易。",
         "identitySqlite": "SQLite 僅在欄為 INTEGER PRIMARY KEY 時才會自動編號",
         "identityMssql": "SQL Server 無法對現有欄新增或移除識別屬性",
-        "notEditable": "Voltius 尚未支援編輯此項目，將維持原樣。",
+        "notEditable": "Introitus 尚未支援編輯此項目，將維持原樣。",
         "commentSqlite": "SQLite 不支援註解",
         "onePrimaryKey": "此資料表已設有主鍵",
         "pickTableFirst": "請先選擇參照的資料表",

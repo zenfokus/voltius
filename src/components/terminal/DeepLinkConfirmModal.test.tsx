@@ -309,8 +309,8 @@ test("a snippet-install link naming an entry the catalogue does not list cannot 
 });
 
 test("a plugin-install sheet names the plugin, its catalogue and its permissions before installing", async () => {
-  marketplaceSources = [{ id: "voltius", name: "Voltius Marketplace", enabled: true }];
-  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Voltius", version: "1.2.0", sourceId: "voltius" }];
+  marketplaceSources = [{ id: "voltius", name: "Introitus Marketplace", enabled: true }];
+  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Introitus", version: "1.2.0", sourceId: "voltius" }];
   useDeepLinkStore.setState({ prompt: { route: "plugin-install", pluginId: "docker", sourceId: "voltius" } });
   render(<DeepLinkConfirmModal />);
   await waitFor(() => expect(screen.getByText("settings.plugins.deepLinkInstall.summary")).toBeTruthy());
@@ -327,8 +327,8 @@ test("a plugin-install sheet names the plugin, its catalogue and its permissions
 });
 
 test("a plugin-install link naming a source this device does not have installs nothing", async () => {
-  marketplaceSources = [{ id: "voltius", name: "Voltius Marketplace", enabled: true }];
-  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Voltius", version: "1.2.0", sourceId: "voltius" }];
+  marketplaceSources = [{ id: "voltius", name: "Introitus Marketplace", enabled: true }];
+  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Introitus", version: "1.2.0", sourceId: "voltius" }];
   useDeepLinkStore.setState({ prompt: { route: "plugin-install", pluginId: "docker", sourceId: "someone-elses" } });
   render(<DeepLinkConfirmModal />);
   await waitFor(() => expect(screen.getByText("settings.plugins.deepLinkInstall.failed")).toBeTruthy());
@@ -339,8 +339,8 @@ test("a plugin-install link naming a source this device does not have installs n
 });
 
 async function acceptPluginInstall() {
-  marketplaceSources = [{ id: "voltius", name: "Voltius Marketplace", enabled: true }];
-  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Voltius", version: "1.2.0", sourceId: "voltius" }];
+  marketplaceSources = [{ id: "voltius", name: "Introitus Marketplace", enabled: true }];
+  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Introitus", version: "1.2.0", sourceId: "voltius" }];
   useDeepLinkStore.setState({ prompt: { route: "plugin-install", pluginId: "docker", sourceId: "voltius" } });
   render(<DeepLinkConfirmModal />);
   await waitFor(() => expect(acceptButton("settings.plugins.deepLinkInstall.action").disabled).toBe(false));
@@ -367,8 +367,8 @@ test("any other plugin-install failure falls back to the deep-link message", asy
 });
 
 test("a plugin-install link naming a disabled source installs nothing", async () => {
-  marketplaceSources = [{ id: "voltius", name: "Voltius Marketplace", enabled: false }];
-  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Voltius", version: "1.2.0", sourceId: "voltius" }];
+  marketplaceSources = [{ id: "voltius", name: "Introitus Marketplace", enabled: false }];
+  marketplaceCatalog = [{ id: "docker", name: "Docker", author: "Introitus", version: "1.2.0", sourceId: "voltius" }];
   useDeepLinkStore.setState({ prompt: { route: "plugin-install", pluginId: "docker", sourceId: "voltius" } });
   render(<DeepLinkConfirmModal />);
   await waitFor(() => expect(screen.getByText("settings.plugins.deepLinkInstall.failed")).toBeTruthy());

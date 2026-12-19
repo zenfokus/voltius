@@ -112,7 +112,7 @@
     "convert": {
       "title": "Partager « {{vault}} » avec d'autres personnes ?",
       "body": "Ceci transforme votre coffre-fort privé en coffre-fort d'équipe. Tout ce qu'il contient déjà y est transféré, et devient donc visible par les personnes que vous ajoutez.",
-      "offlineWarning": "Ne s'ouvre que si Voltius joint le serveur de synchronisation — pas d'accès hors ligne.",
+      "offlineWarning": "Ne s'ouvre que si Introitus joint le serveur de synchronisation — pas d'accès hors ligne.",
       "keyCustody": "Chaque personne ajoutée reçoit une copie de la clé. La retirer plus tard ne la reprend pas.",
       "change": "Il n'y a pas de retour possible au statut privé.",
       "cancel": "Annuler",
@@ -251,7 +251,7 @@
       "copyInviteLink": "Copier le lien d'invitation",
       "revoke": "Révoquer l'invitation",
       "remove": "Retirer du coffre-fort",
-      "inviteLinkCopied": "Lien d'invitation copié — il ouvre leur invitation dans Voltius."
+      "inviteLinkCopied": "Lien d'invitation copié — il ouvre leur invitation dans Introitus."
     },
     "cta": {
       "signInTitle": "Connectez-vous pour utiliser les fonctionnalités d'équipe",
@@ -330,7 +330,7 @@
     },
     "enrollment": {
       "title": "Enrôlement d'appareils",
-      "explainer": "Un jeton unique pour toute l'entreprise, pour déployer Voltius avec Ansible ou un MDM. Les personnes qui l'utilisent demandent à rejoindre {{team}}.",
+      "explainer": "Un jeton unique pour toute l'entreprise, pour déployer Introitus avec Ansible ou un MDM. Les personnes qui l'utilisent demandent à rejoindre {{team}}.",
       "domainsLabel": "Domaines e-mail autorisés",
       "domainPlaceholder": "Ajouter un domaine",
       "removeDomain": "Retirer {{domain}}",
@@ -397,7 +397,7 @@
         "forbidden": "Vous n'avez pas l'autorisation de gérer l'enrôlement d'appareils."
       },
       "copyLink": "Copier le lien",
-      "copyLinkTitle": "Copier un lien qui ouvre Voltius sur cette inscription"
+      "copyLinkTitle": "Copier un lien qui ouvre Introitus sur cette inscription"
     },
     "leaveTeam": "Quitter l'équipe",
     "offboarding": {
@@ -432,7 +432,7 @@
       "maxLabel": "Verrouiller au plus tard après",
       "forceVault": "Imposer « Verrouiller le coffre »",
       "forceVaultDesc": "Les membres ne peuvent pas choisir « Verrouiller l'écran » : le verrouillage retire toujours la clé du coffre de la mémoire.",
-      "immediateVaultWarning": "Avec « Immédiatement » et « Verrouiller le coffre », les sessions ouvertes des membres se ferment chaque fois qu'ils quittent Voltius, même un instant.",
+      "immediateVaultWarning": "Avec « Immédiatement » et « Verrouiller le coffre », les sessions ouvertes des membres se ferment chaque fois qu'ils quittent Introitus, même un instant.",
       "appliesToAll": "S'applique à tous les membres, vous compris.",
       "requireTpm": "Exiger le TPM pour Windows Hello",
       "requireTpmDesc": "Les membres sous Windows ne peuvent déverrouiller le coffre avec Windows Hello que si la clé Windows Hello est détenue par le TPM de l'appareil. Les autres plateformes ne sont pas concernées.",
@@ -523,7 +523,7 @@
     },
     "devicePolicy": {
       "title": "Règle des appareils",
-      "empty": "Verrouillez des réglages sur le Voltius de chaque membre. Même format que policy.json.",
+      "empty": "Verrouillez des réglages sur le Introitus de chaque membre. Même format que policy.json.",
       "locked_one": "{{count}} verrouillé",
       "locked_many": "{{count}} verrouillés",
       "locked_other": "{{count}} verrouillés",
@@ -540,7 +540,7 @@
       "export": "Exporter",
       "clear": "Effacer",
       "lapsed": "L'import d'une règle nécessite l'offre Business.",
-      "olderVersions": "Les anciennes versions de Voltius n'appliquent que les réglages de verrouillage.",
+      "olderVersions": "Les anciennes versions de Introitus n'appliquent que les réglages de verrouillage.",
       "loadFailed": "Impossible de charger la règle des appareils.",
       "rangeMin": "min {{value}}",
       "rangeMax": "max {{value}}",
@@ -550,12 +550,12 @@
       "fixErrors_many": "Corrigez {{count}} erreurs dans le fichier et importez-le à nouveau. Les avertissements n'empêchent pas l'enregistrement.",
       "fixErrors_other": "Corrigez {{count}} erreurs dans le fichier et importez-le à nouveau. Les avertissements n'empêchent pas l'enregistrement.",
       "warningsOnly": "Les avertissements n'empêchent pas l'enregistrement.",
-      "replaces": "L'enregistrement remplace la règle d'équipe sur le Voltius de chaque membre.",
+      "replaces": "L'enregistrement remplace la règle d'équipe sur le Introitus de chaque membre.",
       "save": "Enregistrer la règle",
       "saving": "Enregistrement de la règle d'équipe…",
       "saved": "Règle d'équipe enregistrée",
       "clearTitle": "Effacer la règle d'équipe ?",
-      "clearMessage": "Le Voltius de chaque membre revient à ses propres réglages. Cela supprime aussi les limites de verrouillage ci-dessus.",
+      "clearMessage": "Le Introitus de chaque membre revient à ses propres réglages. Cela supprime aussi les limites de verrouillage ci-dessus.",
       "clearConfirm": "Effacer la règle",
       "clearing": "Effacement de la règle d'équipe…",
       "cleared": "Règle d'équipe effacée",
@@ -565,9 +565,9 @@
         "unknownKey": "est inconnu de cette version ; des versions plus récentes peuvent l'utiliser",
         "type": "a une valeur que ce réglage n'accepte pas",
         "range": "a une plage que ce réglage n'accepte pas",
-        "newerVersion": "Ce fichier nécessite une version plus récente de Voltius",
+        "newerVersion": "Ce fichier nécessite une version plus récente de Introitus",
         "file": "Ce fichier n'est pas un policy.json valide",
-        "plainTimeout": "ne s'applique qu'aux versions récentes de Voltius. Les anciennes exigent un maximum : {{example}}"
+        "plainTimeout": "ne s'applique qu'aux versions récentes de Introitus. Les anciennes exigent un maximum : {{example}}"
       }
     },
     "joinRequests": {

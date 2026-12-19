@@ -237,7 +237,7 @@
     "myDevices": {
       "title": "マイデバイス",
       "fileAccessOff": "このデバイスではファイルアクセスがオフです",
-      "needsAccount": "デバイス間のファイルアクセスには、Voltius アカウントが必要です。",
+      "needsAccount": "デバイス間のファイルアクセスには、Introitus アカウントが必要です。",
       "offlineSeen": "オフライン · 最終確認 {{ago}}",
       "offline": "オフライン",
       "routeChip": "{{route}} · {{ms}} ms",

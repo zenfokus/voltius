@@ -17,7 +17,7 @@
     "bind-address-unavailable": "此计算机没有地址 {{address}}",
     "remote-forward-denied": "服务器拒绝了远程转发——该端口可能已在服务器上被占用，或不允许转发",
     "ssh-legacy-algorithms-required": "服务器只提供默认关闭的旧算法（{{offered}}）。请为此主机开启“传统算法”以连接。",
-    "ssh-no-common-algorithm": "服务器只提供 Voltius 不支持的算法：{{offered}}。",
+    "ssh-no-common-algorithm": "服务器只提供 Introitus 不支持的算法：{{offered}}。",
     "ssh-key-rejected": "公钥认证被拒绝",
     "ssh-key-certificate-mismatch": "公钥认证被拒绝——密钥的证书属于另一个密钥或无法读取",
     "ssh-key-certificate-expired": "公钥认证被拒绝——密钥的证书已于 {{expired}} 过期",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "没有可用的认证方式——服务器仅接受：{{methods}}",
     "ssh-netbird-sso-required": "此节点要求通过 NetBird SSH 登录。",
     "ssh-netbird-settings-invalid": "此主机的 NetBird 设置不完整。请在其 NetBird SSH 设置中填写 HTTPS 签发机构、公共客户端 ID 和 SHA256 主机密钥指纹。",
-    "ssh-netbird-endpoint-origin": "身份提供商的设备端点或令牌端点不在签发机构的 HTTPS 来源上，因此 Voltius 不会通过它登录。无法使用 Google 等提供商。",
+    "ssh-netbird-endpoint-origin": "身份提供商的设备端点或令牌端点不在签发机构的 HTTPS 来源上，因此 Introitus 不会通过它登录。无法使用 Google 等提供商。",
     "ssh-netbird-provider-unreachable": "无法连接身份提供商。请检查网络连接和签发机构网址。",
     "ssh-netbird-provider-error": "身份提供商返回了意外的响应。请稍后重试。",
     "ssh-netbird-device-flow-declined": "身份提供商拒绝了此客户端 ID 的设备登录。请让管理员启用设备授权（device authorization grant）。",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} 关闭了连接。如果它是 RD 网关，请在主机的“RD 网关”字段中填写它，并将其后面的计算机作为主机。",
     "pair": {
       "ended": {
-        "accountDevice": "另一台设备已登录 Voltius 账号。请改在这里用同一账号登录。",
+        "accountDevice": "另一台设备已登录 Introitus 账号。请改在这里用同一账号登录。",
         "bothGrouped": "两台设备都已与其他设备配对。请在其中一台上退出该组，然后重新配对。",
         "alreadyPaired": "这两台设备已经配对。",
         "timedOut": "配对超时。",

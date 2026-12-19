@@ -43,7 +43,7 @@ import SyncSheet from "./SyncSheet";
 import { useLanSyncStore } from "@/stores/lanSyncStore";
 
 const view = (over: Partial<SyncProviderView>): SyncProviderView => ({
-  id: "voltius", label: "Voltius Sync", icon: "lucide:cloud", availability: "active",
+  id: "voltius", label: "Introitus Sync", icon: "lucide:cloud", availability: "active",
   state: { ...NOT_CONFIGURED_SYNC_STATE, status: "success", configured: true },
   syncNow: vi.fn(async () => {}), action: null, pauseToggle: { kind: "pause" }, ...over,
 });

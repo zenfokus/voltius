@@ -17,7 +17,7 @@
     "bind-address-unavailable": "此電腦沒有位址 {{address}}",
     "remote-forward-denied": "伺服器拒絕遠端轉送，該連接埠可能已遭到使用或不允許轉送",
     "ssh-legacy-algorithms-required": "伺服器僅提供預設停用的較舊演算法（{{offered}}）。請為此主機啟用「舊版演算法」以進行連線。",
-    "ssh-no-common-algorithm": "伺服器僅提供 Voltius 不支援的演算法：{{offered}}。",
+    "ssh-no-common-algorithm": "伺服器僅提供 Introitus 不支援的演算法：{{offered}}。",
     "ssh-key-rejected": "公鑰驗證遭拒",
     "ssh-key-certificate-mismatch": "公鑰驗證遭拒：金鑰的憑證屬於另一組金鑰或無法讀取",
     "ssh-key-certificate-expired": "公鑰驗證遭拒：金鑰的憑證已於 {{expired}} 過期",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "沒有可用的驗證方式，伺服器僅接受：{{methods}}",
     "ssh-netbird-sso-required": "此對等節點需要 NetBird SSH 登入。",
     "ssh-netbird-settings-invalid": "此主機的 NetBird 設定不完整。請在其 NetBird SSH 設定中輸入 HTTPS 核發者、公開用戶端 ID 與 SHA256 主機金鑰指紋。",
-    "ssh-netbird-endpoint-origin": "身分提供者的裝置或權杖端點不在核發者 HTTPS 來源網域內，因此 Voltius 不會經由它登入。不支援 Google 等提供者。",
+    "ssh-netbird-endpoint-origin": "身分提供者的裝置或權杖端點不在核發者 HTTPS 來源網域內，因此 Introitus 不會經由它登入。不支援 Google 等提供者。",
     "ssh-netbird-provider-unreachable": "無法連線至身分提供者，請檢查網路連線與核發者網址。",
     "ssh-netbird-provider-error": "身分提供者傳回非預期的回應，請稍後再試。",
     "ssh-netbird-device-flow-declined": "身分提供者拒絕了此用戶端 ID 的裝置登入。請聯絡管理員允許裝置授權許可。",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} 關閉了連線。如果它是 RD 閘道，請在主機的「RD 閘道」欄位填入它，並將其後方的電腦作為主機。",
     "pair": {
       "ended": {
-        "accountDevice": "另一臺裝置已登入 Voltius 帳號，請改在此處使用相同帳號登入。",
+        "accountDevice": "另一臺裝置已登入 Introitus 帳號，請改在此處使用相同帳號登入。",
         "bothGrouped": "兩臺裝置都已與其他裝置配對。請在其中一臺上退出群組，然後再重新配對。",
         "alreadyPaired": "這些裝置已配對。",
         "timedOut": "配對逾時。",

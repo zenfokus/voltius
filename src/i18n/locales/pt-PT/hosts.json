@@ -51,7 +51,7 @@
       "inUseByOverflow_other": "Em uso por {{name}} + {{count}} outros",
       "inUseByOverflow_many": "Em uso por {{name}} + {{count}} outros",
       "filesSuffix": "ficheiros",
-      "knockProtected": "Protegido por batida de porta. Sondado apenas após o Voltius bater.",
+      "knockProtected": "Protegido por batida de porta. Sondado apenas após o Introitus bater.",
       "knockWindowOpen": "Janela de batida aberta",
       "knockProtectedShort": "protegido-por-batida"
     },

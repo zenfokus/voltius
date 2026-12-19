@@ -1,4 +1,4 @@
-# Contributing to Voltius
+# Contributing to Introitus
 
 Contributions are welcome — bug fixes, features, and improvements of all sizes.
 

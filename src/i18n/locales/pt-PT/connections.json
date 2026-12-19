@@ -83,7 +83,7 @@
         "none": "Sem tmux nem screen: as sessões terminam ao desligar.",
         "installing": "A instalar o tmux {{version}} em ~/.voltius/bin… {{step}}",
         "installingBare": "A instalar o tmux em ~/.voltius/bin… {{step}}",
-        "voltius": "tmux {{version}} · cópia do Voltius em ~/.voltius/bin. Aplica-se a novas sessões.",
+        "voltius": "tmux {{version}} · cópia do Introitus em ~/.voltius/bin. Aplica-se a novas sessões.",
         "system": "tmux {{version}} instalado no anfitrião. Suporte completo.",
         "unsupported": "Este anfitrião não é suportado (apenas Linux x86_64 ou arm64).",
         "connectFirst": "Ligue-se primeiro a este anfitrião",
@@ -91,7 +91,7 @@
         "installPin": "Instalar tmux {{version}}",
         "remove": "Remover",
         "removeTitle": "Remover o tmux?",
-        "removeMessage": "Remover o tmux do Voltius deste anfitrião? Todos os que iniciam sessão com esta conta perdem-no para novas sessões. As sessões em curso continuam."
+        "removeMessage": "Remover o tmux do Introitus deste anfitrião? Todos os que iniciam sessão com esta conta perdem-no para novas sessões. As sessões em curso continuam."
       },
       "inheritPersist": "Herdar ({{state}})",
       "inheritShellIntegration": "Herdar ({{state}})",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "Para um computador acessível apenas através de um Gateway de Ambiente de Trabalho Remoto, por exemplo gateway.corp.example.com (porta 443, salvo se acrescentar :porta). Deixe vazio para ligar diretamente.",
       "rdpGatewaySignIn": "Início de sessão no gateway",
       "rdpGatewaySameAsHost": "Igual a este anfitrião",
-      "rdpGatewayRouteOff": "Os anfitriões de salto, o proxy e o port knocking não se aplicam: o Voltius liga-se diretamente ao Gateway RD.",
+      "rdpGatewayRouteOff": "Os anfitriões de salto, o proxy e o port knocking não se aplicam: o Introitus liga-se diretamente ao Gateway RD.",
       "anonymousLogin": "Login anônimo",
       "keychainIdentity": "Identidade do Keychain",
       "passphrase": "Frase de acesso",
@@ -269,7 +269,7 @@
       "enable": "Bater antes de conectar",
       "hint": "Enviado deste dispositivo, através do proxy deste host, antes de toda conexão SSH, SFTP e de encaminhamento de porta.",
       "unavailableViaCommand": "Indisponível enquanto este host se liga através de um comando de proxy.",
-      "viaBastion": "Este host se conecta através de {{name}}, então o Voltius bate em {{name} usando as configurações de batida daquele host.",
+      "viaBastion": "Este host se conecta através de {{name}}, então o Introitus bate em {{name} usando as configurações de batida daquele host.",
       "sequence": "Sequência",
       "reorderHint": "Segure e arraste para reordenar · Enviado nesta ordem",
       "port": "Porta",
@@ -288,7 +288,7 @@
         "udp-system": "Falha nas batidas UDP se o proxy do sistema estiver em uso.",
         "proxy-command": "Batidas em portas não podem passar por um comando de proxy. Desative o port knocking ou escolha outro proxy para este host."
       },
-      "serverTooOld": "Este servidor Voltius é muito antigo para armazenar sequências de batida para hosts do cofre da equipe. Peça ao seu administrador para atualizar o servidor para usar port knocking aqui.",
+      "serverTooOld": "Este servidor Introitus é muito antigo para armazenar sequências de batida para hosts do cofre da equipe. Peça ao seu administrador para atualizar o servidor para usar port knocking aqui.",
       "sequenceUnavailable": "A sequência de batida para este host não está disponível neste dispositivo.",
       "sequenceInvalid": "A sequência de batida deste host é inválida. Corrija-a nas configurações de Port Knocking do host."
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "Iniciar sessão com NetBird",
-      "hint": "Para pares NetBird que exigem um JWT. Utilize as definições fornecidas pelo administrador do NetBird. O Voltius abre o início de sessão por dispositivo do seu fornecedor de identidade e envia o token apenas a um par cuja chave de anfitrião SSH corresponda à impressão digital.",
+      "hint": "Para pares NetBird que exigem um JWT. Utilize as definições fornecidas pelo administrador do NetBird. O Introitus abre o início de sessão por dispositivo do seu fornecedor de identidade e envia o token apenas a um par cuja chave de anfitrião SSH corresponda à impressão digital.",
       "issuer": "Emissor OIDC (HTTPS)",
       "clientId": "ID do cliente público",
       "fingerprint": "Chave de anfitrião SSH do par (SHA256)",
@@ -328,9 +328,9 @@
       "invalid": "Isto não é um segredo TOTP: utilize a chave Base32 ou a ligação otpauth://.",
       "currentCode": "Código atual:",
       "autofill": "Preencher códigos automaticamente",
-      "autofillHint": "O Voltius responde sozinho ao código de verificação do servidor. O seu cofre passa a guardar os dois fatores.",
+      "autofillHint": "O Introitus responde sozinho ao código de verificação do servidor. O seu cofre passa a guardar os dois fatores.",
       "autofillNeedsSecret": "Introduza um segredo TOTP válido acima para ativar.",
-      "teamDisabled": "Os segredos TOTP ficam em cofres pessoais. Quando o servidor pedir, o Voltius pede-lhe o código."
+      "teamDisabled": "Os segredos TOTP ficam em cofres pessoais. Quando o servidor pedir, o Introitus pede-lhe o código."
     },
     "sudo": {
       "password": "Palavra-passe do sudo",
@@ -338,7 +338,7 @@
       "hint": "Escrita num terminal apenas quando executa um snippet que contém só <code>{{variable}}</code>.",
       "teamDisabled": "As palavras-passe do sudo ficam em cofres pessoais. Num anfitrião de equipa, escreva-a você mesmo.",
       "useLogin": "Utilizar a palavra-passe de início de sessão para o sudo",
-      "useLoginHint": "Envia a palavra-passe com que o Voltius inicia sessão."
+      "useLoginHint": "Envia a palavra-passe com que o Introitus inicia sessão."
     }
   }
 }

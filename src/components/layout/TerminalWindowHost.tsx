@@ -22,7 +22,7 @@ const SecondaryWindow = memo(function SecondaryWindow({ scope }: { scope: Window
   const locked = useAppLockStore((s) => s.kind !== null);
   const title = useSessionStore((s) => s.sessions.find((session) => session.id === s.activeSessionId));
   useEffect(() => {
-    scope.document.title = !locked && title ? `${sessionLabel(title)} — Voltius` : "Voltius";
+    scope.document.title = !locked && title ? `${sessionLabel(title)} — Introitus` : "Introitus";
   }, [scope, title, locked]);
   useEffect(() => {
     const activity = () => window.dispatchEvent(new Event("voltius:terminal-window-activity"));

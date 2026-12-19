@@ -346,13 +346,13 @@
           "desc": "Kasanızı açılışta parola sormadan açar. Bu açıkken parola bu cihazın sistem anahtar zincirinde saklanır; Linux ve Windows'ta sizin hesabınızla çalışan diğer programlar onu oradan okuyabilir. Her açılışta yazmak için kapatın.",
           "enableTitle": "Ana parolanızı hatırlayın",
           "enableBody": "Ana parolanızı bu cihazın sistem anahtar zincirinde saklamak için girin.",
-          "systemAuthNeedsIt": "Bu cihazda \"Ana parolayı hatırla\" gerekir. Bu olmadan Voltius ana parolanızı açılışta ve kasa kilitlendikten sonra sorar; sistem kimlik doğrulamasıyla yalnızca kilit ekranı açılır.",
+          "systemAuthNeedsIt": "Bu cihazda \"Ana parolayı hatırla\" gerekir. Bu olmadan Introitus ana parolanızı açılışta ve kasa kilitlendikten sonra sorar; sistem kimlik doğrulamasıyla yalnızca kilit ekranı açılır.",
           "removeFailed": "Kayıtlı ana parola sistem anahtar zincirinden kaldırılamadı.",
           "storeFailed": "Ana parola sistem anahtar zincirine kaydedilemedi."
         },
         "title": "Oturum Güvenliği",
         "autoLockLabel": "Hareketsizlikten sonra otomatik kilitle",
-        "autoLockDesc": "Voltius'u bu kadar hareketsizlikten sonra ya da uygulamadan ayrıldığınız anda kilitler.",
+        "autoLockDesc": "Introitus'u bu kadar hareketsizlikten sonra ya da uygulamadan ayrıldığınız anda kilitler.",
         "timeout": {
           "never": "Hiçbir zaman",
           "5min": "5 dakika",
@@ -365,18 +365,18 @@
           "immediately": "Hemen"
         },
         "needsSystemAuth": "Ana parolası olmayan bir hesabı kilitlemek için sistem kimlik doğrulamasını açın.",
-        "immediateVaultWarning": "Kasayı kilitle seçiliyken Voltius'tan kısa süre ayrılmak bile açık oturumlarınızı kapatır. Ekranı kilitle onları çalışır tutar.",
+        "immediateVaultWarning": "Kasayı kilitle seçiliyken Introitus'tan kısa süre ayrılmak bile açık oturumlarınızı kapatır. Ekranı kilitle onları çalışır tutar.",
         "policy": {
           "timeout": "{{teams}} ilkesi: en fazla {{duration}}.",
-          "timeoutImmediately": "{{teams}} ilkesi: Voltius'tan çıkınca hemen kilitle.",
+          "timeoutImmediately": "{{teams}} ilkesi: Introitus'tan çıkınca hemen kilitle.",
           "vault": "{{teams}} ilkesi: \"Kasayı kilitle\" zorunlu."
         },
         "lockAction": {
           "label": "Kilitlerken",
           "vault": "Kasayı kilitle (oturumları kapat)",
           "screen": "Ekranı kilitle (oturumlar çalışmaya devam eder)",
-          "vaultDesc": "Kasa anahtarını bellekten siler. Açık oturumlar kapanır ve Voltius yeniden yüklenir.",
-          "screenDesc": "Oturumlar, port yönlendirmeleri ve aktarımlar çalışırken Voltius'u gizler."
+          "vaultDesc": "Kasa anahtarını bellekten siler. Açık oturumlar kapanır ve Introitus yeniden yüklenir.",
+          "screenDesc": "Oturumlar, port yönlendirmeleri ve aktarımlar çalışırken Introitus'u gizler."
         },
         "systemAuth": {
           "toggle": "Sistem kimlik doğrulamasıyla kilidi aç",
@@ -391,7 +391,7 @@
           "keyProtection": {
             "hardware": "Bu cihazın TPM'ine bağlı.",
             "software": "Windows Hello'ya bağlı. Bu cihazda kullanılabilir bir TPM yok, bu yüzden Windows anahtarı yazılımda tutuyor.",
-            "unknown": "Windows Hello'ya bağlı. Voltius, anahtarı TPM'in tutup tutmadığını denetleyemedi."
+            "unknown": "Windows Hello'ya bağlı. Introitus, anahtarı TPM'in tutup tutmadığını denetleyemedi."
           },
           "bindNow": "Şimdi bağla",
           "tpmRequired": "Ekibiniz TPM destekli bir Windows Hello anahtarı gerektiriyor; bu cihazın anahtarı yazılımda tutuluyor.",
@@ -466,7 +466,7 @@
         "errorSamePassword": "Yeni parola mevcut paroladan farklı olmalıdır",
         "successMsg": "Parola başarıyla değiştirildi.",
         "successNote": "Oturumunuz hâlâ açık. Kasa kayıtlarınız değişmedi.",
-        "deviceUnlockDropped": "{{method}} artık bu cihazda Voltius'un kilidini açamıyor: yeni parola kaydedilemedi. Yeniden açmak için bir kez ana parolanızla kilidi açın.",
+        "deviceUnlockDropped": "{{method}} artık bu cihazda Introitus'un kilidini açamıyor: yeni parola kaydedilemedi. Yeniden açmak için bir kez ana parolanızla kilidi açın.",
         "done": "Tamam",
         "changing": "Değiştiriliyor…",
         "changeBtn": "Parolayı değiştir"
@@ -515,7 +515,7 @@
         "subOff": "Yeni bir cihazda oturum açarken kod veya geçiş anahtarı iste",
         "subOn": "Açık. Yeni bir cihazda oturum açarken ikinci bir adım istenir",
         "intro": "Ana parolanızdan sonra, yeni bir cihazda oturum açarken ikinci bir adım istenir. Birini seçin; diğerini sonra ekleyebilirsiniz.",
-        "introDevices": "Bunu açmak diğer cihazlarınızdaki oturumları kapatır. Yeniden oturum açmaları için güncel bir Voltius sürümü gerekir.",
+        "introDevices": "Bunu açmak diğer cihazlarınızdaki oturumları kapatır. Yeniden oturum açmaları için güncel bir Introitus sürümü gerekir.",
         "continue": "Devam",
         "scan": "Bunu kimlik doğrulama uygulamanızla tarayın veya aşağıdaki anahtarı uygulamaya yazın.",
         "qrLabel": "Kimlik doğrulama uygulamanız için QR kodu",
@@ -543,7 +543,7 @@
         "passkey": "Geçiş anahtarı",
         "passkeys": "Geçiş anahtarları",
         "passkeySub": "Tarayıcınız üzerinden parmak izi, yüz veya güvenlik anahtarı",
-        "passkeyIntro": "Voltius, geçiş anahtarını oluşturmak için tarayıcınızı açar, sonra sizi buraya geri getirir.",
+        "passkeyIntro": "Introitus, geçiş anahtarını oluşturmak için tarayıcınızı açar, sonra sizi buraya geri getirir.",
         "passkeyName": "Ad, örneğin Dizüstü",
         "passkeyCreate": "Tarayıcıda devam et",
         "passkeyAdd": "Geçiş anahtarı ekle",
@@ -563,7 +563,7 @@
       },
       "lockVault": {
         "label": "Şimdi kilitle",
-        "sub": "Voltius'u yukarıda seçilen eylemle kilitler"
+        "sub": "Introitus'u yukarıda seçilen eylemle kilitler"
       },
       "signOut": {
         "label": "Bulut hesabında oturumu kapat",
@@ -636,7 +636,7 @@
           "mdm": "Yönetilen yapılandırma (MDM)",
           "auditLogs": "Yerel denetim günlükleri",
           "cloudSync": "Cihazlarınız hiç aynı anda çevrimiçi olmasa bile bulut eşitleme",
-          "cloudBackup": "Voltius Cloud'da şifreli yedek",
+          "cloudBackup": "Introitus Cloud'da şifreli yedek",
           "crossDeviceSessions": "Cihazlar arası oturumlar",
           "unlimitedVaults": "Sınırsız özel kasa",
           "terminalSharing_one": "Terminal paylaşımı: 1 oturum, 1 konuk",
@@ -670,7 +670,7 @@
       }
     },
     "sync": {
-      "voltiusCloud": "Voltius Cloud",
+      "voltiusCloud": "Introitus Cloud",
       "local": {
         "pairSub": "Hesap olmadan ağınızdaki başka bir cihazla eşitleyin.",
         "title": "Yerel eşitleme",
@@ -699,7 +699,7 @@
       },
       "notConnected": {
         "title": "Oturum açılmadı",
-        "sub": "Voltius Cloud, cihazlarınız aynı anda çevrimiçi olmasa bile onları eşitlenmiş tutar ve şifreli bir yedek saklar. Ücretsiz bir hesapla cihazlarınız otomatik olarak eşlenir.",
+        "sub": "Introitus Cloud, cihazlarınız aynı anda çevrimiçi olmasa bile onları eşitlenmiş tutar ve şifreli bir yedek saklar. Ücretsiz bir hesapla cihazlarınız otomatik olarak eşlenir.",
         "signIn": "Oturum aç"
       },
       "providersTitle": "Eşitleme eklentileri",
@@ -795,9 +795,9 @@
           "unreadable": "Kopyası bozuk ve okunamıyor"
         },
         "hint": {
-          "unavailable": "Genellikle geçicidir. Voltius sonraki eşitlemede yeniden dener.",
-          "undecryptable": "O cihaz hâlâ eski bir kasa anahtarı kullanıyor olabilir. Yeni bir kopya yüklemesi için o cihazda Voltius'u açın ya da artık kullanmıyorsanız buradan kaldırın.",
-          "unreadable": "Yeni bir kopya yüklemesi için o cihazda Voltius'u açın ya da artık kullanmıyorsanız buradan kaldırın."
+          "unavailable": "Genellikle geçicidir. Introitus sonraki eşitlemede yeniden dener.",
+          "undecryptable": "O cihaz hâlâ eski bir kasa anahtarı kullanıyor olabilir. Yeni bir kopya yüklemesi için o cihazda Introitus'u açın ya da artık kullanmıyorsanız buradan kaldırın.",
+          "unreadable": "Yeni bir kopya yüklemesi için o cihazda Introitus'u açın ya da artık kullanmıyorsanız buradan kaldırın."
         },
         "changed": "Değişti: {{time}}",
         "lastSynced": "Okundu: {{time}}",
@@ -894,10 +894,10 @@
       }
     },
     "diagnostics": {
-      "intro": "Voltius ile sorun mu yaşıyorsunuz? Bir rapor oluşturup geliştiriciye gönderin — yeniden üretilmesi zor hataların bulunmasına yardımcı olur.",
+      "intro": "Introitus ile sorun mu yaşıyorsunuz? Bir rapor oluşturup geliştiriciye gönderin — yeniden üretilmesi zor hataların bulunmasına yardımcı olur.",
       "troubleshootingTitle": "Sorun Giderme",
       "verboseLabel": "Ayrıntılı günlük kaydı (bu oturum)",
-      "verboseSub": "Sorunların tanılanmasına yardımcı olmak için ek ayrıntıları kaydeder. Voltius'u yeniden başlattığınızda normale döner.",
+      "verboseSub": "Sorunların tanılanmasına yardımcı olmak için ek ayrıntıları kaydeder. Introitus'u yeniden başlattığınızda normale döner.",
       "verboseHint": "Ayrıntılı günlük kaydı açık. Sorunu yakalamak için:\n1. Sorunu şimdi yeniden oluşturun\n2. Buraya dönüp hata raporu oluşturun",
       "reportTitle": "Hata raporu",
       "createButton": "Hata raporu oluştur",
@@ -905,7 +905,7 @@
       "createdButton": "Rapor kaydedildi",
       "reportSub": "Uygulama günlüklerini ve sistem bilgilerini içerir. Parolalarınızı, anahtarlarınızı veya terminal içeriğinizi asla içermez.",
       "whatsIncluded": "Neler dâhil?",
-      "includedBody": "Dâhil edilenler:\n• Uygulama günlükleri (Voltius'un yaptığı işlemler; hassas değerler çıkarılmıştır)\n• Uygulama sürümü, işletim sistemi ve etkin eklentiler\nDâhil edilmeyenler:\n• Parolalar, kasa içeriği veya özel anahtarlar\n• Terminal çıktısı veya yazdığınız herhangi bir şey\nRapor bilgisayarınıza kaydedilir. Hiçbir şey otomatik olarak gönderilmez — nerede paylaşacağınızı siz seçersiniz.",
+      "includedBody": "Dâhil edilenler:\n• Uygulama günlükleri (Introitus'un yaptığı işlemler; hassas değerler çıkarılmıştır)\n• Uygulama sürümü, işletim sistemi ve etkin eklentiler\nDâhil edilmeyenler:\n• Parolalar, kasa içeriği veya özel anahtarlar\n• Terminal çıktısı veya yazdığınız herhangi bir şey\nRapor bilgisayarınıza kaydedilir. Hiçbir şey otomatik olarak gönderilmez — nerede paylaşacağınızı siz seçersiniz.",
       "toastSaved": "Rapor kaydedildi — {{name}}",
       "toastError": "Rapor oluşturulamadı: {{reason}}",
       "toastGenericError": "Bir sorun oluştu."
@@ -913,8 +913,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "Yalnızca masaüstü: MCP istemcileri Voltius'a bilgisayarınızdaki yerel bir soket üzerinden bağlanır.",
-        "sub": "Yerel MCP istemcilerinin (Claude Code gibi) özel bir soket üzerinden kasanızdaki tüm sunucularda ve bu bilgisayarda komut çalıştırmasına; dosya okumasına, yazmasına ve silmesine; kayıtlı bağlantıları, anahtarları ve kimlikleri oluşturmasına, değiştirmesine veya silmesine; kayıtlı kod parçacıklarınızı bu sunucularda çalıştırmasına; SSH sunucu anahtarlarını yetkilendirmesine; yazdığınız komutları okumasına; dosya aktarımlarınızı görmesine, iptal etmesine veya yeniden denemesine; kayıtlı sunucularınızdan hangilerine erişilebildiğini görmesine; terminal sekmelerinizi ve bölmelerinizi yeniden düzenlemesine; ekibinizin üyeliklerini ve davetlerini yönetmesine; terminal oturumlarınızı ekibinizle paylaşmasına veya kontrollerini devretmesine; bu uygulamadaki tüm ayarları okuyup değiştirmesine ve aboneliğinizi okumasına izin verir. Onay Voltius'ta değil, ilgili istemcide verilir. Varsayılan olarak kapalıdır. Ayrıca eklenti kurabilir, güncelleyebilir ve kaldırabilir; kayıtlı nesnelerinizi dışa veya içe aktarabilir.",
+        "desktopOnly": "Yalnızca masaüstü: MCP istemcileri Introitus'a bilgisayarınızdaki yerel bir soket üzerinden bağlanır.",
+        "sub": "Yerel MCP istemcilerinin (Claude Code gibi) özel bir soket üzerinden kasanızdaki tüm sunucularda ve bu bilgisayarda komut çalıştırmasına; dosya okumasına, yazmasına ve silmesine; kayıtlı bağlantıları, anahtarları ve kimlikleri oluşturmasına, değiştirmesine veya silmesine; kayıtlı kod parçacıklarınızı bu sunucularda çalıştırmasına; SSH sunucu anahtarlarını yetkilendirmesine; yazdığınız komutları okumasına; dosya aktarımlarınızı görmesine, iptal etmesine veya yeniden denemesine; kayıtlı sunucularınızdan hangilerine erişilebildiğini görmesine; terminal sekmelerinizi ve bölmelerinizi yeniden düzenlemesine; ekibinizin üyeliklerini ve davetlerini yönetmesine; terminal oturumlarınızı ekibinizle paylaşmasına veya kontrollerini devretmesine; bu uygulamadaki tüm ayarları okuyup değiştirmesine ve aboneliğinizi okumasına izin verir. Onay Introitus'ta değil, ilgili istemcide verilir. Varsayılan olarak kapalıdır. Ayrıca eklenti kurabilir, güncelleyebilir ve kaldırabilir; kayıtlı nesnelerinizi dışa veya içe aktarabilir.",
         "running": "Çalışıyor",
         "quickSetup": {
           "title": "Hızlı kurulum",
@@ -934,7 +934,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "Voltius'u Claude Code'a kaydetmek için bunu bir kez çalıştırın. İstemcinin bağlanabilmesi için yukarıdaki sunucu etkin olmalıdır.",
+            "claudeCode": "Introitus'u Claude Code'a kaydetmek için bunu bir kez çalıştırın. İstemcinin bağlanabilmesi için yukarıdaki sunucu etkin olmalıdır.",
             "mcpServers": "Bu bloğu claude_desktop_config.json (Claude Desktop) veya .cursor/mcp.json (Cursor, Cline, Windsurf) dosyasına ekleyin. İstemcinin bağlanabilmesi için yukarıdaki sunucu etkin olmalıdır.",
             "vscode": "Bu bloğu .vscode/mcp.json dosyasına ekleyin. VS Code \"mcpServers\" değil \"servers\" kullanır — Cursor biçimindeki bir bloğu buraya yapıştırırsanız hiçbir şey yüklenmez ve hata da gösterilmez.",
             "opencode": "Bu bloğu opencode.json (proje) veya ~/.config/opencode/opencode.json (genel) dosyasına ekleyin."
@@ -976,8 +976,8 @@
           "apply": "Uygula",
           "later": "Sonra",
           "applyFailed": "{{count}} girdi uygulanamadı. Listede kalıyorlar.",
-          "removed": "{{manager}} içinden kaldırıldı. Bağlantı kaldırılsın mı? Voltius'taki kopya kalır.",
-          "conflict": "Voltius'ta da değişti",
+          "removed": "{{manager}} içinden kaldırıldı. Bağlantı kaldırılsın mı? Introitus'taki kopya kalır.",
+          "conflict": "Introitus'ta da değişti",
           "fields": {
             "username": "Kullanıcı adı",
             "password": "Parola",
@@ -996,7 +996,7 @@
         "pluginInstallReview": "Eklenti kurulmadan önce gösterilen onay ekranını kapatır. Hassas bir izin isteyen eklenti yine de bu izni gösterir.",
         "sessionTimeout": "Otomatik kilidi kapatır veya uzatır.",
         "lockAction": "Kilitlemeyi, kasa anahtarını bellekte tutan ekran kilidine çevirir.",
-        "systemAuthUnlock": "Voltius'un cihaz girişiyle açılmasına izin verir; kilitliyken kasa anahtarı sistem anahtarlığında kalır."
+        "systemAuthUnlock": "Introitus'un cihaz girişiyle açılmasına izin verir; kilitliyken kasa anahtarı sistem anahtarlığında kalır."
       }
     },
     "about": {
@@ -1016,7 +1016,7 @@
       },
       "autoDownload": {
         "title": "Güncellemeleri otomatik indir",
-        "desc": "Yeni sürümleri arka planda indirir. Voltius her durumda güncellemeleri denetler."
+        "desc": "Yeni sürümleri arka planda indirir. Introitus her durumda güncellemeleri denetler."
       },
       "whatsNew": {
         "title": "Güncellemelerden sonra yenilikleri göster",
@@ -1035,7 +1035,7 @@
     "devices": {
       "fileAccess": {
         "title": "Dosya erişimi",
-        "enable": { "title": "Cihazlarımın bu bilgisayardaki dosyaları açmasına izin ver", "desc": "Diğer Voltius cihazlarınız aşağıdaki klasörlere SFTP üzerinden göz atabilir. Varsayılan olarak kapalı." },
+        "enable": { "title": "Cihazlarımın bu bilgisayardaki dosyaları açmasına izin ver", "desc": "Diğer Introitus cihazlarınız aşağıdaki klasörlere SFTP üzerinden göz atabilir. Varsayılan olarak kapalı." },
         "folders": "Paylaşılan klasörler",
         "addFolder": "Klasör ekle",
         "noFolders": "Cihazlarınızla paylaşmak için bir klasör ekleyin.",
@@ -1109,9 +1109,9 @@
     "hosts": {
       "sshLinks": {
         "title": "ssh:// bağlantıları",
-        "toggle": "ssh:// bağlantılarını Voltius ile aç",
-        "desc": "ssh://user@host:22 gibi bağlantılar hızlı bağlanmayı doldurulmuş olarak açar; Bağlan'a yine siz basarsınız. Kapatmak, Voltius'u kullanıcı hesabınız için işleyici olmaktan çıkarır.",
-        "overridden": "Windows, ssh:// bağlantılarını Ayarlar › Uygulamalar › Varsayılan uygulamalar altında seçtiğiniz başka bir uygulamaya gönderir. Voltius'un açması için bu seçimi orada sıfırlayın.",
+        "toggle": "ssh:// bağlantılarını Introitus ile aç",
+        "desc": "ssh://user@host:22 gibi bağlantılar hızlı bağlanmayı doldurulmuş olarak açar; Bağlan'a yine siz basarsınız. Kapatmak, Introitus'u kullanıcı hesabınız için işleyici olmaktan çıkarır.",
+        "overridden": "Windows, ssh:// bağlantılarını Ayarlar › Uygulamalar › Varsayılan uygulamalar altında seçtiğiniz başka bir uygulamaya gönderir. Introitus'un açması için bu seçimi orada sıfırlayın.",
         "unsupported": {
           "store": "Microsoft Store sürümü ssh:// bağlantılarını üstlenemez: Windows, Store uygulamalarının bu ayarı değiştirmesine izin vermez. voltius.app adresindeki yükleyici bunu yapabilir.",
           "platform": "macOS'ta kullanılamaz."
@@ -1182,14 +1182,14 @@
       },
       "persistentSessions": {
         "title": "Kalıcı oturumlar",
-        "desc": "Uzak kabuğu tmux içinde çalıştırarak (tmux yoksa screen kullanılır) kabuğunuzu ve çalışan işlemlerinizi bağlantı kesintilerinde canlı tutar. Sunucuda tmux veya screen gerekir. Bağlantı ayarlarındaki Gelişmiş bölümünden her sunucu için ayrı ayarlanabilir. Sunucuda tmux yoksa Voltius, sunucu ayarlarından kendi tmux'unu (root gerekmeden) kurabilir."
+        "desc": "Uzak kabuğu tmux içinde çalıştırarak (tmux yoksa screen kullanılır) kabuğunuzu ve çalışan işlemlerinizi bağlantı kesintilerinde canlı tutar. Sunucuda tmux veya screen gerekir. Bağlantı ayarlarındaki Gelişmiş bölümünden her sunucu için ayrı ayarlanabilir. Sunucuda tmux yoksa Introitus, sunucu ayarlarından kendi tmux'unu (root gerekmeden) kurabilir."
       },
       "tmuxAutoUpdate": {
-        "title": "Voltius'un tmux'unu otomatik güncelle",
-        "desc": "Voltius'un tmux kurduğu sunucularda, bağlandığınızda yeni sürümleri kurar. Çalışan oturumlar bitene kadar kendi sürümlerini korur. Her indirme, bu Voltius sürümüyle gelen sağlama toplamına göre doğrulanır. Yalnızca sunucu ayarlarından güncellemek için kapatın."
+        "title": "Introitus'un tmux'unu otomatik güncelle",
+        "desc": "Introitus'un tmux kurduğu sunucularda, bağlandığınızda yeni sürümleri kurar. Çalışan oturumlar bitene kadar kendi sürümlerini korur. Her indirme, bu Introitus sürümüyle gelen sağlama toplamına göre doğrulanır. Yalnızca sunucu ayarlarından güncellemek için kapatın."
       },
       "voltiusTmux": {
-        "title": "Voltius'un kurduğu tmux",
+        "title": "Introitus'un kurduğu tmux",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "{{pin}} mevcut",
         "stillUsed_one": "{{old}} hâlâ {{count}} oturumda kullanılıyor, bittiğinde kaldırılır",
@@ -1219,7 +1219,7 @@
       "sshConfig": {
         "switch": {
           "title": "~/.ssh/config'ten sürekli senkronize et",
-          "desc": "Yapılandırmanızdaki ana makineler Voltius'ta oluşturulur ve tüm bilgisayarlarınızda güncel tutulur. Bir araç yapılandırmayı yazdığında kullanışlıdır (gcloud, MDM…)."
+          "desc": "Yapılandırmanızdaki ana makineler Introitus'ta oluşturulur ve tüm bilgisayarlarınızda güncel tutulur. Bir araç yapılandırmayı yazdığında kullanışlıdır (gcloud, MDM…)."
         },
         "vault": {
           "title": "Kasa",
@@ -1235,8 +1235,8 @@
         },
         "off": {
           "title": "Sürekli senkronizasyon kapatılsın mı?",
-          "message_one": "Yönetilen ana makine Voltius'ta kalır ve normal bir ana makineye dönüşür: hiçbir bilgisayarınızda artık ~/.ssh/config'i izlemez.",
-          "message_other": "{{count}} yönetilen ana makine Voltius'ta kalır ve normal ana makinelere dönüşür: hiçbir bilgisayarınızda artık ~/.ssh/config'i izlemezler.",
+          "message_one": "Yönetilen ana makine Introitus'ta kalır ve normal bir ana makineye dönüşür: hiçbir bilgisayarınızda artık ~/.ssh/config'i izlemez.",
+          "message_other": "{{count}} yönetilen ana makine Introitus'ta kalır ve normal ana makinelere dönüşür: hiçbir bilgisayarınızda artık ~/.ssh/config'i izlemezler.",
           "confirm": "Kapat"
         },
         "dialog": {
@@ -1354,7 +1354,7 @@
         "label": "Kalıcı Oturumlar"
       },
       "tmuxAutoUpdate": {
-        "label": "Voltius'un tmux'unu otomatik güncelle"
+        "label": "Introitus'un tmux'unu otomatik güncelle"
       },
       "detachedSessionTtl": {
         "label": "Boştaki Ayrılmış Oturumları Kapat"
@@ -1600,11 +1600,11 @@
       },
       "deepLinkInstall": {
         "title": "Bu eklenti kurulsun mu?",
-        "body": "Bu bağlantı bir eklenti kurar. Eklentiler, aşağıda listelenen izinlerle Voltius içinde kod çalıştırır.",
+        "body": "Bu bağlantı bir eklenti kurar. Eklentiler, aşağıda listelenen izinlerle Introitus içinde kod çalıştırır.",
         "summary": "{{name}} {{version}} · Geliştirici: {{author}}",
         "source": "Kaynak katalog: {{source}}.",
         "action": "Kur",
-        "failed": "Bu bağlantı, Voltius'un kurabileceği bir eklentiyi belirtmiyor"
+        "failed": "Bu bağlantı, Introitus'un kurabileceği bir eklentiyi belirtmiyor"
       },
       "permissionModal": {
         "installTitle": "{{name}} kurulsun mu?",
@@ -1691,7 +1691,7 @@
           },
           "mcpContribute": {
             "label": "Harici yapay zekâ ajanlarına araç sun",
-            "description": "Bu eklentinin Voltius MCP sunucusuna kendi komutlarını eklemesine izin verir; böylece bağladığınız herhangi bir harici yapay zekâ ajanı bu komutları, bu eklentinin kendi izinleriyle çalıştırabilir."
+            "description": "Bu eklentinin Introitus MCP sunucusuna kendi komutlarını eklemesine izin verir; böylece bağladığınız herhangi bir harici yapay zekâ ajanı bu komutları, bu eklentinin kendi izinleriyle çalıştırabilir."
           },
           "vaultsRead": {
             "label": "Kasalarınızı gör",
@@ -1839,7 +1839,7 @@
           },
           "pluginsManage": {
             "label": "Eklentileri yönet",
-            "description": "Eklentileri kurar, günceller, kaldırır, etkinleştirir ve devre dışı bırakır; mağaza kaynakları ekler. Kurulan bir eklenti, Voltius içinde bildirdiği izinlerle kod çalıştırır."
+            "description": "Eklentileri kurar, günceller, kaldırır, etkinleştirir ve devre dışı bırakır; mağaza kaynakları ekler. Kurulan bir eklenti, Introitus içinde bildirdiği izinlerle kod çalıştırır."
           },
           "importExportRead": {
             "label": "Verilerinizi dışa aktar",

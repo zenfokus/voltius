@@ -89,7 +89,7 @@
         "dismiss": "Tamam"
       },
       "enroll": {
-        "invite": "Kuruluşunuz Voltius'ta {{team}} kullanıyor",
+        "invite": "Kuruluşunuz Introitus'ta {{team}} kullanıyor",
         "signIn": "Oturum aç",
         "pending": {
           "approval": "{{team}} ekibinin bir yöneticisinin isteğinizi onaylaması bekleniyor",
@@ -102,8 +102,8 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "~/.ssh/config içinde {{count}} sunucu bulundu. Voltius'a aktarılsın mı? Sonrasında bunları serbestçe düzenleyebilirsiniz.",
-      "message_other": "~/.ssh/config içinde {{count}} sunucu bulundu. Voltius'a aktarılsın mı? Sonrasında bunları serbestçe düzenleyebilirsiniz.",
+      "message_one": "~/.ssh/config içinde {{count}} sunucu bulundu. Introitus'a aktarılsın mı? Sonrasında bunları serbestçe düzenleyebilirsiniz.",
+      "message_other": "~/.ssh/config içinde {{count}} sunucu bulundu. Introitus'a aktarılsın mı? Sonrasında bunları serbestçe düzenleyebilirsiniz.",
       "import": "İçe aktar…",
       "skip": "İçe aktarma"
     },
@@ -140,11 +140,11 @@
       "failed": {
         "download": "{{host}} için tmux indirilemedi",
         "checksum": "{{host}} için indirilen tmux sağlama toplamıyla eşleşmedi ve silindi",
-        "noSha256": "Bu ana makinede sha256sum veya shasum yok, bu yüzden Voltius indirilen dosyayı doğrulayamıyor.",
+        "noSha256": "Bu ana makinede sha256sum veya shasum yok, bu yüzden Introitus indirilen dosyayı doğrulayamıyor.",
         "version": "tmux bu ana makinede ~/.voltius/bin içinden çalıştırılamadı (ana klasör noexec ile mi bağlanmış?)",
-        "unsupported": "{{host}} desteklenmiyor: Voltius tmux'u yalnızca Linux x86_64 ve arm64 üzerine kurar",
+        "unsupported": "{{host}} desteklenmiyor: Introitus tmux'u yalnızca Linux x86_64 ve arm64 üzerine kurar",
         "inside": "tmux'u bir kapsayıcının içinden değil, doğrudan {{host}} üzerindeki bir oturumdan kurun",
-        "newer": "{{host}} üzerinde Voltius'un kurduğu daha yeni bir tmux zaten var",
+        "newer": "{{host}} üzerinde Introitus'un kurduğu daha yeni bir tmux zaten var",
         "other": "tmux {{host}} üzerine kurulamadı"
       }
     }

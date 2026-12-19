@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Vaše organizace používá {{team}} ve Voltiusu",
+        "invite": "Vaše organizace používá {{team}} ve Introitusu",
         "signIn": "Přihlásit se",
         "pending": {
           "approval": "Čeká se, až správce týmu {{team}} schválí vaši žádost",
@@ -102,10 +102,10 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "V ~/.ssh/config byl nalezen {{count}} host. Importovat ho do aplikace Voltius? Potom ho můžete libovolně upravovat.",
-      "message_few": "V ~/.ssh/config byly nalezeny {{count}} hosty. Importovat je do aplikace Voltius? Potom je můžete libovolně upravovat.",
-      "message_many": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Voltius? Potom je můžete libovolně upravovat.",
-      "message_other": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Voltius? Potom je můžete libovolně upravovat.",
+      "message_one": "V ~/.ssh/config byl nalezen {{count}} host. Importovat ho do aplikace Introitus? Potom ho můžete libovolně upravovat.",
+      "message_few": "V ~/.ssh/config byly nalezeny {{count}} hosty. Importovat je do aplikace Introitus? Potom je můžete libovolně upravovat.",
+      "message_many": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Introitus? Potom je můžete libovolně upravovat.",
+      "message_other": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Introitus? Potom je můžete libovolně upravovat.",
       "import": "Importovat…",
       "skip": "Neimportovat"
     },
@@ -148,11 +148,11 @@
       "failed": {
         "download": "tmux pro {{host}} se nepodařilo stáhnout",
         "checksum": "Stažený tmux pro {{host}} neodpovídal kontrolnímu součtu a byl smazán",
-        "noSha256": "Tento hostitel nemá sha256sum ani shasum, takže Voltius nemůže stažený soubor ověřit.",
+        "noSha256": "Tento hostitel nemá sha256sum ani shasum, takže Introitus nemůže stažený soubor ověřit.",
         "version": "tmux se na tomto hostiteli nepodařilo spustit z ~/.voltius/bin (není domovská složka připojená s noexec?)",
-        "unsupported": "{{host}} není podporován: Voltius instaluje tmux jen na Linux x86_64 a arm64",
+        "unsupported": "{{host}} není podporován: Introitus instaluje tmux jen na Linux x86_64 a arm64",
         "inside": "Nainstalujte tmux z relace přímo na hostu {{host}}, ne uvnitř kontejneru",
-        "newer": "{{host}} už má novější tmux od Voltius",
+        "newer": "{{host}} už má novější tmux od Introitus",
         "other": "tmux se na {{host}} nepodařilo nainstalovat"
       }
     }

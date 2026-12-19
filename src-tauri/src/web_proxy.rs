@@ -306,7 +306,7 @@ async fn handle(
         Err(message) => plain(
             StatusCode::BAD_GATEWAY,
             format!(
-                "Voltius could not reach {}.\n\n{message}",
+                "Introitus could not reach {}.\n\n{message}",
                 upstream.authority
             ),
         ),

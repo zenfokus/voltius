@@ -117,7 +117,7 @@
       "groupNotImported": "Não importado",
       "viaJump": "via {{hosts}}",
       "teamKeysWarning": "Estas chaves privadas serão compartilhadas com todos os membros de {{team}}.",
-      "newerBackup": "Esta cópia de segurança foi criada por uma versão mais recente do Voltius. O que esta versão não reconhece fica de fora. Atualize o Voltius para importar tudo.",
+      "newerBackup": "Esta cópia de segurança foi criada por uma versão mais recente do Introitus. O que esta versão não reconhece fica de fora. Atualize o Introitus para importar tudo.",
       "notice": {
         "pattern": "Padrão: aplicado a hosts correspondentes, não importado por conta própria",
         "match": "Bloco de correspondência: não suportado, ignorado",
@@ -136,7 +136,7 @@
     "userData": {
       "import": {
         "openFileLabel": "Abrir Ficheiro…",
-        "placeholder": "Cole um JSON de configurações do utilizador Voltius aqui, ou solte um ficheiro…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Cole um JSON de configurações do utilizador Introitus aqui, ou solte um ficheiro…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "Encontrada {{count}} seção de configurações",
         "foundSections_other": "Encontradas {{count}} seções de configurações",
         "foundSections_many": "Encontradas {{count}} seções de configurações",
@@ -199,7 +199,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Cole o JSON do Voltius aqui, ou solte um ficheiro .json…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Cole o JSON do Introitus aqui, ou solte um ficheiro .json…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "Planilha",
@@ -256,7 +256,7 @@
     },
     "passwordManagers": {
       "chip": "Gestor de palavras-passe",
-      "hint": "O Voltius lê as entradas uma vez através da CLI do gestor e guarda uma cópia no seu cofre. Nunca fica ligado.",
+      "hint": "O Introitus lê as entradas uma vez através da CLI do gestor e guarda uma cópia no seu cofre. Nunca fica ligado.",
       "loading": "A ler entradas…",
       "missing": "{{cli}} não está instalado ou não está no PATH.",
       "signedOut": "Inicie sessão uma vez num terminal e tente novamente:",
@@ -269,9 +269,9 @@
       "noEntries": "Nenhuma entrada correspondente.",
       "alreadyImported": "já importado",
       "importSelected": "Importar selecionados ({{count}})",
-      "imported": "{{count}} objetos importados. O Voltius avisará sobre alterações posteriores no {{manager}}.",
+      "imported": "{{count}} objetos importados. O Introitus avisará sobre alterações posteriores no {{manager}}.",
       "pickManager": "Escolha um gestor de palavras-passe para ler as entradas.",
-      "totpSkipped": "Segredos TOTP deixados de fora: {{count}}. O Voltius só aceita um segredo Base32 ou uma ligação otpauth://totp.",
+      "totpSkipped": "Segredos TOTP deixados de fora: {{count}}. O Introitus só aceita um segredo Base32 ou uma ligação otpauth://totp.",
       "desktopOnly": "Importar de um gestor de palavras-passe requer a aplicação para computador: lê as entradas através da CLI do gestor (op, bw ou pass-cli), que os telemóveis não têm.",
       "lockedPass": "O Proton Pass está bloqueado ou inacessível. Execute pass-cli session unlock (ou pass-cli info) num terminal e tente novamente."
     }

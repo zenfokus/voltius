@@ -7,7 +7,7 @@
       "sqlitePath": "Veritabanı dosyası",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "Gözat…",
-      "urlInvalid": "Voltius bu bağlantı URL'sini okuyamıyor. postgres://, mysql://, mariadb://, sqlserver:// veya sqlite: kullanın.",
+      "urlInvalid": "Introitus bu bağlantı URL'sini okuyamıyor. postgres://, mysql://, mariadb://, sqlserver:// veya sqlite: kullanın.",
       "urlNamedInstance": "SQL Server adlandırılmış örnekleri dinamik bir bağlantı noktası kullanır: URL'ye bu örneğe ait bağlantı noktasını ekleyin.",
       "pgpassImport": ".pgpass'tan içe aktar",
       "pgpassDesktopOnly": ".pgpass yalnızca masaüstü uygulamasında okunabilir.",
@@ -38,11 +38,11 @@
       "caInvalid": "PEM sertifikası değil: -----BEGIN CERTIFICATE----- ile başlamalıdır.",
       "caNeedsVerify": "Yalnızca sertifika doğrulanırken kullanılır.",
       "clientCertificate": "İstemci sertifikası",
-      "clientHint": "Voltius'tan kimliğini kanıtlamasını isteyen sunucular için. Sertifika sunucuyla birlikte, özel anahtar ise bir parola gibi kasaya kaydedilir.",
+      "clientHint": "Introitus'tan kimliğini kanıtlamasını isteyen sunucular için. Sertifika sunucuyla birlikte, özel anahtar ise bir parola gibi kasaya kaydedilir.",
       "clientCertField": "Sertifika",
       "clientKey": "Özel anahtar",
       "clientKeyInvalid": "Şifrelenmemiş bir PEM özel anahtarı değil: -----BEGIN PRIVATE KEY----- (veya RSA / EC PRIVATE KEY) ile başlamalıdır.",
-      "clientCertUnsupported": "{{engine}}, Voltius'ta istemci sertifikası kabul etmez.",
+      "clientCertUnsupported": "{{engine}}, Introitus'ta istemci sertifikası kabul etmez.",
       "clientCertNeedsTls": "Yalnızca TLS açıkken kullanılır.",
       "sectionSafety": "Güvenlik",
       "environmentLabel": "Ortam",
@@ -53,7 +53,7 @@
         "production": "Üretim"
       },
       "readOnly": "Salt okunur",
-      "readOnlyHint": "Voltius'tan yapılan değişiklikleri engeller. Bunu yalnızca salt okunur bir veritabanı hesabı garanti eder.",
+      "readOnlyHint": "Introitus'tan yapılan değişiklikleri engeller. Bunu yalnızca salt okunur bir veritabanı hesabı garanti eder.",
       "test": "Test et",
       "testTitle": "Bu ayarlarla bir bağlantı aç, sonra kapat",
       "testSucceeded": "{{name}} ile bağlantı kuruldu.",
@@ -886,7 +886,7 @@
         },
         "own": {
           "monitor": "İzleyici",
-          "workspace": "Voltius",
+          "workspace": "Introitus",
           "workspaceTip": "Bu pencerenin {{database}} bağlantısı"
         },
         "column": {
@@ -1238,7 +1238,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite bu değişikliği yerinde yapamaz: tablonun elle yeniden oluşturulması gerekir, bu yüzden bunun için SQL yazılmaz",
-        "sqliteRebuildLoses": "Bu SQLite tablosunu yeniden oluşturmak {{features}} kaybına yol açar; Voltius bunları henüz aktaramıyor. Bu değişikliği bunun yerine SQL ile yapın.",
+        "sqliteRebuildLoses": "Bu SQLite tablosunu yeniden oluşturmak {{features}} kaybına yol açar; Introitus bunları henüz aktaramıyor. Bu değişikliği bunun yerine SQL ile yapın.",
         "generatedColumn": "Üretilen ve kimlik sütunlarındaki değişiklikler betiğe eklenmez: bunları elle yapın",
         "unnamedConstraint": "Adsız bir kısıt adıyla silinemez: bunun için SQL yazılmaz",
         "indexNotRebuilt": "{{name}} dizini {{method}} kullanıyor ve SQL tarafından yeniden oluşturulmaz",
@@ -1407,7 +1407,7 @@
         "transaction": "Önce açık işlemi commit edin veya geri alın.",
         "identitySqlite": "SQLite bir sütunu yalnızca INTEGER PRIMARY KEY olduğunda kendisi numaralandırır",
         "identityMssql": "SQL Server mevcut bir sütuna kimlik (IDENTITY) ekleyemez veya kaldıramaz",
-        "notEditable": "Voltius bunu henüz düzenleyemiyor; olduğu gibi kalır.",
+        "notEditable": "Introitus bunu henüz düzenleyemiyor; olduğu gibi kalır.",
         "commentSqlite": "SQLite'ta açıklama yok",
         "onePrimaryKey": "Tablonun zaten bir birincil anahtarı var",
         "pickTableFirst": "Önce başvurulan tabloyu seçin",

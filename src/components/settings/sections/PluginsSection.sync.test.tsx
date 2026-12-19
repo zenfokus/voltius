@@ -34,7 +34,7 @@ vi.mock("@/plugins/runtime", () => ({
 }));
 vi.mock("@/stores/marketplaceStore", () => ({
   useMarketplaceStore: (selector?: (s: typeof h.state) => unknown) => (selector ? selector(h.state) : h.state),
-  FIRST_PARTY_SOURCE: { id: "voltius", name: "Voltius Marketplace", url: "", enabled: true, deletable: false },
+  FIRST_PARTY_SOURCE: { id: "voltius", name: "Introitus Marketplace", url: "", enabled: true, deletable: false },
 }));
 vi.mock("@/hooks/usePluginSyncSwitch", () => ({
   usePluginSyncGlobalReason: () => h.globalReason,

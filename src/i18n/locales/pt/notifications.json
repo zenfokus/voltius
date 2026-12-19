@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Sua organização usa {{team}} no Voltius",
+        "invite": "Sua organização usa {{team}} no Introitus",
         "signIn": "Entrar",
         "pending": {
           "approval": "Aguardando um administrador de {{team}} aprovar sua solicitação",
@@ -102,9 +102,9 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "{{count}} host encontrado em ~/.ssh/config. Importá-lo para o Voltius? Você pode editá-lo livremente depois.",
-      "message_other": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Voltius? Você pode editá-los livremente depois.",
-      "message_many": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Voltius? Você pode editá-los livremente depois.",
+      "message_one": "{{count}} host encontrado em ~/.ssh/config. Importá-lo para o Introitus? Você pode editá-lo livremente depois.",
+      "message_other": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Introitus? Você pode editá-los livremente depois.",
+      "message_many": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Introitus? Você pode editá-los livremente depois.",
       "import": "Importar…",
       "skip": "Não importar"
     },
@@ -144,11 +144,11 @@
       "failed": {
         "download": "Não foi possível baixar o tmux para {{host}}",
         "checksum": "O download do tmux para {{host}} não correspondeu ao checksum e foi excluído",
-        "noSha256": "Este host não tem sha256sum nem shasum, então o Voltius não consegue verificar o download.",
+        "noSha256": "Este host não tem sha256sum nem shasum, então o Introitus não consegue verificar o download.",
         "version": "Não foi possível executar o tmux a partir de ~/.voltius/bin neste host (a pasta pessoal está montada com noexec?)",
-        "unsupported": "{{host}} não é compatível: o Voltius só instala o tmux em Linux x86_64 e arm64",
+        "unsupported": "{{host}} não é compatível: o Introitus só instala o tmux em Linux x86_64 e arm64",
         "inside": "Instale o tmux a partir de uma sessão no próprio {{host}}, não dentro de um contêiner",
-        "newer": "{{host}} já tem um tmux mais recente instalado pelo Voltius",
+        "newer": "{{host}} já tem um tmux mais recente instalado pelo Introitus",
         "other": "Não foi possível instalar o tmux em {{host}}"
       }
     }

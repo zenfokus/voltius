@@ -73,7 +73,7 @@ pub(super) fn run_server(
                 ctx.out,
             )?;
             ctx.out
-                .line(format!("Voltius will use {url} at the next sign-in."));
+                .line(format!("Introitus will use {url} at the next sign-in."));
             Ok(())
         }
     }
@@ -230,8 +230,8 @@ mod tests {
         );
         assert_eq!(
             text,
-            "Queued: server https://v.acme.com. Applies when Voltius next opens or regains focus.\n\
-             Voltius will use https://v.acme.com at the next sign-in.\n"
+            "Queued: server https://v.acme.com. Applies when Introitus next opens or regains focus.\n\
+             Introitus will use https://v.acme.com at the next sign-in.\n"
         );
     }
 

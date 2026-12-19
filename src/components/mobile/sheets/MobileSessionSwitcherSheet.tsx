@@ -25,7 +25,9 @@ export default function MobileSessionSwitcherSheet({ onClose }: { onClose: () =>
               <StatusDot tone={sessionStatusTone(session.status)} size="sm" />
               <span className="min-w-0 flex flex-col">
                 <span className="truncate text-sm font-medium">{sessionLabel(session)}</span>
-                <span className="truncate text-xs text-(--t-text-dim)">{session.connectionName}</span>
+                {session.connectionName !== sessionLabel(session) && (
+                  <span className="truncate text-xs text-(--t-text-dim)">{session.connectionName}</span>
+                )}
               </span>
             </button>
             <TabCloseControl variant="chip" sessionIds={[session.id]}

@@ -383,6 +383,16 @@
         "resend": "Reenviar convite",
         "revoke": "Revogar convite"
       }
+    },
+    "settingsGroups": {
+      "account": "Conta e sincronização",
+      "appearance": "Aparência",
+      "terminal": "Terminal",
+      "security": "Segurança",
+      "other": "Outros",
+      "font": "Fonte do terminal",
+      "all": "Todas as configurações",
+      "about": "Sobre o Introitus"
     }
   }
 }

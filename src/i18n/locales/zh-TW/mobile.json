@@ -375,6 +375,16 @@
         "resend": "重新傳送邀請",
         "revoke": "撤銷邀請"
       }
+    },
+    "settingsGroups": {
+      "account": "帳號與同步",
+      "appearance": "外觀",
+      "terminal": "終端機",
+      "security": "安全性",
+      "other": "其他",
+      "font": "終端機字型",
+      "all": "所有設定",
+      "about": "關於 Introitus"
     }
   }
 }

@@ -379,6 +379,16 @@
         "resend": "Einladung erneut senden",
         "revoke": "Einladung widerrufen"
       }
+    },
+    "settingsGroups": {
+      "account": "Konto & Sync",
+      "appearance": "Darstellung",
+      "terminal": "Terminal",
+      "security": "Sicherheit",
+      "other": "Sonstiges",
+      "font": "Terminal-Schrift",
+      "all": "Alle Einstellungen",
+      "about": "Über Introitus"
     }
   }
 }

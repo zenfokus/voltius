@@ -379,6 +379,16 @@
         "resend": "招待を再送",
         "revoke": "招待を取り消し"
       }
+    },
+    "settingsGroups": {
+      "account": "アカウントと同期",
+      "appearance": "外観",
+      "terminal": "ターミナル",
+      "security": "セキュリティ",
+      "other": "その他",
+      "font": "ターミナルのフォント",
+      "all": "すべての設定",
+      "about": "Introitus について"
     }
   }
 }

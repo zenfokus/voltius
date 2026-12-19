@@ -15,6 +15,7 @@ import { resolveVaultAdminTarget } from "@/components/vault-admin/vaultAdminTarg
 import { PORT_FORWARDING_ICON } from "@/lib/conceptIcons";
 import { whenWritable } from "@/services/previewGuard";
 import { usePreviewReadOnly } from "@/hooks/useGreyedUnless";
+import MobileGroupedSettings from "./MobileGroupedSettings";
 
 function getPages(t: TFunction): { page: MorePage; label: string; icon: string }[] {
   return [
@@ -27,6 +28,10 @@ function getPages(t: TFunction): { page: MorePage; label: string; icon: string }
 }
 
 export default function MobileMoreScreen({ categories = false, onNavigate }: { categories?: boolean; onNavigate?: () => void }) {
+  return categories ? <MobileMoreLinks categories onNavigate={onNavigate} /> : <MobileGroupedSettings />;
+}
+
+function MobileMoreLinks({ categories, onNavigate }: { categories: boolean; onNavigate?: () => void }) {
   const { t } = useTranslation();
   const PAGES = getPages(t);
   const push = useMobileNavStore((s) => s.push);

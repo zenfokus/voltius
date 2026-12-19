@@ -379,6 +379,16 @@
         "resend": "Resend invitation",
         "revoke": "Revoke invitation"
       }
+    },
+    "settingsGroups": {
+      "account": "Account & sync",
+      "appearance": "Appearance",
+      "terminal": "Terminal",
+      "security": "Security",
+      "other": "Other",
+      "font": "Terminal font",
+      "all": "All settings",
+      "about": "About Introitus"
     }
   }
 }

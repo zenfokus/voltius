@@ -387,6 +387,16 @@
         "resend": "Poslat pozvánku znovu",
         "revoke": "Zrušit pozvánku"
       }
+    },
+    "settingsGroups": {
+      "account": "Účet a synchronizace",
+      "appearance": "Vzhled",
+      "terminal": "Terminál",
+      "security": "Zabezpečení",
+      "other": "Ostatní",
+      "font": "Písmo terminálu",
+      "all": "Všechna nastavení",
+      "about": "O aplikaci Introitus"
     }
   }
 }

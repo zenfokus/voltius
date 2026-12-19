@@ -1,0 +1,108 @@
+# Android-Redesign · Etappe 5: Settings
+
+Stand: Etappe 5/6 Settings abgeschlossen · Bau und Test abgeschlossen · nächster Schritt: keiner im Auftrag; lokaler Commit, kein Push · 2026-12-19
+
+## Alltag
+
+Dritter Tab **Settings**: fünf gruppierte Kartenlisten für Konto/Sync,
+Darstellung, Terminal, Sicherheit und Sonstiges. Kleine Überschriften in
+normaler Schreibweise und `--t-text-dim`; Karten mit `--m-surface-1`,
+Auswahlflächen mit `--m-surface-2`, gedrückte Zeilen mit `--m-surface-3`,
+Radius `--r-card`. Keine Statuskante. Inhalt scrollt oberhalb der vorhandenen
+Bottom-Nav und des Sessions-Docks.
+
+Direkte Theme-Wahl: Introitus, Introitus Light und AMOLED Black mit Farbfeld,
+Beschriftung und `aria-pressed`. Auswahl setzt vorhandene Theme-Automation
+auf manuell; weitere Themes, eigene Themes, Marketplace und Automation bleiben
+unter Darstellung erreichbar. Schriftzeile zeigt aktive Schriftfamilie und
+effektive Größe und öffnet Darstellung mit bestehenden Schriftreglern.
+Extra-Keys öffnet denselben Editor wie Terminal und bisherige Settings.
+Snippet-Leiste schaltet dieselbe lokale, persistierte Präferenz wie das
+Terminal-Menü; keine neue Store- oder Sync-Kennung.
+
+**Alle Einstellungen** öffnet die vollständige bestehende mobile Settings-Liste
+mit Suche, geänderten Einstellungen, Zurücksetzen und Plugin-Unterseiten.
+Unterseiten verwenden unverändert bestehende Overlay-/Zurück-Navigation.
+**Über Introitus** öffnet die bestehende About-Seite.
+
+## Inventar vorher / nachher
+
+Vor Umsetzung anhand `MobileMoreScreen.tsx`, `settingsNav.ts`,
+`settingsMobileCore.ts` und `MobileSettings.tsx` erhoben.
+Die Tabelle erfasst sämtliche bisherigen More-Einträge und sämtliche
+mobilen Settings-Listeneinträge. Inhalte der Zielseiten bleiben unverändert,
+einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
+
+| Vorher | Nachher: Gruppe / Ziel |
+| --- | --- |
+| More: Vault-Einstellungen, bei aktivem verwaltbarem Vault | Konto & Sync / dieselbe Vault-Unterseite |
+| More: Konto mit E-Mail und Plan, bei Anmeldung | Konto & Sync / dieselbe Konto-Unterseite, Plan weiterhin sichtbar |
+| More: Anmelden zum Synchronisieren, ohne Anmeldung | Konto & Sync / derselbe Anmeldedialog |
+| More: Keychain | Sicherheit / dieselbe Keychain-Unterseite |
+| More: Port Forwarding | Terminal / dieselbe Port-Forwarding-Unterseite |
+| More: Known Hosts | Sicherheit / dieselbe Known-Hosts-Unterseite |
+| More: Mitglieder | Konto & Sync / dieselbe Mitglieder-Unterseite |
+| More: Logs | Sicherheit / dieselbe Logs-Unterseite |
+| More: Import/Export | Sonstiges / derselbe Dialog, Preview-Sperre mit Begründung erhalten |
+| More: Einstellungen | Sonstiges / Alle Einstellungen, vollständige bestehende Liste |
+| Settings: Suche | Alle Einstellungen / bestehende Suche über alle Settings |
+| Settings: Geänderte Einstellungen, Zurücksetzen | Alle Einstellungen / bestehende Änderungsliste und Reset |
+| Settings: Darstellung | Darstellung / dieselbe Unterseite; zusätzlich direkte Theme-Wahl und Schriftzeile |
+| Settings: Konto | Sicherheit / dieselbe Konto-Settings-Seite mit Sperre, Authentifizierung, Sitzungen, Passwort und Backups |
+| Settings: Sync | Konto & Sync / dieselbe Sync-Unterseite |
+| Settings: Plugins und dynamische Plugin-Unterseiten | Sonstiges / Plugins; dynamische Unterseiten zusätzlich über Alle Einstellungen |
+| Settings: Integrationen | Sonstiges / dieselbe Integrationen-Unterseite |
+| Settings: Terminal | Terminal / dieselbe Terminal-Unterseite; zusätzlich direkter Extra-Keys-Editor |
+| Settings: SFTP | Terminal / dieselbe SFTP-Settings-Seite |
+| Settings: Port Forwarding | Terminal / dieselbe Port-Forwarding-Settings-Seite |
+| Settings: Hosts | Terminal / dieselbe Hosts-Settings-Seite |
+| Settings: Diagnostik | Sonstiges / dieselbe Diagnostik-Unterseite |
+| Settings: Über | Sonstiges / Über Introitus, dieselbe About-Unterseite |
+| Vault-Kategorien: Hosts, Snippets, SFTP und sämtliche More-Ziele | Vault-Kategorien / bisherige Liste und Ziele unverändert |
+| Settings: Geräte, Tastaturkürzel | Bereits vorher mobil ausgeblendet; unverändert |
+| Settings: Tab-Gruppierung, Drag-selects-text | Bereits vorher mobil ausgeblendete Toggles; unverändert |
+| Terminal-Menü: Snippet-Leiste | Terminal-Menü unverändert; zusätzlich Settings / Terminal, dieselbe Präferenz |
+
+## Dateien
+
+- `src/components/mobile/screens/MobileGroupedSettings.tsx`: neue Tab-Startseite,
+  Gruppen, zugängliche Theme-Auswahl, Schriftwert, Extra-Keys und Snippet-Schalter;
+  bestehende Stores, Preview-Sperren und Navigationsziele wiederverwendet.
+- `src/components/mobile/screens/MobileMoreScreen.tsx`: Tab auf neue Startseite
+  umgestellt; bisherige Vault-Kategorien bleiben im separaten internen Inhalt.
+- `src/components/mobile/screens/MobileMoreScreen.test.tsx`: Gruppierung,
+  alle mobilen Settings-Ziele, More-Ziele, Konto/Plan, Anmeldung, Schrift,
+  Import/Export samt Preview-Sperre, Theme-Wechsel und persistierter Schalter.
+- `src/components/mobile/screens/mobileNavigationStrings.test.ts`:
+  Settings-Gruppen in allen zwölf aufgelösten Mobile-Locales geprüft.
+- `src/i18n/locales/{cs,de,en,fr,ja,pt,pt-PT,ru,tr,zh,zh-TW}/mobile.json`:
+  acht neue Labels je Datei; pt-BR nutzt weiterhin pt-Fallback.
+- Dieses Dokument: Stand, vollständiges Navigationsinventar und Prüfungen.
+
+## Verifikation
+
+- `npx --no-install vitest run src/components/mobile src/components/shared
+  --maxWorkers=2`: **116 Dateien, 903 Tests bestanden**.
+- `npx --no-install tsc --noEmit`: **bestanden**.
+- `npx --no-install vitest run src/i18n --maxWorkers=2`:
+  **4 Dateien, 66 Tests bestanden**, einschließlich Key-Parität und Pluralformen.
+- Settings-/Navigationslabels: **24 Tests bestanden** für alle zwölf
+  aufgelösten Mobile-Locales einschließlich pt-BR-Fallback.
+- Zusätzliche JSON-Prüfung aller elf Mobile-Locale-Dateien: acht vollständige,
+  nicht leere Settings-Labels im korrekten `mobile`-Namespace.
+- `git diff --check`: **bestanden**.
+- Komponentenlauf mit zwei Workern wie in Etappe 4; Logo für den Lauf
+  temporär von `logo.svg.off` nach `logo.svg` verschoben und per EXIT-Trap
+  zurückgestellt. Keine Logo-Import-Mocks oder dauerhaften Logo-Änderungen.
+- Keine Abhängigkeiten oder Lockfiles geändert.
+
+## Offene Punkte und Grenzen
+
+- Kein Android-Gerätetest oder visueller Geräteabgleich ausgeführt.
+- Detaillierte Settings-Unterseiten behalten bestehende Darstellung und Logik;
+  Umsetzung auf mobile Tab-Startseite begrenzt. Keine Desktop-Dateien geändert.
+- Keine neuen Sicherheits- oder Sync-Funktionen; bestehende Ziele erhalten.
+- Branch `feat/android-redesign-etappe1`; ausschließlich lokaler Commit,
+  kein Push und kein Rollout. `paseo.json` nicht Teil des Commits.
+- `logo.svg.off` bleibt außerhalb des Commits; Logo ausschließlich für
+  Komponentenprüfung vorübergehend zurückbenannt und danach zurückgestellt.

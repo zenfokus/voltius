@@ -383,6 +383,16 @@
         "resend": "Renvoyer l'invitation",
         "revoke": "Révoquer l'invitation"
       }
+    },
+    "settingsGroups": {
+      "account": "Compte et synchronisation",
+      "appearance": "Apparence",
+      "terminal": "Terminal",
+      "security": "Sécurité",
+      "other": "Autres",
+      "font": "Police du terminal",
+      "all": "Tous les paramètres",
+      "about": "À propos d’Introitus"
     }
   }
 }

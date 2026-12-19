@@ -1,12 +1,16 @@
 // @vitest-environment jsdom
 import { afterEach, expect, test, vi } from "vitest";
-import { cleanup, fireEvent, render } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { useUIStore } from "@/stores/uiStore";
 import MobileMoreScreen from "./MobileMoreScreen";
 import { useMobileNavStore } from "@/stores/mobileNavStore";
 import { useSubscriptionStore } from "@/stores/subscriptionStore";
 import { deriveTierFlags } from "@/stores/subscriptionTier";
 import { acme, forgetTeams, nameSeatTeam } from "@/services/planDisplay.testHarness";
+import { useThemeStore } from "@/stores/themeStore";
+import { useMobileTerminalPreferences } from "../mobileTerminalPreferences";
+import { getSettingsNav } from "@/components/settings/settingsNav";
+import { mobileSettingsNav } from "@/components/settings/settingsMobileCore";
 import i18n from "@/i18n";
 import { PreviewContentScope } from "@/components/preview/PreviewScope";
 import { startPreview, stopPreview } from "@/test/preview";
@@ -41,10 +45,10 @@ test("import_export_is_greyed_and_refused_while_previewing", async () => {
   expect(open).not.toHaveBeenCalled();
 });
 
-test("Vault settings for the active vault leads More", () => {
+test("Vault settings for the active vault remains in Account / sync", () => {
   const { container } = render(<MobileMoreScreen />);
   const row = container.querySelector('[data-more-page="vault-settings"]')!;
-  expect(container.querySelector("[data-more-page]")).toBe(row);
+  expect(row.closest("[data-settings-group]")?.getAttribute("data-settings-group")).toBe("account");
   fireEvent.click(row);
   expect(useMobileNavStore.getState().stack.slice(-1)[0]).toEqual({ kind: "vault-settings", vaultId: "personal" });
 });
@@ -63,4 +67,85 @@ test("the account row names a seat plan and the team it comes through", () => {
     useSubscriptionStore.setState(initial, true);
     forgetTeams();
   }
+});
+
+
+test("all existing mobile settings sections keep their original destinations", () => {
+  const open = vi.spyOn(useUIStore.getState(), "openSettings");
+  const { container } = render(<MobileMoreScreen />);
+  expect([...container.querySelectorAll("[data-settings-group]")].map((el) => el.getAttribute("data-settings-group")))
+    .toEqual(["account", "appearance", "terminal", "security", "other"]);
+  for (const { id } of mobileSettingsNav(getSettingsNav())) {
+    fireEvent.click(container.querySelector(`[data-more-page="settings-${id}"]`)!);
+    expect(open).toHaveBeenLastCalledWith(id);
+  }
+  fireEvent.click(container.querySelector('[data-more-page="settings"]')!);
+  expect(open).toHaveBeenLastCalledWith();
+  fireEvent.click(container.querySelector('[data-more-page="extra-keys"]')!);
+  expect(useUIStore.getState().extraKeysEditorOpen).toBe(true);
+  useUIStore.setState({ extraKeysEditorOpen: false });
+});
+
+test("all More pages preserve their push destinations in grouped settings", () => {
+  const { container } = render(<MobileMoreScreen />);
+  for (const page of ["keychain", "port-forwarding", "known-hosts", "members", "logs"]) {
+    fireEvent.click(container.querySelector(`[data-more-page="${page}"]`)!);
+    expect(useMobileNavStore.getState().stack.slice(-1)[0]).toEqual({ kind: "more-page", page });
+  }
+});
+
+test("theme choices switch from automation to manual, including AMOLED Black", () => {
+  const initial = useThemeStore.getState();
+  try {
+    useThemeStore.setState({ mode: "system" });
+    const { container } = render(<MobileMoreScreen />);
+    for (const id of ["voltius-light", "amoled-black", "voltius"]) {
+      const button = container.querySelector(`[data-settings-theme="${id}"]`)!;
+      fireEvent.click(button);
+      expect(useThemeStore.getState().mode).toBe("manual");
+      expect(useThemeStore.getState().getActiveTheme().id).toBe(id);
+      expect(button.getAttribute("aria-pressed")).toBe("true");
+    }
+  } finally { useThemeStore.setState(initial, true); }
+});
+
+test("snippet switch updates the persisted terminal preference in both directions", () => {
+  useMobileTerminalPreferences.setState({ snippetBarVisible: true });
+  render(<MobileMoreScreen />);
+  const toggle = screen.getByRole("switch", { name: i18n.t("mobile.terminalTopBar.snippetBar") });
+  for (const expected of [false, true]) {
+    fireEvent.click(toggle);
+    expect(toggle.getAttribute("aria-checked")).toBe(String(expected));
+    expect(useMobileTerminalPreferences.getState().snippetBarVisible).toBe(expected);
+    expect(JSON.parse(localStorage.getItem("voltius-mobile-terminal-preferences")!).state.snippetBarVisible).toBe(expected);
+  }
+});
+
+test("font and sign-in shortcuts keep their existing handlers", () => {
+  const initial = useSubscriptionStore.getState();
+  useSubscriptionStore.setState({ accountMode: "local" });
+  const signin = vi.spyOn(useUIStore.getState(), "openCloudAuth");
+  const open = vi.spyOn(useUIStore.getState(), "openSettings");
+  try {
+    const { container } = render(<MobileMoreScreen />);
+    fireEvent.click(container.querySelector('[data-more-signin] button')!);
+    expect(signin).toHaveBeenCalledWith("signin");
+    fireEvent.click(container.querySelector('[data-more-page="font"]')!);
+    expect(open).toHaveBeenCalledWith("appearance");
+  } finally { useSubscriptionStore.setState(initial, true); }
+});
+
+
+test("headings and font summary resolve labels and effective font overrides", () => {
+  const initial = useUIStore.getState().terminalFontSize;
+  useUIStore.setState({ terminalFontSize: 19 });
+  try {
+    const { container } = render(<MobileMoreScreen />);
+    expect(screen.getByRole("heading", { name: i18n.t("mobile.settingsGroups.appearance") }).textContent).not.toContain("mobile.");
+    expect(container.querySelector('[data-more-page="font"]')!.textContent).toContain("19 px");
+    for (const heading of container.querySelectorAll("h2")) {
+      expect(heading.className).toContain("text-(--t-text-dim)");
+      expect(heading.className).not.toMatch(/uppercase|text-\(--t-accent/);
+    }
+  } finally { useUIStore.setState({ terminalFontSize: initial }); }
 });

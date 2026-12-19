@@ -378,6 +378,16 @@
         "resend": "重新发送邀请",
         "revoke": "撤销邀请"
       }
+    },
+    "settingsGroups": {
+      "account": "账户与同步",
+      "appearance": "外观",
+      "terminal": "终端",
+      "security": "安全",
+      "other": "其他",
+      "font": "终端字体",
+      "all": "所有设置",
+      "about": "关于 Introitus"
     }
   }
 }

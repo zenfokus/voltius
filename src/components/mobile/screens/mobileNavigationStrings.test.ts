@@ -16,3 +16,11 @@ test.each(Object.entries(bundles))("%s supplies navigation and session status la
   }
   expect(mobile.more.settings).toBeTruthy();
 });
+
+
+test.each(Object.entries(bundles))("%s supplies all grouped settings labels", (_locale, bundle) => {
+  const groups = (bundle.mobile as { settingsGroups: Record<string, string> }).settingsGroups;
+  expect(Object.keys(groups).sort()).toEqual(["about", "account", "all", "appearance", "font", "other", "security", "terminal"]);
+  for (const label of Object.values(groups)) expect(label.trim()).not.toBe("");
+  expect(groups.about).toContain("Introitus");
+});

@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "Kasalar",
+      "connections": "Bağlantılar",
+      "categories": "Kasa kategorileri",
+      "liveSessions": "Açık oturumlar",
+      "recentConnections": "Son bağlantılar",
+      "noRecentConnections": "Son bağlantı yok",
+      "status": {
+        "connecting": "Bağlanıyor…",
+        "connected": "Bağlandı",
+        "disconnected": "Bağlantı kesildi",
+        "error": "Hata"
+      }
+    },
     "tabBar": {
       "terminal": "Terminal",
       "sftp": "SFTP",

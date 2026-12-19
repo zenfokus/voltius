@@ -26,7 +26,7 @@ function getPages(t: TFunction): { page: MorePage; label: string; icon: string }
   ];
 }
 
-export default function MobileMoreScreen() {
+export default function MobileMoreScreen({ categories = false, onNavigate }: { categories?: boolean; onNavigate?: () => void }) {
   const { t } = useTranslation();
   const PAGES = getPages(t);
   const push = useMobileNavStore((s) => s.push);
@@ -45,8 +45,21 @@ export default function MobileMoreScreen() {
 
   return (
     <div className="flex-1 flex flex-col overflow-hidden">
-      <MobileHeader />
+      {!categories && <MobileHeader />}
       <div className="flex-1 overflow-y-auto py-2">
+        {categories && ([
+          ["hosts", t("common.entity.hosts"), "lucide:server"],
+          ["snippets", t("common.entity.snippets"), "lucide:braces"],
+          ["sftp", t("mobile.tabBar.sftp"), "lucide:folder-open"],
+        ] as const).map(([tab, label, icon]) => (
+          <button key={tab} data-vault-category={tab}
+            className="w-full flex items-center gap-3 px-4 py-3.5 text-left"
+            onClick={() => { useMobileNavStore.getState().setTab(tab); onNavigate?.(); }}>
+            <Icon icon={icon} width={20} />
+            <span className="flex-1 text-sm font-medium">{label}</span>
+            <Icon icon="lucide:chevron-right" width={16} />
+          </button>
+        ))}
         {activeVault && (
           <button
             data-more-page="vault-settings"

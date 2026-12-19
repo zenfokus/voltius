@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "保管庫",
+      "connections": "接続",
+      "categories": "保管庫のカテゴリ",
+      "liveSessions": "開いているセッション",
+      "recentConnections": "最近の接続",
+      "noRecentConnections": "最近の接続はありません",
+      "status": {
+        "connecting": "接続中…",
+        "connected": "接続済み",
+        "disconnected": "切断済み",
+        "error": "エラー"
+      }
+    },
     "tabBar": {
       "terminal": "ターミナル",
       "sftp": "SFTP",

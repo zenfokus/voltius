@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "保险库",
+      "connections": "连接",
+      "categories": "保险库分类",
+      "liveSessions": "打开的会话",
+      "recentConnections": "最近连接",
+      "noRecentConnections": "暂无最近连接",
+      "status": {
+        "connecting": "连接中…",
+        "connected": "已连接",
+        "disconnected": "已断开",
+        "error": "错误"
+      }
+    },
     "tabBar": {
       "terminal": "终端",
       "sftp": "SFTP",

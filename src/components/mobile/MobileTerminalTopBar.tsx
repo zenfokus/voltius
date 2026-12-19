@@ -6,7 +6,7 @@ import NewSessionSheet from "./sheets/NewSessionSheet";
 import { Icon } from "@iconify/react";
 import { useTranslation } from "react-i18next";
 import { useSessionStore } from "@/stores/sessionStore";
-import { useMobileNavStore } from "@/stores/mobileNavStore";
+import { leaveMobileTerminal } from "./mobileNavigation";
 import { useTerminalPanelItems } from "./terminalPanelItems";
 import { NotificationBell } from "@/components/notifications/NotificationBell";
 import { PickerSurface } from "@/components/shared/PickerSurface";
@@ -30,8 +30,6 @@ export default function MobileTerminalTopBar() {
   const sessions = useMobileSessions();
   const activeSessionId = useSessionStore((s) => s.activeSessionId);
   const setActive = useSessionStore((s) => s.setActive);
-  const setTab = useMobileNavStore((s) => s.setTab);
-  const exitTo = useMobileNavStore((s) => s.lastNonTerminalTab);
   const [switcherOpen, setSwitcherOpen] = useState(false);
   const snippetBarVisible = useMobileTerminalPreferences((s) => s.snippetBarVisible);
   const setSnippetBarVisible = useMobileTerminalPreferences((s) => s.setSnippetBarVisible);
@@ -63,7 +61,7 @@ export default function MobileTerminalTopBar() {
     >
       <button
         data-mobile-terminal-exit
-        onClick={() => setTab(exitTo)}
+        onClick={leaveMobileTerminal}
         className="vt-icon-btn text-(--t-text-primary)"
         aria-label={t("mobile.terminalTopBar.exitAriaLabel")}
       >

@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "Trezory",
+      "connections": "Připojení",
+      "categories": "Kategorie trezoru",
+      "liveSessions": "Otevřené relace",
+      "recentConnections": "Nedávná připojení",
+      "noRecentConnections": "Žádná nedávná připojení",
+      "status": {
+        "connecting": "Připojování…",
+        "connected": "Připojeno",
+        "disconnected": "Odpojeno",
+        "error": "Chyba"
+      }
+    },
     "tabBar": {
       "terminal": "Terminál",
       "sftp": "SFTP",

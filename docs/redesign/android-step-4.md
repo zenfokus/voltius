@@ -1,0 +1,89 @@
+# Android-Redesign · Etappe 4: Navigation
+
+Stand: Etappe 4/6 Navigation abgeschlossen · nächster Schritt: Etappe 5 Settings separat beauftragen · 2026-12-19
+
+## Alltag
+
+- Bottom-Nav: **Vaults · Connections · Settings**, ausschließlich Icons mit
+  übersetzten `aria-label`s. Seitenhintergrund ohne eigene Fläche, Schatten oder
+  obere Trennlinie; gleichmäßig verteilte Touch-Ziele mindestens 48 × 48 dp.
+  Aktives Icon kräftiger in `--t-text-bright`, inaktive Icons in `--t-text-dim`.
+  Tonale Pille 56 × 36 dp, Radius 18 px, `--m-surface-3`; keine Akzentfüllung.
+  Höhe 64 dp zuzüglich unterer Safe-Area; vorhandene Ein-/Ausblendanimation bleibt.
+- **Vaults** zeigt weiterhin Hosts inklusive Vault-Wahl, Suche, Ordnern,
+  angepinnten und zuletzt verwendeten Hosts. **Vault-Kategorien** klappt eine
+  Kategorienliste auf: Hosts, Snippets, SFTP und sämtliche bisherigen More-Ziele.
+  Keychain, Port Forwarding, Known Hosts, Mitglieder, Logs, Vault-Verwaltung,
+  Account/Anmeldung, Import/Export und Einstellungen bleiben dadurch erreichbar.
+  Die Liste verwendet denselben Inhalt wie Settings und wird erst beim Öffnen
+  gemountet. Snippets und SFTP besitzen einen Rückweg zu Vaults.
+- **Connections** zeigt sämtliche offenen Terminal-Sessions als reaktive Karten
+  mit Host beziehungsweise Session-Titel und übersetztem Status. Datenbank- und
+  Desktop-Pane-Sessions bleiben in ihren bisherigen Navigationswegen.
+  **Recent connections** zeigt maximal fünf zuletzt verwendete Terminal-Hosts
+  im bestehenden Vault-/Preview-Scope, absteigend nach `last_used_at`.
+  Tippen auf eine Session aktiviert sie und öffnet das Terminal; Tippen auf
+  einen letzten Host nutzt unverändert `useOpenHost`, inklusive Preview-Sperren.
+- **Settings** enthält den bisherigen More-/Settings-Inhalt. Native neue
+  Einstellungsseiten gehören zur separaten Etappe 5.
+- **Terminal** ist ein Vollbild-Overlay ohne sichtbare Bottom-Nav. Zurück-Pfeil
+  und Android-Zurück führen zum vorherigen Tab, einschließlich Connections.
+  Auch der leere Terminalzustand besitzt einen Zurück-Pfeil.
+- **Sessions-Dock** erscheint erst nach Verlassen des Terminals bei weiterhin
+  offenen Terminal-Sessions, direkt über der Icon-Leiste als vollständig
+  gerundete Pille. Links Status-Punkt und aktive Session, rechts Status;
+  Tippen öffnet das Terminal. Falls die aktive Session kein Terminal ist,
+  zeigt es die erste vorhandene Terminal-Session. Ohne Sessions oder bei
+  Vollbildseiten verschwindet es. Snackbars berücksichtigen die Dock-Höhe.
+
+## Dateien
+
+- `src/components/mobile/BottomTabBar.tsx`: drei Icon-Ziele, tonaler Indikator,
+  Badge für Terminal-Sessions, Safe-Area und zugängliche Namen.
+- `src/components/mobile/MobileSegmentedButtons.tsx`: bisherige Akzentfarbe
+  lokal behalten, unabhängig vom neuen neutralen Bottom-Nav-Indikator.
+- `src/components/mobile/mobileNavigation.ts`: reine mobile Darstellungszustände
+  für Connections, Terminal-Rückkehr und Dock; Adapter zum bestehenden Nav-Store.
+  Interne Ziele `hosts`, `terminal`, `snippets`, `sftp`, `more` bleiben für
+  bestehende Aufrufer erhalten; bestehender Datenbank-Schließschutz bleibt aktiv.
+- `src/components/mobile/MobileShell.tsx`, `MobileTerminalTopBar.tsx`,
+  `screens/MobileTerminalScreen.tsx`: Overlay, Rückkehr, Android-Back und Dock.
+  `MobileSessionLayer` und `MobileSessionView` bleiben unverändert und gemountet.
+- `src/components/mobile/MobileSessionCard.tsx`,
+  `screens/MobileConnectionsScreen.tsx`: gemeinsame Karten für Live-Liste und
+  Dock; bestehende Helfer für Session-Auswahl, Status und letzte Hosts.
+- `src/components/mobile/MobileVaultCategories.tsx`,
+  `screens/MobileHostsScreen.tsx`, `screens/MobileMoreScreen.tsx`,
+  `panels/MobileSftpScreen.tsx`: Kategorien und Rückwege.
+- `src/components/mobile/mobileNavigation.test.tsx`,
+  `MobileShell.preview.test.tsx`: Tab-Ziele, Erreichbarkeit, Scope und Recent-
+  Reihenfolge, reaktiver Status, Datenbank-Schließschutz, Overlay, Android-Back,
+  Erhalt der Session-Layer, Dock-Lebenszyklus und Icon-/Pillen-Gestaltung.
+- `src/i18n/locales/{cs,de,en,fr,ja,pt,pt-PT,ru,tr,zh,zh-TW}/mobile.json` und
+  `src/components/mobile/screens/mobileNavigationStrings.test.ts`:
+  Navigations-/Statuslabels in allen zwölf aufgelösten Mobile-Locales,
+  einschließlich pt-BR über den bestehenden pt-Fallback.
+
+## Verifikation
+
+- `npx --no-install vitest run src/components/mobile src/components/shared
+  --maxWorkers=2 --reporter=verbose`: **116 Dateien, 882 Tests grün**,
+  einschließlich aller zwölf aufgelösten Mobile-Locales und Fallbacks.
+- `npx --no-install tsc --noEmit`: **grün** nach allen Code-/Teständerungen.
+- Zusätzliche JSON-/Navigationslabel-/Statusprüfung: **11 Locale-Dateien grün**.
+- `git diff --check`: **grün**; Diff auf vermeidbare Kopien geprüft.
+- Bestehende Test-Hinweise zu nicht vorhandener Tauri-`invoke`-Bridge im
+  DOM-Testlauf bleiben ohne fehlgeschlagene Tests. Zwei Worker wie in Etappe 3
+  begrenzen die Parallelität für die vorhandenen Header-/SFTP-Tests.
+- Keine Abhängigkeiten oder Lockfiles geändert.
+
+## Grenzen und offene Punkte
+
+- Kein Android-Gerätetest oder visueller Geräteabgleich ausgeführt.
+- Session-Karten zeigen Host und Status gemäß beauftragter Alternative.
+  Kein zusätzlicher Zugriff auf Terminal-Puffer oder Terminal-Ausgaben.
+- Kein neues Quick-Connect-Feld im Connections-Tab; vorhandene Host-Auswahl
+  und Verbindungswege bleiben nutzbar. Neue Settings-Seiten folgen in Etappe 5.
+- Terminal-/SSH-Logik, Hardware-Keyboard-Erkennung, zentrale Stores und
+  Desktop-Komponenten unverändert. Kein Push oder Rollout.
+- Bereits vorhandene unversionierte `paseo.json` nicht Teil des Commits.

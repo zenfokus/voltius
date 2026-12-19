@@ -1,0 +1,144 @@
+import { afterEach, beforeEach, expect, test, vi } from "vitest";
+import { cleanup, render, fireEvent, screen, act } from "@testing-library/react";
+import { useMobileNavStore, setDatabaseCloseGuard } from "@/stores/mobileNavStore";
+import { useSessionStore } from "@/stores/sessionStore";
+import { useConnectionStore } from "@/stores/connectionStore";
+import { useVaultStore } from "@/stores/vaultStore";
+import { leaveMobileTerminal, observeMobileNavigation, selectMobileTab, useMobileNavigation } from "./mobileNavigation";
+import BottomTabBar from "./BottomTabBar";
+import MobileConnectionsScreen from "./screens/MobileConnectionsScreen";
+import MobileVaultCategories from "./MobileVaultCategories";
+
+vi.mock("@iconify/react", () => ({ Icon: () => null }));
+vi.mock("react-i18next", () => ({
+  useTranslation: () => ({ t: (key: string) => key }),
+  initReactI18next: { type: "3rdParty", init: () => {} },
+}));
+vi.mock("./MobileHeader", () => ({ default: () => null }));
+vi.mock("./useOpenHost", () => ({ useOpenHost: () => openHost }));
+const openHost = vi.fn();
+let stop: () => void;
+beforeEach(() => {
+  useMobileNavStore.setState({ tab: "hosts", lastNonTerminalTab: "hosts", stack: [], sheet: null });
+  useMobileNavigation.setState({ connections: false, returnConnections: false, docked: false });
+  useSessionStore.setState({ sessions: [], activeSessionId: null });
+  useVaultStore.setState({ selectedVaultIds: ["personal"], vaults: [] });
+  useConnectionStore.setState({ connections: [], teamConnections: {} });
+  openHost.mockClear();
+  stop = observeMobileNavigation();
+});
+afterEach(() => { cleanup(); stop(); setDatabaseCloseGuard(() => false); });
+
+const ssh = { id: "s1", connectionId: "c1", connectionName: "server", status: "connected", type: "ssh" } as const;
+
+test("three tabs keep legacy destinations under Vaults and badge terminal sessions only", () => {
+  useSessionStore.setState({ sessions: [ssh, { ...ssh, id: "db", type: "database" }] });
+  const view = render(<BottomTabBar />);
+  expect(view.container.querySelectorAll("[data-mobile-tab]")).toHaveLength(3);
+  fireEvent.click(screen.getByLabelText("mobile.navigation.connections"));
+  expect(view.container.querySelector('[data-mobile-tab="connections"]')?.getAttribute("aria-current")).toBe("page");
+  expect(screen.getByText("1")).toBeTruthy();
+  fireEvent.click(screen.getByLabelText("mobile.more.settings"));
+  expect(useMobileNavStore.getState().tab).toBe("more");
+  act(() => useMobileNavStore.getState().setTab("sftp"));
+  expect(view.container.querySelector('[data-mobile-tab="vaults"]')?.getAttribute("aria-current")).toBe("page");
+});
+
+test.each(["vaults", "connections", "settings"] as const)("terminal exit returns to %s, including Android's shared exit action", (tab) => {
+  useSessionStore.setState({ sessions: [ssh] });
+  selectMobileTab(tab);
+  useMobileNavStore.getState().setTab("terminal");
+  leaveMobileTerminal();
+  expect(useMobileNavStore.getState().tab).toBe(tab === "settings" ? "more" : "hosts");
+  expect(useMobileNavigation.getState().connections).toBe(tab === "connections");
+  expect(useMobileNavigation.getState().docked).toBe(true);
+});
+
+test("opening sheets and pushed pages preserves the Connections root", () => {
+  selectMobileTab("connections");
+  useMobileNavStore.getState().openSheet({ kind: "vault-switcher" });
+  useMobileNavStore.getState().closeSheet();
+  useMobileNavStore.getState().push({ kind: "account" });
+  useMobileNavStore.getState().pop();
+  expect(useMobileNavigation.getState().connections).toBe(true);
+});
+
+test("live cards follow status changes, filter pane sessions, and activate the tapped terminal", () => {
+  useSessionStore.setState({ sessions: [ssh, { ...ssh, id: "s2", status: "connecting" }, { ...ssh, id: "db", type: "database" }] });
+  selectMobileTab("connections");
+  const view = render(<MobileConnectionsScreen />);
+  expect(view.container.querySelectorAll("[data-mobile-live-session]")).toHaveLength(2);
+  act(() => useSessionStore.setState({ sessions: [{ ...ssh, status: "disconnected" }] }));
+  expect(screen.getByText("mobile.navigation.status.disconnected")).toBeTruthy();
+  fireEvent.click(screen.getByText("server"));
+  expect(useSessionStore.getState().activeSessionId).toBe("s1");
+  expect(useMobileNavStore.getState().tab).toBe("terminal");
+  leaveMobileTerminal();
+  expect(useMobileNavigation.getState().connections).toBe(true);
+});
+
+test("recent terminals use shared ordering, selected vault scope, and host opening", () => {
+  useConnectionStore.setState({ connections: [
+    { id: "old", name: "old", last_used_at: "2026-01-01" },
+    { id: "new", name: "new", last_used_at: "2026-12-01" },
+    { id: "other", name: "other", vault_id: "other", last_used_at: "2026-12-19" },
+    { id: "ftp", name: "ftp", connection_type: "ftp", last_used_at: "2026-12-19" },
+  ] as never });
+  const view = render(<MobileConnectionsScreen />);
+  expect([...view.container.querySelectorAll("[data-mobile-recent-connection]")].map((e) => e.getAttribute("data-mobile-recent-connection"))).toEqual(["new", "old"]);
+  fireEvent.click(screen.getByText("new"));
+  expect(openHost).toHaveBeenCalledWith("new");
+});
+
+test("Vault categories keep all previous More targets and both former standalone tabs reachable", () => {
+  const view = render(<MobileVaultCategories />);
+  fireEvent.click(screen.getByText("mobile.navigation.categories"));
+  for (const page of ["keychain", "port-forwarding", "known-hosts", "members", "logs", "settings", "import-export"]) {
+    expect(view.container.querySelector(`[data-more-page="${page}"]`)).not.toBeNull();
+  }
+  fireEvent.click(view.container.querySelector('[data-more-page="keychain"]')!);
+  expect(useMobileNavStore.getState().stack).toEqual([{ kind: "more-page", page: "keychain" }]);
+  act(() => useMobileNavStore.getState().pop());
+  fireEvent.click(view.container.querySelector('[data-vault-category="snippets"]')!);
+  expect(useMobileNavStore.getState().tab).toBe("snippets");
+  expect(screen.getByText("mobile.navigation.categories").getAttribute("aria-expanded")).toBe("false");
+  fireEvent.click(screen.getByText("mobile.navigation.categories"));
+  fireEvent.click(view.container.querySelector('[data-vault-category="sftp"]')!);
+  expect(useMobileNavStore.getState().tab).toBe("sftp");
+});
+
+
+test("leaving an empty terminal does not enable the sessions dock", () => {
+  useMobileNavStore.getState().setTab("terminal");
+  leaveMobileTerminal();
+  expect(useMobileNavigation.getState().docked).toBe(false);
+});
+
+
+test("tab selection respects the existing database close guard", () => {
+  useMobileNavStore.setState({ stack: [{ kind: "database", sessionId: "db", connectionId: "db-host" }] });
+  setDatabaseCloseGuard(() => true);
+  selectMobileTab("connections");
+  expect(useMobileNavigation.getState().connections).toBe(false);
+  expect(useMobileNavStore.getState().stack).toHaveLength(1);
+});
+
+
+test("icon navigation uses accessible names, neutral pills, and safe bottom spacing", () => {
+  const view = render(<BottomTabBar />);
+  expect(screen.queryByText("mobile.navigation.vaults")).toBeNull();
+  expect(screen.getByRole("button", { name: "mobile.navigation.vaults" })).toBeTruthy();
+  const nav = view.container.querySelector("nav")!;
+  expect(nav.style.background).toBe("");
+  expect(nav.style.borderTop).toBe("");
+  expect(nav.style.boxShadow).toBe("");
+  expect(nav.style.paddingBottom).toBe("var(--vt-safe-bottom)");
+  const active = view.container.querySelector<HTMLElement>('[data-mobile-tab="vaults"]')!;
+  expect(active.style.color).toBe("var(--t-text-bright)");
+  expect(active.className).toContain("min-h-12");
+  expect(active.className).toContain("min-w-12");
+  const pill = active.querySelector<HTMLElement>("[data-mobile-tab-indicator]")!;
+  expect(pill.style.background).toBe("var(--m-surface-3)");
+  expect(pill.parentElement!.className).toContain("w-14 h-9 rounded-[18px]");
+  expect(view.container.innerHTML).not.toContain("var(--t-accent)");
+});

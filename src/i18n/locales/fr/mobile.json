@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "Coffres",
+      "connections": "Connexions",
+      "categories": "Catégories du coffre",
+      "liveSessions": "Sessions ouvertes",
+      "recentConnections": "Connexions récentes",
+      "noRecentConnections": "Aucune connexion récente",
+      "status": {
+        "connecting": "Connexion…",
+        "connected": "Connecté",
+        "disconnected": "Déconnecté",
+        "error": "Erreur"
+      }
+    },
     "tabBar": {
       "terminal": "Terminal",
       "sftp": "SFTP",

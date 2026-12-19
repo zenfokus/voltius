@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "Хранилища",
+      "connections": "Подключения",
+      "categories": "Категории хранилища",
+      "liveSessions": "Открытые сеансы",
+      "recentConnections": "Недавние подключения",
+      "noRecentConnections": "Нет недавних подключений",
+      "status": {
+        "connecting": "Подключение…",
+        "connected": "Подключено",
+        "disconnected": "Отключено",
+        "error": "Ошибка"
+      }
+    },
     "tabBar": {
       "terminal": "Терминал",
       "sftp": "SFTP",

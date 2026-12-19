@@ -13,6 +13,7 @@ import { useUIStore } from "@/stores/uiStore";
 import { useEditorStore, type EditorDoc } from "@/stores/editorStore";
 import MobileEditorScreen from "./MobileEditorScreen";
 import { formatTransferProgress, type FileEntry } from "@/components/filetransfer/SFTPTypes";
+import { selectMobileTab } from "../mobileNavigation";
 import MobilePanelHeader from "./MobilePanelHeader";
 import MobileSftpPane, { type PaneDrop } from "./MobileSftpPane";
 import { useFileDrop } from "./useFileDrop";
@@ -175,7 +176,7 @@ export default function MobileSftpScreen({ presetConnectionId, asTab, visible = 
       {/* Selection mode: the owning pane portals its contextual bar here, in place of the top bar. */}
       <div ref={setHeaderSlot} className="contents" data-sftp-header-slot />
       {sel.pane == null && (
-        <MobilePanelHeader title={t("mobile.tabBar.sftp")} hideBack={asTab} right={(
+        <MobilePanelHeader title={t("mobile.tabBar.sftp")} onBack={asTab ? () => selectMobileTab("vaults") : undefined} right={(
           <span className="flex items-center">
             <button data-sftp-two-panes={twoPanes ? "on" : "off"} aria-pressed={twoPanes} onClick={toggleTwoPanes}
               aria-label={paneToggleLabel} title={paneToggleLabel}

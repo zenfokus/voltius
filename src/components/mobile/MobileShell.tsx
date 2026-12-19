@@ -1,3 +1,7 @@
+import { useBackInterceptor } from "@/hooks/useBackInterceptor";
+import { observeMobileNavigation, leaveMobileTerminal, useMobileNavigation, selectMobileTab } from "./mobileNavigation";
+import MobileConnectionsScreen from "./screens/MobileConnectionsScreen";
+import MobileSessionCard from "./MobileSessionCard";
 import { useEffect } from "react";
 import { PreviewContentScope } from "@/hooks/previewScope";
 import BottomTabBar from "./BottomTabBar";
@@ -47,7 +51,7 @@ import { useTranslation } from "react-i18next";
 import { useVaultStore } from "@/stores/vaultStore";
 import { useMobileNavStore } from "@/stores/mobileNavStore";
 import { useSessionStore } from "@/stores/sessionStore";
-import { useMobileSessionCount } from "./useMobileSessions";
+import { useMobileSessionCount, useMobileSessions } from "./useMobileSessions";
 import { DatabasePane } from "@/components/panes/DatabasePane";
 import { MobileDesktopScreen } from "@/components/mobile/screens/MobileDesktopScreen";
 import { useUIStore } from "@/stores/uiStore";
@@ -79,6 +83,10 @@ export default function MobileShell() {
   usePfToastBridge(openPortForwardingPage);
   useLauncherShortcuts();
   useSingleVaultSelection();
+  useEffect(observeMobileNavigation, []);
+  const connectionsTab = useMobileNavigation((s) => s.connections);
+  const docked = useMobileNavigation((s) => s.docked);
+  const sessions = useMobileSessions();
   const navTab = useMobileNavStore((s) => s.tab);
   const stack = useMobileNavStore((s) => s.stack);
   const sheet = useMobileNavStore((s) => s.sheet);
@@ -101,6 +109,9 @@ export default function MobileShell() {
   const tab = useFadeThrough(navTab, stack.length === 0 && !transition,
     () => document.querySelector<HTMLElement>("[data-mobile-tab-content]"));
   const hasSessions = useMobileSessionCount() > 0;
+  useEffect(() => {
+    if (!hasSessions) useMobileNavigation.setState({ docked: false });
+  }, [hasSessions]);
   const activeSessionId = useSessionStore((s) => s.activeSessionId);
   const keysDrawerOpen = useUIStore((s) => s.terminalKeysDrawerOpen);
   const hwKeyboard = useHardwareKeyboard();
@@ -127,7 +138,10 @@ export default function MobileShell() {
   // Never while the blocked panel is up — it covers the screens, so dropping the tab
   // bar as well would leave the member no way off the vault at all.
   const immersive = tab === "terminal" && hasSessions && !top && !blockedTeamVault;
-  const tabBarVisible = !immersive && !top;
+  const tabBarVisible = !top && (tab !== "terminal" || !!blockedTeamVault);
+  useBackInterceptor(navTab === "terminal" && !top && !sheet, leaveMobileTerminal);
+  useBackInterceptor(connectionsTab && !top && !sheet, () => selectMobileTab("vaults"));
+  const dockSession = sessions.find((session) => session.id === activeSessionId) ?? sessions[0];
   const terminalVisible = tab === "terminal" && tabScreen;
   // SFTP tab is always-mounted (below) so its connections/cwd survive tab switches; this only gates visibility.
   const sftpVisible = !terminalVisible && tab === "sftp" && tabScreen;
@@ -214,7 +228,8 @@ export default function MobileShell() {
                 unmounting them would drop a live terminal or an SFTP connection. */}
             {!terminalVisible && tab !== "sftp" && !blockedTeamVault && (
               <div className="absolute inset-0 flex flex-col bg-(--t-bg-base)" style={{ overflow: "clip" }} data-mobile-tab-screen>
-                {tab === "hosts" && tabScreen && <MobileHostsScreen />}
+                {tab === "hosts" && tabScreen && (connectionsTab ? <MobileConnectionsScreen /> : <MobileHostsScreen />)}
+                {tab === "snippets" && <button className="px-4 py-2 text-left text-sm" onClick={() => selectMobileTab("vaults")}>← {t("mobile.navigation.vaults")}</button>}
                 {tab === "snippets" && tabScreen && <MobileSnippetsScreen />}
                 {tab === "more" && tabScreen && <MobileMoreScreen />}
               </div>
@@ -253,6 +268,9 @@ export default function MobileShell() {
           )}
         </PreviewContentScope>
       </div>
+      {docked && tabBarVisible && dockSession && !blockedTeamVault && (
+        <PreviewContentScope><MobileSessionCard session={dockSession} dock /></PreviewContentScope>
+      )}
       {draftDocked && <MobileViewAsDraftBar safeBottom={!tabBarVisible && !keyboardVisible} />}
       {/* Hide the tab bar while a full-screen page is pushed — it would otherwise sit
           visible-but-covered under the overlay, and tapping a tab silently clears the stack.

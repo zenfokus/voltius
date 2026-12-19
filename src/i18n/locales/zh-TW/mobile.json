@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "保險庫",
+      "connections": "連線",
+      "categories": "保險庫分類",
+      "liveSessions": "開啟的工作階段",
+      "recentConnections": "最近連線",
+      "noRecentConnections": "沒有最近連線",
+      "status": {
+        "connecting": "連線中…",
+        "connected": "已連線",
+        "disconnected": "已中斷",
+        "error": "錯誤"
+      }
+    },
     "tabBar": {
       "terminal": "終端機",
       "sftp": "SFTP",

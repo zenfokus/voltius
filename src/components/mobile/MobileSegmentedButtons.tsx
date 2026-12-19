@@ -1,6 +1,6 @@
 import { Icon } from "@iconify/react";
 import type { PillOption } from "@/components/shared/Pills";
-import { INDICATOR_BG } from "./BottomTabBar";
+const INDICATOR_BG = "color-mix(in srgb, var(--t-accent) 24%, transparent)";
 
 const OUTLINE = "color-mix(in srgb, var(--t-text-primary) 30%, transparent)";
 

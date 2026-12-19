@@ -1,5 +1,19 @@
 {
   "mobile": {
+    "navigation": {
+      "vaults": "Vaults",
+      "connections": "Connections",
+      "categories": "Vault categories",
+      "liveSessions": "Live sessions",
+      "recentConnections": "Recent connections",
+      "noRecentConnections": "No recent connections",
+      "status": {
+        "connecting": "Connecting…",
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "error": "Error"
+      }
+    },
     "tabBar": {
       "terminal": "Terminal",
       "sftp": "SFTP",

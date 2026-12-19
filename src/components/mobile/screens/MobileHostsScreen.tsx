@@ -12,8 +12,6 @@ import { useHostPingStore } from "@/stores/hostPingStore";
 import { useEffectivePinnedPredicate } from "@/hooks/useEffectivePinned";
 import { connectionDisplayName } from "@/utils/connectionDisplayName";
 import { ConnectionAvatar } from "@/components/shared/ConnectionAvatar";
-import { StatusDot } from "@/components/shared/StatusDot";
-import { pingStatusMotion, pingStatusTone } from "@/utils/statusTone";
 import { scopeItems } from "@/components/mobile/folders/mobileFolderCore";
 import { folderItemCounter } from "@/utils/folderTree";
 import { useMobileFolderScope } from "@/components/mobile/folders/useMobileFolderScope";
@@ -44,6 +42,11 @@ import { searchMatcher } from "@/utils/search";
 import { ManagedBadge } from "@/components/sshConfig/ManagedHost";
 import { EnvironmentPill } from "@/components/shared/HostPill";
 import { databaseSubtitle, isDatabaseProtocol } from "@/utils/connectionType";
+
+/** The card edge replaces the corner dot: green reachable, grey unreachable, nothing while unknown. */
+function hostEdgeStatus(ping: string | undefined): "on" | "off" | undefined {
+  return ping === "up" ? "on" : ping === "down" ? "off" : undefined;
+}
 
 function MobileHostRow({
   c,
@@ -80,19 +83,9 @@ function MobileHostRow({
       onLong={() => onActions(c.id)}
       actionsLabel={t("common.action.moreOptions")}
       onActions={() => onActions(c.id)}
-      leading={
-        <span className="relative shrink-0">
-          <ConnectionAvatar connection={c} size={40} />
-          {showPingDot && (
-            <StatusDot
-              tone={pingStatusTone(pingStatus)}
-              motion={pingStatusMotion(pingStatus)}
-              halo="var(--t-bg-base)"
-              corner
-            />
-          )}
-        </span>
-      }
+      variant="card"
+      status={showPingDot ? hostEdgeStatus(pingStatus) : undefined}
+      leading={<ConnectionAvatar connection={c} size={40} radius={10} />}
       title={
         <>
           <span className="truncate">{name}</span>

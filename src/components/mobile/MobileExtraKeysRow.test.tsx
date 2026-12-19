@@ -1,6 +1,8 @@
 import { describe, test, expect, afterEach, beforeEach, vi } from "vitest";
 import { render, cleanup, fireEvent, act } from "@testing-library/react";
 import { useSessionStore } from "@/stores/sessionStore";
+import { initialLatch, type LatchValue } from "@/stores/modifierLatchCore";
+import { useModifierLatchStore } from "@/stores/modifierLatchStore";
 import { KEY_HOLD_MS } from "./extraKeysCore";
 
 const sendSpecialKey = vi.fn();
@@ -18,6 +20,7 @@ const popup = () => document.body.querySelector("[data-mobile-key-alt-popup]");
 beforeEach(() => {
   vi.useFakeTimers();
   sendSpecialKey.mockClear();
+  useModifierLatchStore.setState(initialLatch);
   useSessionStore.setState({ activeSessionId: "s1" });
 });
 afterEach(() => { cleanup(); vi.useRealTimers(); });
@@ -79,5 +82,28 @@ describe("MobileExtraKeysRow drawer toggle", () => {
     expect(toggle.getAttribute("aria-pressed")).toBe("true");
     fireEvent.click(toggle);
     expect(useUIStore.getState().terminalKeysDrawerOpen).toBe(false);
+  });
+});
+
+describe("MobileExtraKeysRow modifier presentation", () => {
+  test.each<{ value: LatchValue; pressed: string; background: string; color: string }>([
+    { value: "off", pressed: "false", background: "var(--m-key-bg)", color: "var(--t-text-primary)" },
+    { value: "armed", pressed: "true", background: "var(--m-key-armed)", color: "var(--t-accent)" },
+    { value: "locked", pressed: "true", background: "var(--t-accent)", color: "var(--t-on-accent)" },
+  ])("exposes the $value state for Ctrl and Alt", async ({ value, pressed, background, color }) => {
+    useModifierLatchStore.setState({ ctrl: value, alt: value });
+    const { default: Row } = await import("./MobileExtraKeysRow");
+    const { container } = render(<Row />);
+    for (const [mod, label] of [["ctrl", "Ctrl"], ["alt", "Alt"]]) {
+      const key = container.querySelector<HTMLButtonElement>(`[data-mobile-key="${mod}"]`)!;
+      expect(key.getAttribute("data-latch")).toBe(value);
+      expect(key.getAttribute("aria-pressed")).toBe(pressed);
+      expect(key.getAttribute("aria-label")).toBe(`${label} (${value})`);
+      expect(key.style.background).toBe(background);
+      expect(key.style.color).toBe(color);
+      expect(key.style.border).toBe("");
+      expect(key.style.boxShadow).toBe(value === "armed" ? "inset 0 0 0 1.5px var(--t-accent)" : "");
+      expect(key.querySelector("[data-mobile-key-lock]") !== null).toBe(value === "locked");
+    }
   });
 });

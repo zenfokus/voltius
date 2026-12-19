@@ -51,7 +51,7 @@ export default function MobileTerminalTopBar() {
 
   return (
     <div
-      className="shrink-0 flex items-center h-12 border-b"
+      className="shrink-0 flex items-center h-(--m-bar-h) border-b"
       style={{ background: "var(--t-bg-chrome)", borderColor: "var(--t-border)" }}
     >
       <button
@@ -62,7 +62,7 @@ export default function MobileTerminalTopBar() {
       >
         <Icon icon="lucide:chevron-left" width={22} />
       </button>
-      <div ref={chipsRef} data-mobile-session-chips className="flex-1 flex items-center gap-1.5 overflow-x-auto pl-1 pr-2 h-full scrollbar-none">
+      <div ref={chipsRef} role="tablist" data-mobile-session-chips className="flex-1 flex items-center gap-1.5 overflow-x-auto pl-1 pr-2 h-full scrollbar-none">
         {sessions.map((s) => (
           <SessionChip key={s.id} session={s} active={s.id === activeSessionId} onActivate={() => setActive(s.id)} onLongPress={() => setActionsFor(s.id)} />
         ))}
@@ -125,11 +125,13 @@ function SessionChip({ session, active, onActivate, onLongPress }: {
   return (
     <span
       data-mobile-session-chip={session.id}
+      role="tab"
+      aria-selected={active}
       className="shrink-0 flex items-center gap-1.5 rounded-full pl-2.5 pr-1 h-8 text-xs font-medium whitespace-nowrap"
       style={{
-        background: active ? "var(--t-accent)" : "var(--t-bg-card)",
-        color: active ? "#fff" : "var(--t-text-primary)",
-        border: "1px solid var(--t-border)",
+        // Tonal, not accent-filled: white on the accent had ~2:1 contrast and shouted over the terminal.
+        background: active ? "var(--m-surface-3)" : "transparent",
+        color: active ? "var(--t-text-bright)" : "var(--t-text-dim)",
       }}
     >
       <StatusDot tone={sessionStatusTone(session.status)} size="sm" />

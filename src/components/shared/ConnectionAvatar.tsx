@@ -6,6 +6,8 @@ import { AvatarTile } from "@/components/shared/AvatarTile";
 interface Props {
   connection: Pick<Connection, "connection_type" | "serial_port" | "icon" | "distro" | "database">;
   size: number;
+  /** Corner radius in px; defaults to 20% of the size. */
+  radius?: number;
 }
 
 export function avatarIconName(iconKey: string, serial: boolean): string {
@@ -13,7 +15,7 @@ export function avatarIconName(iconKey: string, serial: boolean): string {
   return iconKey ? getConnectionIcon(iconKey) : "lucide:server";
 }
 
-export function ConnectionAvatar({ connection, size }: Props) {
+export function ConnectionAvatar({ connection, size, radius }: Props) {
   const isSerial = connection.connection_type === "serial" || !!connection.serial_port;
   const displayIcon = !isSerial ? connectionIconKey(connection) : null;
   const iconBg = displayIcon ? getConnectionIconColor(displayIcon) : null;
@@ -25,7 +27,7 @@ export function ConnectionAvatar({ connection, size }: Props) {
       base={base}
       icon={avatarIconName(displayIcon ?? "", isSerial)}
       size={size}
-      radius={Math.round(size * 0.2)}
+      radius={radius ?? Math.round(size * 0.2)}
       className="text-white"
     />
   );

@@ -74,8 +74,8 @@ export default function MobileExtraKeysRow({ keyboardOpen, target }: { keyboardO
       <span className="mt-2.5 flex">{k.icon ? <Icon icon={k.icon} width={16} /> : k.label}</span>
       {k.altLabel && (
         <sup data-mobile-key-alt-label aria-hidden
-          className="absolute top-[3px] right-1 text-3xs leading-none font-medium pointer-events-none"
-          style={{ color: altArmed?.key === k ? "var(--t-accent)" : "var(--t-text-secondary)" }}>
+          className="absolute top-[3px] right-1 text-[11px] leading-none font-medium pointer-events-none"
+          style={{ color: altArmed?.key === k ? "var(--t-accent)" : "var(--t-text-muted)" }}>
           {k.altLabel}
         </sup>
       )}
@@ -83,7 +83,7 @@ export default function MobileExtraKeysRow({ keyboardOpen, target }: { keyboardO
   );
 
   return (
-    <div data-mobile-extra-keys className="shrink-0 flex items-center gap-0.5 overflow-x-auto px-1 py-0.5 border-t scrollbar-none"
+    <div data-mobile-extra-keys className="shrink-0 flex items-center gap-0.5 min-w-0 px-1 border-t"
       style={{
         background: "var(--t-bg-chrome)", borderColor: "var(--t-border)",
         // Vertical travel belongs to the swipe-up alternates; the row itself only pans sideways.
@@ -94,11 +94,22 @@ export default function MobileExtraKeysRow({ keyboardOpen, target }: { keyboardO
         paddingBottom: keyboardOpen ? undefined : "calc(var(--spacing) * 0.5 + var(--vt-safe-bottom))",
       }}
       onMouseDown={noFocusSteal} onTouchStart={(e) => { noFocusSteal(e); keepKeyboardClosed(keyboardOpen); }}>
-      {keys.mods.map((mod) => (
-        <LatchKey key={mod} mod={mod} className={`${cls} font-semibold`}>{MOD_LABELS[mod]}</LatchKey>
-      ))}
-      {keys.lead.map((k) => <TapKey key={k.label} k={k} target={keys} className={cls} attr="data-mobile-key" />)}
-      {keys.row.map(renderKey)}
+      {keys.mods.length > 0 && (
+        <>
+          <div data-mobile-key-mods className="flex shrink-0 items-center gap-0.5 py-0.5">
+            {keys.mods.map((mod) => (
+              <LatchKey key={mod} mod={mod} className={`${cls} font-semibold`}>{MOD_LABELS[mod]}</LatchKey>
+            ))}
+          </div>
+          <div data-mobile-keys-separator aria-hidden className="w-px h-6 shrink-0 mx-0.5"
+            style={{ background: "var(--t-border)" }} />
+        </>
+      )}
+      <div data-mobile-keys-scroll className="flex flex-1 min-w-0 items-center gap-0.5 overflow-x-auto py-0.5 scrollbar-none">
+        {keys.lead.map((k) => <TapKey key={k.label} k={k} target={keys} className={cls} attr="data-mobile-key" />)}
+        {keys.row.map(renderKey)}
+        <DrawerToggle className={`${KEY_CLASS} font-medium`} keyboardOpen={keyboardOpen} />
+      </div>
       {altArmed && createPortal(
         <div data-mobile-key-alt-popup aria-hidden
           className="fixed z-[1000] pointer-events-none flex items-center justify-center h-14 px-3 rounded-xl text-xl font-semibold shadow-lg"
@@ -111,7 +122,6 @@ export default function MobileExtraKeysRow({ keyboardOpen, target }: { keyboardO
         </div>,
         document.body,
       )}
-      <DrawerToggle className={`${KEY_CLASS} font-medium`} keyboardOpen={keyboardOpen} />
     </div>
   );
 }

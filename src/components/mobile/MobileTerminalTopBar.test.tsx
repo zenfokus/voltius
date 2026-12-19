@@ -33,3 +33,20 @@ test("a session chip carries the name the tab was given, not the connection", as
 
   expect(container.querySelector('[data-mobile-session-chip="s1"]')!.textContent).toContain("deploy");
 });
+
+test("session chips form a tablist and mark the active one", async () => {
+  useSessionStore.setState({
+    sessions: [
+      { id: "s1", connectionId: "c1", connectionName: "web-01", title: "web", status: "connected", type: "local" },
+      { id: "s2", connectionId: "c2", connectionName: "db-01", title: "db", status: "connected", type: "local" },
+    ],
+    activeSessionId: "s2",
+  });
+  const { default: MobileTerminalTopBar } = await import("./MobileTerminalTopBar");
+  const { container } = render(<MobileTerminalTopBar />);
+
+  expect(container.querySelector('[role="tablist"]')).not.toBeNull();
+  expect(container.querySelector('[data-mobile-session-chip="s2"]')!.getAttribute("aria-selected")).toBe("true");
+  expect(container.querySelector('[data-mobile-session-chip="s1"]')!.getAttribute("aria-selected")).toBe("false");
+});
+

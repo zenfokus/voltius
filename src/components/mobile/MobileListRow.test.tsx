@@ -64,3 +64,21 @@ describe("MobileListRow", () => {
     expect(onLong).not.toHaveBeenCalled();
   });
 });
+
+describe("MobileListRow card variant", () => {
+  test("renders a separate card with a status edge", () => {
+    const { container } = render(<MobileListRow {...base} variant="card" status="on" />);
+    const edge = container.querySelector("[data-row-status]");
+    expect(edge?.getAttribute("data-row-status")).toBe("on");
+    expect(container.querySelector("[data-mobile-thing='a1']")?.className).toContain("rounded-(--r-card)");
+  });
+
+  test("no status, no edge; the default row stays full-bleed", () => {
+    const card = render(<MobileListRow {...base} variant="card" />);
+    expect(card.container.querySelector("[data-row-status]")).toBeNull();
+    cleanup();
+    const row = render(<MobileListRow {...base} status="on" />);
+    expect(row.container.querySelector("[data-row-status]")).toBeNull();
+  });
+});
+

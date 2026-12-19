@@ -16,11 +16,12 @@ import { haptic } from "@/lib/haptics";
 import { useTerminalSettingsStore } from "@/stores/terminalSettingsStore";
 import { DRAWER_TABS, KEY_HOLD_MS, KEY_TAP_SLOP_PX, PALETTE, modTapAction, resolveExtraKeys, type DrawerKey, type ExtraKey, type KeyId } from "./extraKeysCore";
 
-/** 38 dp keys that share the width like an IME row (Termux-sized): all eleven fit a 412 dp phone. */
-export const KEY_CLASS = "relative flex-[1_0_34px] h-[38px] px-1 rounded-[9px] text-sm flex items-center justify-center";
+/** Token-sized key faces; the centred pseudo-element keeps touch targets at least 44 dp tall. */
+export const KEY_FACE_CLASS = "relative h-[var(--m-key-h)] rounded-[var(--r-key)] flex items-center justify-center before:absolute before:inset-x-0 before:top-1/2 before:-translate-y-1/2 before:h-full before:min-h-11 before:content-['']";
+export const KEY_CLASS = `${KEY_FACE_CLASS} flex-1 basis-9 shrink-0 min-w-9 px-1 text-sm`;
 
 export const KEY_STYLE: React.CSSProperties = {
-  background: "var(--t-bg-card)", color: "var(--t-text-primary)", border: "1px solid var(--t-border)",
+  background: "var(--m-key-bg)", color: "var(--t-text-primary)",
 };
 
 export const noFocusSteal = (e: React.SyntheticEvent) => e.preventDefault();
@@ -152,10 +153,15 @@ export function TapKey({ k, target, className, attr = "data-mobile-drawer-key" }
   );
 }
 
-function latchBackground(v: LatchValue): string {
-  if (v === "locked") return "var(--t-accent)";
-  return v === "armed" ? "color-mix(in srgb, var(--t-accent) 35%, var(--t-bg-card))" : "var(--t-bg-card)";
-}
+const LATCH_STYLE: Record<LatchValue, React.CSSProperties> = {
+  off: KEY_STYLE,
+  armed: {
+    ...KEY_STYLE,
+    background: "var(--m-key-armed)", color: "var(--t-accent)",
+    boxShadow: "inset 0 0 0 1.5px var(--t-accent)",
+  },
+  locked: { ...KEY_STYLE, background: "var(--t-accent)", color: "var(--t-on-accent)" },
+};
 
 /** Ctrl / Alt / Shift: tap arms it for one key, a double tap or a hold locks it, a tap turns it off. */
 export function LatchKey({ mod, className, children }: { mod: Modifier; className: string; children: ReactNode }) {
@@ -180,7 +186,8 @@ export function LatchKey({ mod, className, children }: { mod: Modifier; classNam
   const clearHold = () => { if (holdTimer.current) { clearTimeout(holdTimer.current); holdTimer.current = null; } };
 
   return (
-    <button data-mobile-key={mod} data-latch={value}
+    <button data-mobile-key={mod} data-latch={value} aria-pressed={isActive(value)}
+      aria-label={`${mod[0].toUpperCase()}${mod.slice(1)} (${value})`}
       onMouseDown={noFocusSteal}
       onTouchStart={(e) => {
         noFocusSteal(e);
@@ -195,10 +202,7 @@ export function LatchKey({ mod, className, children }: { mod: Modifier; classNam
       onTouchCancel={clearHold}
       onClick={(e) => { noFocusSteal(e); if (!isTouch()) tapMod(); }}
       className={className}
-      style={{
-        background: latchBackground(value),
-        color: isActive(value) ? "#fff" : "var(--t-text-primary)", border: "1px solid var(--t-border)",
-      }}>
+      style={LATCH_STYLE[value]}>
       {children}
       {value === "locked" && (
         <span data-mobile-key-lock aria-hidden className="absolute bottom-1 left-1/2 -translate-x-1/2 w-3 h-0.5 rounded-full bg-current" />

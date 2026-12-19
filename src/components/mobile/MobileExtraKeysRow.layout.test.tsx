@@ -3,7 +3,7 @@ import { render, cleanup, fireEvent } from "@testing-library/react";
 import { useSessionStore } from "@/stores/sessionStore";
 import { useTerminalSettingsStore } from "@/stores/terminalSettingsStore";
 import { useTeamSessionStore, type MultiplayerSessionState } from "@/stores/teamSessionStore";
-import { DEFAULT_EXTRA_KEYS } from "./extraKeysCore";
+import { PALETTE, resolveExtraKeys, DEFAULT_EXTRA_KEYS } from "./extraKeysCore";
 
 const h = vi.hoisted(() => ({ key: vi.fn(), write: vi.fn(), toast: vi.fn() }));
 vi.mock("@/services/appToast", () => ({ appToast: h.toast }));
@@ -71,5 +71,30 @@ describe("MobileExtraKeysRow saved layout", () => {
     tap(rowKey(container, "^W")!);
     expect(h.write).not.toHaveBeenCalled();
     expect(h.toast).toHaveBeenCalledWith("info", expect.any(String));
+  });
+});
+
+describe("MobileExtraKeysRow scrolling", () => {
+  test("keeps modifiers and separator outside the scrollable lead, row and toggle", () => {
+    const { container } = render(<MobileExtraKeysRow target={{
+      blocked: false, mods: ["ctrl", "alt"], lead: [PALETTE.Esc],
+      row: resolveExtraKeys(DEFAULT_EXTRA_KEYS), tabs: ["nav"], press: vi.fn(), send: vi.fn(),
+    }} />);
+    const row = container.querySelector<HTMLElement>("[data-mobile-extra-keys]")!;
+    const mods = row.querySelector<HTMLElement>("[data-mobile-key-mods]")!;
+    const scroll = row.querySelector<HTMLElement>("[data-mobile-keys-scroll]")!;
+    const separator = row.querySelector<HTMLElement>("[data-mobile-keys-separator]")!;
+    expect(row.style.touchAction).toBe("pan-x");
+    expect(row.className).not.toContain("overflow-x-auto");
+    expect(mods.className).toContain("shrink-0");
+    expect(mods.contains(rowKey(container, "ctrl"))).toBe(true);
+    expect(mods.contains(rowKey(container, "alt"))).toBe(true);
+    expect(mods.nextElementSibling).toBe(separator);
+    expect(separator.style.background).toBe("var(--t-border)");
+    expect(separator.className).toContain("w-px");
+    expect(scroll.className).toContain("overflow-x-auto");
+    expect(scroll.contains(rowKey(container, "Esc"))).toBe(true);
+    expect(scroll.contains(rowKey(container, "Tab"))).toBe(true);
+    expect(scroll.querySelector("[data-mobile-keys-drawer-toggle]")).not.toBeNull();
   });
 });

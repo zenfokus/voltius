@@ -8,7 +8,7 @@
 :root{
   /* Gemini-Palette "Voltius Midnight" */
   --bg-term:#070B14; --bg-base:#0C1220; --bg-chrome:#101829; --bg-card:#151F33; --bg-elev:#1C2A45; --bg-input:#111A2C;
-  --accent:#38D9E8; --on-accent:#041820; --ai:#A78BFA;
+  --accent:#38D9E8; --on-accent:#041820; --ai:#38D9E8;
   --t-bright:#F1F5F9; --t-primary:#CBD5E1; --t-dim:#7A8FA8;
   --border:rgba(255,255,255,.08); --ring:0 0 0 1px rgba(255,255,255,.08);
   --ok:#22C55E; --warn:#F59E0B; --err:#F87171;
@@ -18,7 +18,7 @@
 }
 [data-theme=light]{
   --bg-base:#F1F5F9; --bg-chrome:#FFFFFF; --bg-card:#FFFFFF; --bg-elev:#E8EEF6; --bg-input:#E2E8F0;
-  --accent:#0891B2; --on-accent:#FFFFFF; --ai:#7C3AED;
+  --accent:#0891B2; --on-accent:#FFFFFF; --ai:#0891B2;
   --t-bright:#0F172A; --t-primary:#1E293B; --t-dim:#64748B;
   --border:rgba(15,23,42,.08); --ring:0 0 0 1px rgba(15,23,42,.08);
   --ok:#16A34A; --warn:#D97706; --err:#DC2626;
@@ -29,7 +29,7 @@ body{background:var(--page);color:var(--t-primary);font-family:var(--font);paddi
 h1{font-size:28px;color:var(--t-bright);letter-spacing:-.02em}
 .top{max-width:1500px;margin:0 auto 28px;display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
 .top p{color:var(--t-dim);font-size:14px;margin-top:6px;max-width:760px;line-height:1.5}
-.toggle{display:flex;gap:4px;background:var(--bg-card);padding:4px;border-radius:99px;box-shadow:var(--ring)}
+.toggle{display:flex;gap:4px;background:var(--bg-card);padding:4px;border-radius:99px}
 .toggle button{border:0;background:none;color:var(--t-dim);padding:8px 16px;border-radius:99px;font:600 13px var(--font);cursor:pointer}
 .toggle button.on{background:var(--accent);color:var(--on-accent)}
 h2.sec{max-width:1500px;margin:44px auto 16px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--t-dim)}
@@ -53,25 +53,28 @@ svg.s{width:16px;height:16px}
 .vault{display:flex;align-items:center;gap:6px;font-weight:600;font-size:17px;color:var(--t-bright)}
 .vault small{font-weight:500;font-size:12px;color:var(--t-dim);margin-left:4px}
 .acts{display:flex;gap:14px;color:var(--t-primary)}
-.search{height:44px;border-radius:99px;background:var(--bg-input);display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--t-dim);font-size:14px;box-shadow:var(--ring)}
+.search{height:44px;border-radius:99px;background:var(--bg-card);display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--t-dim);font-size:14px}
 .search .qc{margin-left:auto;color:var(--accent)}
 .chips{display:flex;gap:8px;margin:12px 0 4px}
-.chip{padding:7px 14px;border-radius:99px;background:var(--bg-card);box-shadow:var(--ring);font-size:13px;font-weight:500;color:var(--t-primary);white-space:nowrap}
-.chip.on{background:color-mix(in srgb,var(--accent) 18%,var(--bg-card));color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 45%,transparent)}
-.label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t-dim);margin:16px 4px 8px}
+.chip{padding:7px 14px;border-radius:99px;background:var(--bg-card);font-size:13px;font-weight:500;color:var(--t-primary);white-space:nowrap}
+.chip.on{background:var(--t-bright);color:var(--bg-base)}
+.label{font-size:13px;font-weight:500;color:var(--t-dim);margin:18px 4px 8px}
 
 /* cards */
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.gcard{background:var(--bg-card);border-radius:var(--r-md);box-shadow:var(--ring);padding:12px;display:flex;align-items:center;gap:10px}
+.gcard{background:var(--bg-card);border-radius:var(--r-md);padding:12px;display:flex;align-items:center;gap:10px}
 .gcard .gi{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#fff}
 .gcard b{display:block;font-size:14px;color:var(--t-bright);font-weight:600}
 .gcard span{font-size:12px;color:var(--t-dim)}
-.group{background:var(--bg-card);border-radius:var(--r-md);box-shadow:var(--ring),0 4px 16px -8px rgba(0,0,0,.45);overflow:hidden}
+.group{background:var(--bg-card);border-radius:var(--r-md);overflow:hidden}
+.list{display:flex;flex-direction:column;gap:8px}
+.hcard{background:var(--bg-card);border-radius:var(--r-md);display:flex;align-items:center;gap:12px;padding:10px 12px;min-height:64px}
 .row{display:flex;align-items:center;gap:12px;padding:10px 12px;min-height:60px}
 .row+.row{border-top:1px solid var(--border)}
 .tile{width:42px;height:42px;border-radius:var(--r-sm);display:grid;place-items:center;color:#fff;font-weight:700;font-size:17px;position:relative;flex:none;
-  background-image:linear-gradient(145deg,rgba(255,255,255,.28),rgba(255,255,255,0) 55%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+  }
 .tile .dot{position:absolute;right:-3px;bottom:-3px;width:11px;height:11px;border-radius:50%;border:2px solid var(--bg-card);background:var(--ok)}
+.tile svg.i{width:24px;height:24px;stroke-width:1.6}
 .tile .dot.off{background:var(--t-dim)}
 .tile.sm{width:18px;height:18px;border-radius:5px;font-size:10px}
 .meta{flex:1;min-width:0}
@@ -80,10 +83,10 @@ svg.s{width:16px;height:16px}
 .lat{font:500 12px var(--mono);color:var(--t-dim);font-variant-numeric:tabular-nums}
 .pin{color:var(--warn)}
 .u{background:#E95420}.d{background:#A80030}.a{background:#1793D1}.k{background:#2496ED}.p{background:#E57000}.n{background:#5277C3}
-.fab{position:absolute;right:16px;bottom:128px;height:48px;padding:0 20px 0 16px;border-radius:var(--r-md);background:var(--accent);color:var(--on-accent);font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;box-shadow:0 8px 24px -6px rgba(0,0,0,.6)}
+.fab{position:absolute;right:16px;bottom:128px;height:48px;padding:0 20px 0 16px;border-radius:var(--r-md);background:var(--accent);color:var(--on-accent);font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;}
 
 /* dock + nav */
-.dock{position:absolute;left:14px;right:14px;bottom:74px;height:44px;border-radius:99px;background:color-mix(in srgb,var(--bg-elev) 88%,transparent);backdrop-filter:blur(16px);box-shadow:var(--ring),0 8px 20px -8px rgba(0,0,0,.6);display:flex;align-items:center;gap:10px;padding:0 14px 0 8px;font-size:13px;color:var(--t-bright)}
+.dock{position:absolute;left:14px;right:14px;bottom:74px;height:44px;border-radius:99px;background:var(--bg-elev);display:flex;align-items:center;gap:10px;padding:0 14px 0 8px;font-size:13px;color:var(--t-bright)}
 .dock .dot{width:9px;height:9px;border-radius:50%;background:var(--ok)}
 .dock .go{margin-left:auto;color:var(--accent);font-weight:600}
 .nav{height:64px;flex:none;background:var(--bg-chrome);border-top:1px solid var(--border);display:flex}
@@ -98,7 +101,7 @@ svg.s{width:16px;height:16px}
 .tbar{height:44px;flex:none;background:var(--bg-chrome);display:flex;align-items:center;gap:6px;padding:0 6px;color:var(--t-primary);border-bottom:1px solid var(--border)}
 .tbar .tabs{flex:1;display:flex;gap:6px;overflow:hidden;min-width:0}
 .tchip{display:flex;align-items:center;gap:7px;height:32px;padding:0 8px 0 8px;border-radius:99px;font-size:13px;font-weight:500;color:var(--t-dim);white-space:nowrap}
-.tchip.on{background:var(--bg-elev);color:var(--t-bright);box-shadow:0 0 0 1.5px var(--accent)}
+.tchip.on{background:var(--bg-elev);color:var(--t-bright)}
 .tchip .sd{width:7px;height:7px;border-radius:50%;background:var(--ok)}
 .tchip.warn .sd{background:var(--warn)}
 .tchip svg{opacity:.6}
@@ -113,8 +116,8 @@ svg.s{width:16px;height:16px}
 /* snippet / ai / keys */
 .snips{flex:none;height:42px;background:var(--bg-chrome);display:flex;gap:8px;align-items:center;padding:0 8px;border-top:1px solid var(--border);overflow:hidden}
 .snip{height:30px;padding:0 12px;border-radius:99px;background:var(--bg-elev);display:flex;align-items:center;gap:6px;font:500 12px var(--mono);color:var(--t-primary);white-space:nowrap}
-.snip.ai{background:color-mix(in srgb,var(--ai) 20%,var(--bg-elev));color:var(--ai);font-family:var(--font);font-weight:600}
-.aibar{flex:none;background:var(--bg-chrome);border-top:1px solid color-mix(in srgb,var(--ai) 40%,transparent);padding:8px 10px;display:flex;flex-direction:column;gap:6px}
+.snip.ai{background:var(--bg-elev);color:var(--accent);font-family:var(--font);font-weight:600}
+.aibar{flex:none;background:var(--bg-chrome);border-top:1px solid var(--border);padding:8px 10px;display:flex;flex-direction:column;gap:6px}
 .aibar .q{display:flex;gap:8px;align-items:center;background:var(--bg-input);border-radius:var(--r-sm);padding:8px 10px;font-size:13px;color:var(--t-bright)}
 .aibar .q svg{color:var(--ai)}
 .aibar .cmd{display:flex;gap:8px;align-items:center;font:12px var(--mono);color:var(--t-bright);background:var(--bg-term);border-radius:var(--r-sm);padding:8px 10px}
@@ -126,10 +129,10 @@ svg.s{width:16px;height:16px}
 .keys .sep{width:1px;height:22px;background:var(--border);margin:0 2px}
 .k1{height:40px;min-width:36px;padding:0 8px;border-radius:var(--r-xs);background:var(--bg-elev);display:grid;place-items:center;font-size:12.5px;font-weight:600;color:var(--t-primary);position:relative;flex:none}
 .k1 sup{position:absolute;top:3px;right:4px;font-size:9.5px;font-weight:500;color:var(--t-dim);line-height:1}
-.k1.armed{background:color-mix(in srgb,var(--accent) 28%,var(--bg-elev));box-shadow:inset 0 0 0 1.5px var(--accent);color:var(--accent)}
+.k1.armed{background:var(--bg-elev);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
 .k1.lock{background:var(--accent);color:var(--on-accent)}
 .k1.lock::after{content:"";position:absolute;left:8px;right:8px;bottom:5px;height:2px;border-radius:2px;background:var(--on-accent)}
-.k1.joy{min-width:54px;background:var(--bg-elev);color:var(--accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}
+.k1.joy{min-width:54px}
 .k1.ai{color:var(--ai)}
 .scrollkeys{display:flex;gap:3px;overflow:hidden;flex:1}
 .kbd{flex:none;background:var(--kbd);padding:8px 5px 6px;display:flex;flex-direction:column;gap:7px}
@@ -140,18 +143,18 @@ svg.s{width:16px;height:16px}
 
 /* bottom sheet */
 .scrim{position:absolute;inset:0;background:rgba(4,8,16,.62)}
-.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg-elev);border-radius:24px 24px 0 0;padding:8px 14px 18px;box-shadow:0 -1px 0 rgba(255,255,255,.14)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg-elev);border-radius:24px 24px 0 0;padding:8px 14px 18px}
 .sheet .h{width:36px;height:4px;border-radius:2px;background:var(--t-dim);opacity:.5;margin:0 auto 12px}
 .sheet h3{font-size:16px;color:var(--t-bright);display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.sess{background:var(--bg-card);border-radius:var(--r-md);padding:10px;box-shadow:var(--ring)}
+.sess{background:var(--bg-card);border-radius:var(--r-md);padding:10px}
 .sess.on{box-shadow:0 0 0 1.5px var(--accent)}
 .sess .hd{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--t-bright)}
 .sess .hd svg{margin-left:auto;color:var(--t-dim)}
 .sess .st{font-size:11px;color:var(--ok);margin:4px 0 8px}
 .sess pre{background:var(--bg-term);border-radius:8px;padding:6px 8px;font:10px/1.45 var(--mono);color:#94a3b8;height:48px;overflow:hidden}
 .panels{display:flex;gap:8px;margin-top:12px}
-.panels div{flex:1;background:var(--bg-card);border-radius:var(--r-sm);padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;color:var(--t-primary);box-shadow:var(--ring)}
-.remote{margin-top:10px;background:var(--bg-card);border-radius:var(--r-md);padding:10px 12px;display:flex;gap:10px;align-items:center;font-size:13px;box-shadow:var(--ring);color:var(--t-bright)}
+.panels div{flex:1;background:var(--bg-card);border-radius:var(--r-sm);padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;color:var(--t-primary)}
+.remote{margin-top:10px;background:var(--bg-card);border-radius:var(--r-md);padding:10px 12px;display:flex;gap:10px;align-items:center;font-size:13px;color:var(--t-bright)}
 .remote span{font-size:11.5px;color:var(--t-dim);display:block}
 
 /* host edit + settings */
@@ -160,7 +163,7 @@ svg.s{width:16px;height:16px}
 .hero b{display:block;font-size:20px;color:var(--t-bright)}
 .hero span{font:12.5px var(--mono);color:var(--t-dim)}
 .qa{display:flex;gap:8px;margin-bottom:6px}
-.qa div{flex:1;min-width:0;height:40px;border-radius:99px;background:var(--bg-card);box-shadow:var(--ring);display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:600;color:var(--t-bright)}
+.qa div{flex:1;min-width:0;height:40px;border-radius:99px;background:var(--bg-card);display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:600;color:var(--t-bright)}
 .qa div.p{background:var(--accent);color:var(--on-accent);box-shadow:none}
 .f{display:flex;justify-content:space-between;align-items:center;padding:0 14px;min-height:50px;font-size:14px;color:var(--t-bright)}
 .f+.f{border-top:1px solid var(--border)}
@@ -168,23 +171,23 @@ svg.s{width:16px;height:16px}
 .tag{background:var(--bg-elev);color:var(--t-primary);border-radius:99px;padding:3px 9px;font-size:11.5px}
 .sw{width:42px;height:24px;border-radius:99px;background:var(--accent);position:relative}
 .sw::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--on-accent)}
-.acct{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 18%,var(--bg-card)),var(--bg-card));border-radius:var(--r-md);box-shadow:var(--ring);padding:14px;display:flex;gap:12px;align-items:center;margin-top:4px}
+.acct{background:var(--bg-card);border-radius:var(--r-md);padding:14px;display:flex;gap:12px;align-items:center;margin-top:4px}
 .av{width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:700}
-.acct b{color:var(--t-bright);font-size:15px;display:block}.acct span{font-size:12.5px;color:var(--ok)}
+.acct b{color:var(--t-bright);font-size:15px;display:block}.acct span{font-size:12.5px;color:var(--t-dim)}
 .sw-theme{display:flex;gap:10px}.sw-theme i{width:22px;height:22px;border-radius:50%;box-shadow:var(--ring)}
-.seg{display:flex;background:var(--bg-card);border-radius:99px;padding:3px;box-shadow:var(--ring);margin:6px 0 4px}
+.seg{display:flex;background:var(--bg-card);border-radius:99px;padding:3px;margin:6px 0 4px}
 .seg div{flex:1;text-align:center;padding:7px 0;border-radius:99px;font-size:13px;font-weight:600;color:var(--t-dim)}
 .seg div.on{background:var(--bg-elev);color:var(--t-bright)}
 
 /* spec */
 .spec{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:20px}
-.card{background:var(--bg-card);border-radius:var(--r-md);box-shadow:var(--ring);padding:20px}
+.card{background:var(--bg-card);border-radius:var(--r-md);padding:20px}
 .card h3{font-size:15px;color:var(--t-bright);margin-bottom:10px}
 .card ul{padding-left:18px;font-size:13.5px;line-height:1.65;color:var(--t-primary)}
 .card code{font:12px var(--mono);background:var(--bg-input);padding:1px 6px;border-radius:5px;color:var(--accent)}
 .sws{display:flex;flex-wrap:wrap;gap:8px}
 .sws div{width:92px;font:11px var(--mono);color:var(--t-dim)}
-.sws i{display:block;height:36px;border-radius:8px;box-shadow:var(--ring);margin-bottom:4px}
+.sws i{display:block;height:36px;border-radius:8px;box-shadow:0 0 0 1px var(--border);margin-bottom:4px}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td,th{text-align:left;padding:7px 8px;border-top:1px solid var(--border);vertical-align:top}
 th{color:var(--t-dim);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em;border-top:0}
@@ -217,13 +220,17 @@ td:first-child{color:var(--t-bright);font-weight:600}
 <symbol id="tunnel" viewBox="0 0 24 24"><path d="M5 8h14M15 4l4 4-4 4M19 16H5M9 12l-4 4 4 4"/></symbol>
 <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
 <symbol id="laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 20h20"/></symbol>
+<symbol id="ubuntu" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="5.5" r="1.4" fill="currentColor"/><circle cx="6.4" cy="15.2" r="1.4" fill="currentColor"/><circle cx="17.6" cy="15.2" r="1.4" fill="currentColor"/></symbol>
+<symbol id="arch" viewBox="0 0 24 24"><path d="M12 4 5 20c3-2 5-2 7-.5C14 18 16 18 19 20z"/></symbol>
+<symbol id="docker" viewBox="0 0 24 24"><rect x="4" y="10" width="3.5" height="3.5"/><rect x="8.2" y="10" width="3.5" height="3.5"/><rect x="12.4" y="10" width="3.5" height="3.5"/><rect x="8.2" y="6" width="3.5" height="3.5"/><path d="M3 15c1 4 5 5 10 5 5 0 7-3 8-7-1-.8-2.500-.800-3.500 0"/></symbol>
+<symbol id="debian" viewBox="0 0 24 24"><path d="M15 6a6.500 6.500 0 1 0 2 8M12 9.500a2.500 2.500 0 1 0 2.500 2.500"/></symbol>
 </defs>
 </svg>
 
 <div class="top">
   <div>
-    <h1>Voltius Android – Redesign „Carbon &amp; Electric“</h1>
-    <p>Mockup v1 · Synthese aus eigener Code-Prüfung, Opus (Struktur/Tokens) und Gemini (Visual Language). Codex ist ausgefallen (Host-Binary fehlt), seine Terminal-UX-Perspektive ist aus dem Code abgeleitet. Platzhalter: OS-Kacheln zeigen Initialen statt Devicon-Glyphen, Terminal bleibt in beiden Themes dunkel.</p>
+    <h1>Voltius Android – Redesign</h1>
+    <p>Mockup v2 · Platzhalter: OS-Symbole sind vereinfacht (später Devicon), Terminal bleibt in beiden Themes dunkel.</p>
   </div>
   <div class="toggle"><button class="on" onclick="setTheme('dark',this)">Dark</button><button onclick="setTheme('light',this)">Light</button></div>
 </div>
@@ -245,15 +252,14 @@ td:first-child{color:var(--t-bright);font-weight:600}
       <div class="chips"><span class="chip on">Alle</span><span class="chip">Angepinnt</span><span class="chip">Snippets</span><span class="chip">Keys</span></div>
       <div class="label">Gruppen</div>
       <div class="grid2">
-        <div class="gcard"><div class="gi" style="background:#2563eb"><svg class="i"><use href="#folder"/></svg></div><div><b>Production</b><span>12 Hosts</span></div></div>
-        <div class="gcard"><div class="gi" style="background:#7c3aed"><svg class="i"><use href="#folder"/></svg></div><div><b>Homelab</b><span>6 Hosts</span></div></div>
+        <div class="gcard"><div class="gi" style="background:#1e4f8a"><svg class="i"><use href="#folder"/></svg></div><div><b>Production</b><span>12 Hosts</span></div></div>
+        <div class="gcard"><div class="gi" style="background:#1e4f8a"><svg class="i"><use href="#folder"/></svg></div><div><b>Homelab</b><span>6 Hosts</span></div></div>
       </div>
-      <div class="label">Angepinnt &amp; Hosts</div>
-      <div class="group">
-        <div class="row"><div class="tile u">U<i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12</span></div><svg class="i s pin"><use href="#pin"/></svg><span class="lat">12 ms</span></div>
-        <div class="row"><div class="tile a">A<i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal:2222</span></div><span class="lat">28 ms</span></div>
-        <div class="row"><div class="tile k">D<i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ubuntu@edge-01.net</span></div><span class="lat">9 ms</span></div>
-        <div class="row"><div class="tile d">D<i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>deploy@proxy.eu-west-3</span></div><span class="lat">–</span></div>
+      <div class="label">Hosts</div>
+      <div class="list"><div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12</span></div><svg class="i s pin"><use href="#pin"/></svg></div>
+        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal:2222</span></div></div>
+        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ubuntu@edge-01.net</span></div></div>
+        <div class="hcard"><div class="tile d"><svg class="i"><use href="#debian"/></svg><i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>deploy@proxy.eu-west-3</span></div></div>
       </div>
     </div>
     <div class="fab"><svg class="i"><use href="#plus"/></svg>Host</div>
@@ -265,7 +271,7 @@ td:first-child{color:var(--t-bright);font-weight:600}
     </div>
   </div>
 </div>
-<figcaption><b>1 · Vaults (Host-Liste)</b>Gruppen als 2-Spalten-Karten, Hosts inset-gruppiert mit farbigen OS-Kacheln, Status-Dot, mono Subline und Latenz. Quick-Connect im Suchfeld. Sessions-Dock über der 3-Tab-Nav.</figcaption>
+<figcaption><b>1 · Vaults (Host-Liste)</b>Gruppen als Karten, jeder Host als eigene Karte mit OS-Symbol, Status-Dot und mono Subline. Quick-Connect im Suchfeld. Sessions-Dock über der 3-Tab-Nav.</figcaption>
 </figure>
 
 <!-- 2 TERMINAL -->
@@ -313,7 +319,7 @@ CONTAINER   IMAGE        STATUS
     </div>
   </div>
 </div>
-<figcaption><b>2 · Terminal, Tastatur zu</b>Maximale Fläche. Aktiver Chip: tonal + Accent-Ring statt weiß auf Cyan (Kontrast). Bell raus, ⊞ öffnet Session-Switcher, ⌄ schließt das Overlay. Ctrl <i>armed</i> zu sehen.</figcaption>
+<figcaption><b>2 · Terminal, Tastatur zu</b>Maximale Fläche. Aktiver Chip: tonale Fläche statt weiß auf Cyan (Kontrast). Bell raus, ⊞ öffnet Session-Switcher, ⌄ schließt das Overlay. Ctrl <i>armed</i> zu sehen.</figcaption>
 </figure>
 
 <!-- 3 TERMINAL KEYBOARD -->
@@ -365,13 +371,13 @@ CONTAINER   IMAGE        STATUS
       <div class="h"></div>
       <h3>Aktive Sessions (3)<span class="btn">+ Neu</span></h3>
       <div class="grid2">
-        <div class="sess on"><div class="hd"><span class="tile sm u">U</span>prod-api<svg class="i s"><use href="#x"/></svg></div><div class="st">● verbunden · 12 min</div><pre>$ docker ps
+        <div class="sess on"><div class="hd"><span class="tile sm u"><svg class="i" style="width:11px;height:11px"><use href="#ubuntu"/></svg></span>prod-api<svg class="i s"><use href="#x"/></svg></div><div class="st">● verbunden · 12 min</div><pre>$ docker ps
 9a1f nginx Up 14d
 4b8e api   Up 2h</pre></div>
-        <div class="sess"><div class="hd"><span class="tile sm a">A</span>arch-build<svg class="i s"><use href="#x"/></svg></div><div class="st">● verbunden · 4 min</div><pre>$ cargo test
+        <div class="sess"><div class="hd"><span class="tile sm a"><svg class="i" style="width:11px;height:11px"><use href="#arch"/></svg></span>arch-build<svg class="i s"><use href="#x"/></svg></div><div class="st">● verbunden · 4 min</div><pre>$ cargo test
 running 42 tests
 test result: ok</pre></div>
-        <div class="sess"><div class="hd"><span class="tile sm k">D</span>edge<svg class="i s"><use href="#x"/></svg></div><div class="st" style="color:var(--warn)">● reconnect in 4 s</div><pre style="opacity:.6">$ tail -f app.log
+        <div class="sess"><div class="hd"><span class="tile sm k"><svg class="i" style="width:11px;height:11px"><use href="#docker"/></svg></span>edge<svg class="i s"><use href="#x"/></svg></div><div class="st" style="color:var(--warn)">● reconnect in 4 s</div><pre style="opacity:.6">$ tail -f app.log
 connection lost</pre></div>
       </div>
       <div class="label" style="margin-top:14px">Panels dieser Session</div>
@@ -398,10 +404,10 @@ connection lost</pre></div>
     <div class="scroll">
       <div class="seg"><div class="on">Sessions 3</div><div>Tunnel 1</div><div>SFTP 1</div></div>
       <div class="label">Aktive Terminals</div>
-      <div class="group">
-        <div class="row"><div class="tile u">U<i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12 · 12 ms</span></div><span class="lat">14 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
-        <div class="row"><div class="tile a">A<i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal</span></div><span class="lat">4 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
-        <div class="row"><div class="tile k">D<i class="dot" style="background:var(--warn)"></i></div><div class="meta"><b>docker-edge</b><span style="color:var(--warn)">reconnect in 4 s</span></div><span class="lat">–</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+      <div class="list">
+        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12 · 12 ms</span></div><span class="lat">14 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal</span></div><span class="lat">4 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot" style="background:var(--warn)"></i></div><div class="meta"><b>docker-edge</b><span style="color:var(--warn)">reconnect in 4 s</span></div><span class="lat">–</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
       </div>
       <div class="label">Port-Forwards</div>
       <div class="group"><div class="row"><div class="tile" style="background:#0f766e"><svg class="i"><use href="#tunnel"/></svg></div><div class="meta"><b>localhost:5432</b><span>→ prod-db:5432 via prod-api-01</span></div><div class="sw"></div></div></div>
@@ -425,7 +431,7 @@ connection lost</pre></div>
   <div class="screen">
     <div class="bar"><div class="acts"><svg class="i"><use href="#back"/></svg></div><b style="color:var(--t-bright);font-size:16px">Host bearbeiten</b><div class="acts"><svg class="i" style="color:var(--ok)"><use href="#check"/></svg><svg class="i"><use href="#more"/></svg></div></div>
     <div class="scroll">
-      <div class="hero"><div class="tile u">U</div><div><b>prod-api-01</b><span>ubuntu · 10.0.1.12:22</span></div></div>
+      <div class="hero"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg></div><div><b>prod-api-01</b><span>ubuntu · 10.0.1.12:22</span></div></div>
       <div class="qa"><div class="p"><svg class="i s"><use href="#conn"/></svg>Connect</div><div><svg class="i s"><use href="#file"/></svg>SFTP</div><div>Testen</div></div>
       <div class="label">Verbindung</div>
       <div class="group"><div class="f">Label<span>prod-api-01</span></div><div class="f">Adresse<span>10.0.1.12</span></div><div class="f">Port<span>22</span></div></div>
@@ -471,7 +477,7 @@ connection lost</pre></div>
   <div class="card"><h3>Entscheidungen aus der Synthese</h3><ul>
     <li><b>3 Tabs</b> (Vaults · Connections · Settings), Opus + Gemini + Termius einig. Snippets/SFTP/Keychain wandern in Vaults-Chips, Connections und Settings.</li>
     <li><b>Terminal = Overlay</b> über der Nav, nicht Tab. Sessions bleiben gemountet; Dock-Pill zeigt laufende Sessions (<code>MobileSessionDock</code>).</li>
-    <li><b>Aktiver Chip</b> tonal + Accent-Ring; hartes <code>#fff</code> auf Accent entfällt (Kontrast ~2:1).</li>
+    <li><b>Aktiver Chip</b> tonale Fläche; hartes <code>#fff</code> auf Accent entfällt (Kontrast ~2:1).</li>
     <li><b>Extra-Keys</b> ohne Rahmen, 40–42 dp, fixe Modifier-Gruppe, Joystick-Pfeile, 3 Latch-Zustände.</li>
     <li><b>Blur nur</b> auf schwebendem Dock, nie auf Listen (Android-WebView-Perf).</li>
   </ul></div>

@@ -10,11 +10,11 @@ export default function MobileTabIcon({ tab, active }: {
       strokeLinejoin="round" aria-hidden="true" focusable="false"
       data-mobile-tab-icon={active ? "filled" : "outline"}>
       {tab === "vaults" && <>
-        <rect x="3" y="3.5" width="18" height="15" rx="3" fill={active ? "currentColor" : "none"} />
-        <path d="M7 18.5V21M17 18.5V21" />
+        <rect x="2.8" y="4.7" width="18.4" height="14.5" rx="3.2" fill={active ? "currentColor" : "none"} />
         <g stroke={detail}>
-          <circle cx="11" cy="11" r="3" />
-          <path d="M17 9.5v3" />
+          <path d="M5.8 8v8" />
+          <circle cx="14" cy="12" r="2.2" />
+          <path d="m10.9 8.9.9.9m4.4 0 .9-.9m-.9 5.3.9.9m-5.3 0 .9-.9" />
         </g>
       </>}
       {tab === "connections" && <>

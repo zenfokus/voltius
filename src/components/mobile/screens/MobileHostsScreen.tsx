@@ -10,6 +10,8 @@ import { useMobileNavStore } from "@/stores/mobileNavStore";
 import { useToggle } from "@/stores/toggleSettingsStore";
 import { useHostPingStore } from "@/stores/hostPingStore";
 import { useEffectivePinnedPredicate } from "@/hooks/useEffectivePinned";
+import { recentlyUsed, RECENT_HOSTS_CAP } from "@/utils/recentHosts";
+import { mobileChipStyle } from "../mobileChipStyle";
 import { connectionDisplayName } from "@/utils/connectionDisplayName";
 import { ConnectionAvatar } from "@/components/shared/ConnectionAvatar";
 import { scopeItems } from "@/components/mobile/folders/mobileFolderCore";
@@ -134,16 +136,34 @@ export default function MobileHostsScreen() {
   const inVault = useMemo(() => connections.filter(inScope), [connections, inScope]);
   const folderCount = useMemo(() => folderItemCounter(inVault, connFolders), [inVault, connFolders]);
 
+  const sectioned = !search && !nav.activeFolderId;
   const visible = useMemo(() => {
     const scoped = scopeItems(inVault, nav.activeFolderId, connFolderIds);
     const match = searchMatcher(search);
     const filtered = scoped.filter((c) => match(connectionDisplayName(c), c.host, ...(c.tags ?? [])));
     const sorted = [...filtered].sort((a, b) => compareStrings(connectionDisplayName(a), connectionDisplayName(b)));
-    if (nav.activeFolderId) return sorted;
+    if (nav.activeFolderId || sectioned) return sorted;
     const pinned = sorted.filter((c) => isPinnedFn(c, "connection"));
     const rest = sorted.filter((c) => !isPinnedFn(c, "connection"));
     return [...pinned, ...rest];
-  }, [inVault, nav.activeFolderId, connFolderIds, search, isPinnedFn]);
+  }, [inVault, nav.activeFolderId, connFolderIds, search, isPinnedFn, sectioned]);
+
+  const renderHost = (c: Connection) => (
+    <GhostOr key={c.id} type="connection" id={c.id} icon="lucide:server" name={connectionDisplayName(c)} layout="row">
+      <MobileHostRow
+        c={c}
+        pinned={isPinnedFn(c, "connection")}
+        pingEnabled={pingEnabled}
+        onConnect={openHost}
+        onActions={(id) => openSheet({ kind: "host-actions", hostId: id })}
+      />
+    </GhostOr>
+  );
+  const sections = [
+    { key: "pinned", label: t("mobile.hostsScreen.pinned"), hosts: visible.filter((c) => isPinnedFn(c, "connection")) },
+    { key: "recent", label: t("mobile.hostsScreen.recentlyConnected"), hosts: recentlyUsed(visible, RECENT_HOSTS_CAP) },
+    { key: "all", label: t("home.allHosts.title"), hosts: visible },
+  ];
 
 
   const canCreateHost = can("EDIT_CONNECTIONS", targetVaultId);
@@ -175,32 +195,37 @@ export default function MobileHostsScreen() {
           <TeamVaultNotes className="mx-4 mt-3" />
           {!nav.activeFolderId && !previewing && <MobileRemoteDeviceSessions />}
           {!nav.activeFolderId && !previewing && <MobileTeamSessions />}
-          {!search && subFolders.map((f) => (
-            <MobileFolderRow
-              key={f.id}
-              folder={f}
-              count={folderCount(f.id)}
-              onOpen={() => nav.navigateInto(f)}
-              onActions={canEditFolder(f) ? () => setFolderSheet(f) : undefined}
-            />
-          ))}
+          {!search && (
+            <div data-mobile-folder-categories={!nav.activeFolderId ? "" : undefined} className={!nav.activeFolderId ? "flex items-center gap-2 overflow-x-auto scrollbar-none px-4 py-2" : undefined}>
+              {!nav.activeFolderId && subFolders.length > 0 && (
+                <button aria-current="page" className="shrink-0 rounded-full min-h-11 px-3 text-sm font-medium whitespace-nowrap" style={mobileChipStyle(true)} onClick={nav.navigateToRoot}>
+                  {t("home.allHosts.title")}
+                </button>
+              )}
+              {subFolders.map((f) => (
+                <MobileFolderRow
+                  key={f.id}
+                  variant={nav.activeFolderId ? "row" : "chip"}
+                  folder={f}
+                  count={folderCount(f.id)}
+                  onOpen={() => nav.navigateInto(f)}
+                  onActions={canEditFolder(f) ? () => setFolderSheet(f) : undefined}
+                />
+              ))}
+            </div>
+          )}
           {visible.length === 0 && subFolders.length === 0 && (
             <div className="flex flex-col items-center gap-2 pt-16 text-(--t-text-dim)">
               <Icon icon="lucide:server-off" width={28} />
               <span className="text-sm">{search ? t("mobile.snippets.noMatches") : t("mobile.hostsScreen.emptyNoHosts")}</span>
             </div>
           )}
-          {visible.map((c) => (
-            <GhostOr key={c.id} type="connection" id={c.id} icon="lucide:server" name={connectionDisplayName(c)} layout="row">
-              <MobileHostRow
-                c={c}
-                pinned={isPinnedFn(c, "connection")}
-                pingEnabled={pingEnabled}
-                onConnect={openHost}
-                onActions={(id) => openSheet({ kind: "host-actions", hostId: id })}
-              />
-            </GhostOr>
-          ))}
+          {sectioned ? sections.filter((section) => section.hosts.length > 0).map((section) => (
+            <section key={section.key} data-mobile-host-section={section.key} aria-labelledby={`mobile-hosts-${section.key}`}>
+              <h2 id={`mobile-hosts-${section.key}`} className="mx-4 mt-4 mb-2 text-xs font-medium text-(--t-text-dim)">{section.label}</h2>
+              {section.hosts.map(renderHost)}
+            </section>
+          )) : visible.map(renderHost)}
           {/* Clearance so the last row can scroll out from under the FAB. */}
           {canAdd && <div aria-hidden className="h-24" />}
         </div>

@@ -110,6 +110,8 @@
       "editTitle": "Изменить хост"
     },
     "hostsScreen": {
+      "pinned": "Закреплённые",
+      "recentlyConnected": "Недавние подключения",
       "searchPlaceholder": "Поиск хостов",
       "clearSearchAriaLabel": "Очистить поиск",
       "emptyNoHosts": "Пока нет хостов — нажмите +, чтобы добавить"

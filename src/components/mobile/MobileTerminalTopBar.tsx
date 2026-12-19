@@ -18,6 +18,7 @@ import { TabCloseControl } from "@/components/shared/TabCloseControl";
 import type { TerminalSession } from "@/types";
 import TabActionsSheet from "./sheets/TabActionsSheet";
 import { useLongPress } from "./useLongPress";
+import { mobileChipStyle } from "./mobileChipStyle";
 import { useMobileSessions } from "./useMobileSessions";
 
 /** Persistent slim terminal chrome: exit chevron / scrollable session tabs / new / panels menu. */
@@ -128,11 +129,7 @@ function SessionChip({ session, active, onActivate, onLongPress }: {
       role="tab"
       aria-selected={active}
       className="shrink-0 flex items-center gap-1.5 rounded-full pl-2.5 pr-1 h-8 text-xs font-medium whitespace-nowrap"
-      style={{
-        // Tonal, not accent-filled: white on the accent had ~2:1 contrast and shouted over the terminal.
-        background: active ? "var(--m-surface-3)" : "transparent",
-        color: active ? "var(--t-text-bright)" : "var(--t-text-dim)",
-      }}
+      style={mobileChipStyle(active)}
     >
       <StatusDot tone={sessionStatusTone(session.status)} size="sm" />
       {pinned && <Icon icon="lucide:pin" width={11} className="opacity-80 -ml-0.5" />}

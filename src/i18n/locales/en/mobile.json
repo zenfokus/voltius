@@ -110,6 +110,8 @@
       "editTitle": "Edit host"
     },
     "hostsScreen": {
+      "pinned": "Pinned",
+      "recentlyConnected": "Recently connected",
       "searchPlaceholder": "Search hosts",
       "clearSearchAriaLabel": "Clear search",
       "emptyNoHosts": "No hosts yet — tap + to add one"

@@ -110,6 +110,8 @@
       "editTitle": "Upravit host"
     },
     "hostsScreen": {
+      "pinned": "Připnuté",
+      "recentlyConnected": "Nedávno připojené",
       "searchPlaceholder": "Hledat hosty",
       "clearSearchAriaLabel": "Vymazat hledání",
       "emptyNoHosts": "Zatím žádné hosty — klepnutím na + přidáte host"

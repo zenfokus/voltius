@@ -110,6 +110,8 @@
       "editTitle": "ホストを編集"
     },
     "hostsScreen": {
+      "pinned": "ピン留め",
+      "recentlyConnected": "最近接続したホスト",
       "searchPlaceholder": "ホストを検索",
       "clearSearchAriaLabel": "検索をクリア",
       "emptyNoHosts": "ホストはまだありません — ＋をタップして追加"

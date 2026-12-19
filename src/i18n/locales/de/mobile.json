@@ -110,6 +110,8 @@
       "editTitle": "Host bearbeiten"
     },
     "hostsScreen": {
+      "pinned": "Angepinnt",
+      "recentlyConnected": "Zuletzt verbunden",
       "searchPlaceholder": "Hosts durchsuchen",
       "clearSearchAriaLabel": "Suche leeren",
       "emptyNoHosts": "Noch keine Hosts. Tippe auf +, um einen hinzuzufügen."

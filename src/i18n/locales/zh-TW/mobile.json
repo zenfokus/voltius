@@ -110,6 +110,8 @@
       "editTitle": "編輯主機"
     },
     "hostsScreen": {
+      "pinned": "已釘選",
+      "recentlyConnected": "最近連線",
       "searchPlaceholder": "搜尋主機",
       "clearSearchAriaLabel": "清除搜尋",
       "emptyNoHosts": "尚無主機，輕觸 + 以新增"

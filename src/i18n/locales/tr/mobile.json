@@ -110,6 +110,8 @@
       "editTitle": "Sunucuyu düzenle"
     },
     "hostsScreen": {
+      "pinned": "Sabitlenenler",
+      "recentlyConnected": "Son bağlanılanlar",
       "searchPlaceholder": "Sunucularda ara",
       "clearSearchAriaLabel": "Aramayı temizle",
       "emptyNoHosts": "Henüz sunucu yok — eklemek için + simgesine dokunun"

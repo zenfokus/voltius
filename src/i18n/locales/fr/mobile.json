@@ -110,6 +110,8 @@
       "editTitle": "Modifier l'hôte"
     },
     "hostsScreen": {
+      "pinned": "Épinglés",
+      "recentlyConnected": "Connexions récentes",
       "searchPlaceholder": "Rechercher des hôtes",
       "clearSearchAriaLabel": "Effacer la recherche",
       "emptyNoHosts": "Aucun hôte pour l'instant — appuyez sur + pour en ajouter un"

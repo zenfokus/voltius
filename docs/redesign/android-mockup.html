@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltius Android – Redesign Mockup</title>
+<style>
+:root{
+  /* Gemini-Palette "Voltius Midnight" */
+  --bg-term:#070B14; --bg-base:#0C1220; --bg-chrome:#101829; --bg-card:#151F33; --bg-elev:#1C2A45; --bg-input:#111A2C;
+  --accent:#38D9E8; --on-accent:#041820; --ai:#A78BFA;
+  --t-bright:#F1F5F9; --t-primary:#CBD5E1; --t-dim:#7A8FA8;
+  --border:rgba(255,255,255,.08); --ring:0 0 0 1px rgba(255,255,255,.08);
+  --ok:#22C55E; --warn:#F59E0B; --err:#F87171;
+  --r-xs:8px; --r-sm:12px; --r-md:16px; --r-lg:24px;
+  --page:#05080f; --kbd:#1b2233; --kbd-key:#2a3347;
+  --font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --mono:"JetBrains Mono","Source Code Pro",ui-monospace,Menlo,monospace;
+}
+[data-theme=light]{
+  --bg-base:#F1F5F9; --bg-chrome:#FFFFFF; --bg-card:#FFFFFF; --bg-elev:#E8EEF6; --bg-input:#E2E8F0;
+  --accent:#0891B2; --on-accent:#FFFFFF; --ai:#7C3AED;
+  --t-bright:#0F172A; --t-primary:#1E293B; --t-dim:#64748B;
+  --border:rgba(15,23,42,.08); --ring:0 0 0 1px rgba(15,23,42,.08);
+  --ok:#16A34A; --warn:#D97706; --err:#DC2626;
+  --page:#dde4ee; --kbd:#d3d9e3; --kbd-key:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--page);color:var(--t-primary);font-family:var(--font);padding:32px 20px 80px;transition:background .2s}
+h1{font-size:28px;color:var(--t-bright);letter-spacing:-.02em}
+.top{max-width:1500px;margin:0 auto 28px;display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.top p{color:var(--t-dim);font-size:14px;margin-top:6px;max-width:760px;line-height:1.5}
+.toggle{display:flex;gap:4px;background:var(--bg-card);padding:4px;border-radius:99px;box-shadow:var(--ring)}
+.toggle button{border:0;background:none;color:var(--t-dim);padding:8px 16px;border-radius:99px;font:600 13px var(--font);cursor:pointer}
+.toggle button.on{background:var(--accent);color:var(--on-accent)}
+h2.sec{max-width:1500px;margin:44px auto 16px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--t-dim)}
+.gallery{max-width:1500px;margin:0 auto;display:flex;flex-wrap:wrap;gap:36px 28px}
+figure{width:340px}
+figcaption{margin-top:14px;font-size:13px;line-height:1.5;color:var(--t-dim)}
+figcaption b{color:var(--t-bright);display:block;font-size:14px;margin-bottom:2px}
+
+/* phone */
+.phone{width:340px;height:704px;border-radius:38px;background:var(--bg-base);border:9px solid #000;box-shadow:0 0 0 1px #2a3142,0 30px 60px -20px rgba(0,0,0,.7);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.status{height:28px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:6px 20px 0;font-size:12px;font-weight:600;color:var(--t-bright)}
+.status i{width:10px;height:10px;border-radius:50%;background:#000;position:absolute;left:50%;top:9px;transform:translateX(-50%)}
+.status.term{background:var(--bg-chrome)}
+.screen{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
+.scroll{flex:1;min-height:0;overflow:hidden;padding:0 14px}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+svg.s{width:16px;height:16px}
+
+/* top bar + search */
+.bar{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.vault{display:flex;align-items:center;gap:6px;font-weight:600;font-size:17px;color:var(--t-bright)}
+.vault small{font-weight:500;font-size:12px;color:var(--t-dim);margin-left:4px}
+.acts{display:flex;gap:14px;color:var(--t-primary)}
+.search{height:44px;border-radius:99px;background:var(--bg-input);display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--t-dim);font-size:14px;box-shadow:var(--ring)}
+.search .qc{margin-left:auto;color:var(--accent)}
+.chips{display:flex;gap:8px;margin:12px 0 4px}
+.chip{padding:7px 14px;border-radius:99px;background:var(--bg-card);box-shadow:var(--ring);font-size:13px;font-weight:500;color:var(--t-primary);white-space:nowrap}
+.chip.on{background:color-mix(in srgb,var(--accent) 18%,var(--bg-card));color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 45%,transparent)}
+.label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t-dim);margin:16px 4px 8px}
+
+/* cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gcard{background:var(--bg-card);border-radius:var(--r-md);box-shadow:var(--ring);padding:12px;display:flex;align-items:center;gap:10px}
+.gcard .gi{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.gcard b{display:block;font-size:14px;color:var(--t-bright);font-weight:600}
+.gcard span{font-size:12px;color:var(--t-dim)}
+.group{background:var(--bg-card);border-radius:var(--r-md);box-shadow:var(--ring),0 4px 16px -8px rgba(0,0,0,.45);overflow:hidden}
+.row{display:flex;align-items:center;gap:12px;padding:10px 12px;min-height:60px}
+.row+.row{border-top:1px solid var(--border)}
+.tile{width:42px;height:42px;border-radius:var(--r-sm);display:grid;place-items:center;color:#fff;font-weight:700;font-size:17px;position:relative;flex:none;
+  background-image:linear-gradient(145deg,rgba(255,255,255,.28),rgba(255,255,255,0) 55%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.tile .dot{position:absolute;right:-3px;bottom:-3px;width:11px;height:11px;border-radius:50%;border:2px solid var(--bg-card);background:var(--ok)}
+.tile .dot.off{background:var(--t-dim)}
+.tile.sm{width:18px;height:18px;border-radius:5px;font-size:10px}
+.meta{flex:1;min-width:0}
+.meta b{display:block;font-size:15.5px;font-weight:600;color:var(--t-bright);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta span{display:block;font:400 12.5px var(--mono);color:var(--t-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.lat{font:500 12px var(--mono);color:var(--t-dim);font-variant-numeric:tabular-nums}
+.pin{color:var(--warn)}
+.u{background:#E95420}.d{background:#A80030}.a{background:#1793D1}.k{background:#2496ED}.p{background:#E57000}.n{background:#5277C3}
+.fab{position:absolute;right:16px;bottom:128px;height:48px;padding:0 20px 0 16px;border-radius:var(--r-md);background:var(--accent);color:var(--on-accent);font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;box-shadow:0 8px 24px -6px rgba(0,0,0,.6)}
+
+/* dock + nav */
+.dock{position:absolute;left:14px;right:14px;bottom:74px;height:44px;border-radius:99px;background:color-mix(in srgb,var(--bg-elev) 88%,transparent);backdrop-filter:blur(16px);box-shadow:var(--ring),0 8px 20px -8px rgba(0,0,0,.6);display:flex;align-items:center;gap:10px;padding:0 14px 0 8px;font-size:13px;color:var(--t-bright)}
+.dock .dot{width:9px;height:9px;border-radius:50%;background:var(--ok)}
+.dock .go{margin-left:auto;color:var(--accent);font-weight:600}
+.nav{height:64px;flex:none;background:var(--bg-chrome);border-top:1px solid var(--border);display:flex}
+.nav div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11.5px;font-weight:500;color:var(--t-dim)}
+.nav div .pill{height:28px;width:56px;border-radius:99px;display:grid;place-items:center;position:relative}
+.nav div.on{color:var(--t-bright);font-weight:600}
+.nav div.on .pill{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent)}
+.badge{position:absolute;top:-2px;right:6px;min-width:16px;height:16px;border-radius:99px;background:var(--accent);color:var(--on-accent);font-size:10px;font-weight:700;display:grid;place-items:center;padding:0 4px}
+
+/* terminal */
+.term .screen{background:var(--bg-term)}
+.tbar{height:44px;flex:none;background:var(--bg-chrome);display:flex;align-items:center;gap:6px;padding:0 6px;color:var(--t-primary);border-bottom:1px solid var(--border)}
+.tbar .tabs{flex:1;display:flex;gap:6px;overflow:hidden;min-width:0}
+.tchip{display:flex;align-items:center;gap:7px;height:32px;padding:0 8px 0 8px;border-radius:99px;font-size:13px;font-weight:500;color:var(--t-dim);white-space:nowrap}
+.tchip.on{background:var(--bg-elev);color:var(--t-bright);box-shadow:0 0 0 1.5px var(--accent)}
+.tchip .sd{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.tchip.warn .sd{background:var(--warn)}
+.tchip svg{opacity:.6}
+.tbar .ib{width:34px;height:34px;display:grid;place-items:center}
+.out{flex:1;min-height:0;padding:10px 12px;font:11.5px/1.5 var(--mono);color:#cbd5e1;overflow:hidden;white-space:pre;position:relative}
+.out .g{color:#22c55e}.out .c{color:#38d9e8}.out .y{color:#f59e0b}.out .r{color:#f87171}.out .m{color:#7a8fa8}
+.cur{display:inline-block;width:7px;height:13px;background:#22c55e;vertical-align:-2px}
+.reconnect{margin:8px 12px 0;padding:8px 12px;border-radius:var(--r-sm);background:color-mix(in srgb,var(--warn) 14%,var(--bg-card));color:var(--warn);font-size:12px;display:flex;gap:8px;align-items:center;font-family:var(--font)}
+.reconnect b{margin-left:auto;color:var(--t-bright)}
+.pill-float{position:absolute;right:12px;bottom:10px;background:var(--bg-elev);color:var(--t-bright);font:600 11px var(--font);padding:6px 10px;border-radius:99px;box-shadow:var(--ring);display:flex;gap:6px;align-items:center}
+
+/* snippet / ai / keys */
+.snips{flex:none;height:42px;background:var(--bg-chrome);display:flex;gap:8px;align-items:center;padding:0 8px;border-top:1px solid var(--border);overflow:hidden}
+.snip{height:30px;padding:0 12px;border-radius:99px;background:var(--bg-elev);display:flex;align-items:center;gap:6px;font:500 12px var(--mono);color:var(--t-primary);white-space:nowrap}
+.snip.ai{background:color-mix(in srgb,var(--ai) 20%,var(--bg-elev));color:var(--ai);font-family:var(--font);font-weight:600}
+.aibar{flex:none;background:var(--bg-chrome);border-top:1px solid color-mix(in srgb,var(--ai) 40%,transparent);padding:8px 10px;display:flex;flex-direction:column;gap:6px}
+.aibar .q{display:flex;gap:8px;align-items:center;background:var(--bg-input);border-radius:var(--r-sm);padding:8px 10px;font-size:13px;color:var(--t-bright)}
+.aibar .q svg{color:var(--ai)}
+.aibar .cmd{display:flex;gap:8px;align-items:center;font:12px var(--mono);color:var(--t-bright);background:var(--bg-term);border-radius:var(--r-sm);padding:8px 10px}
+.aibar .cmd span{flex:1}
+.btn{font:600 11px var(--font);padding:5px 10px;border-radius:99px;background:var(--accent);color:var(--on-accent)}
+.btn.g{background:var(--bg-elev);color:var(--t-primary)}
+.keys{flex:none;height:46px;background:var(--bg-chrome);border-top:1px solid var(--border);display:flex;align-items:center;gap:3px;padding:0 4px}
+.keys .grp{display:flex;gap:3px}
+.keys .sep{width:1px;height:22px;background:var(--border);margin:0 2px}
+.k1{height:40px;min-width:36px;padding:0 8px;border-radius:var(--r-xs);background:var(--bg-elev);display:grid;place-items:center;font-size:12.5px;font-weight:600;color:var(--t-primary);position:relative;flex:none}
+.k1 sup{position:absolute;top:3px;right:4px;font-size:9.5px;font-weight:500;color:var(--t-dim);line-height:1}
+.k1.armed{background:color-mix(in srgb,var(--accent) 28%,var(--bg-elev));box-shadow:inset 0 0 0 1.5px var(--accent);color:var(--accent)}
+.k1.lock{background:var(--accent);color:var(--on-accent)}
+.k1.lock::after{content:"";position:absolute;left:8px;right:8px;bottom:5px;height:2px;border-radius:2px;background:var(--on-accent)}
+.k1.joy{min-width:54px;background:var(--bg-elev);color:var(--accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 30%,transparent)}
+.k1.ai{color:var(--ai)}
+.scrollkeys{display:flex;gap:3px;overflow:hidden;flex:1}
+.kbd{flex:none;background:var(--kbd);padding:8px 5px 6px;display:flex;flex-direction:column;gap:7px}
+.kbd div{display:flex;gap:4px;justify-content:center}
+.kbd span{height:38px;flex:1;max-width:30px;border-radius:7px;background:var(--kbd-key);display:grid;place-items:center;font-size:15px;color:var(--t-bright)}
+.kbd .w{max-width:none;flex:5}
+.gesture{position:absolute;inset:auto 0 0 0}
+
+/* bottom sheet */
+.scrim{position:absolute;inset:0;background:rgba(4,8,16,.62)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg-elev);border-radius:24px 24px 0 0;padding:8px 14px 18px;box-shadow:0 -1px 0 rgba(255,255,255,.14)}
+.sheet .h{width:36px;height:4px;border-radius:2px;background:var(--t-dim);opacity:.5;margin:0 auto 12px}
+.sheet h3{font-size:16px;color:var(--t-bright);display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.sess{background:var(--bg-card);border-radius:var(--r-md);padding:10px;box-shadow:var(--ring)}
+.sess.on{box-shadow:0 0 0 1.5px var(--accent)}
+.sess .hd{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--t-bright)}
+.sess .hd svg{margin-left:auto;color:var(--t-dim)}
+.sess .st{font-size:11px;color:var(--ok);margin:4px 0 8px}
+.sess pre{background:var(--bg-term);border-radius:8px;padding:6px 8px;font:10px/1.45 var(--mono);color:#94a3b8;height:48px;overflow:hidden}
+.panels{display:flex;gap:8px;margin-top:12px}
+.panels div{flex:1;background:var(--bg-card);border-radius:var(--r-sm);padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;color:var(--t-primary);box-shadow:var(--ring)}
+.remote{margin-top:10px;background:var(--bg-card);border-radius:var(--r-md);padding:10px 12px;display:flex;gap:10px;align-items:center;font-size:13px;box-shadow:var(--ring);color:var(--t-bright)}
+.remote span{font-size:11.5px;color:var(--t-dim);display:block}
+
+/* host edit + settings */
+.hero{display:flex;gap:14px;align-items:center;padding:8px 4px 12px}
+.hero .tile{width:60px;height:60px;border-radius:18px;font-size:26px}
+.hero b{display:block;font-size:20px;color:var(--t-bright)}
+.hero span{font:12.5px var(--mono);color:var(--t-dim)}
+.qa{display:flex;gap:8px;margin-bottom:6px}
+.qa div{flex:1;min-width:0;height:40px;border-radius:99px;background:var(--bg-card);box-shadow:var(--ring);display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:600;color:var(--t-bright)}
+.qa div.p{background:var(--accent);color:var(--on-accent);box-shadow:none}
+.f{display:flex;justify-content:space-between;align-items:center;padding:0 14px;min-height:50px;font-size:14px;color:var(--t-bright)}
+.f+.f{border-top:1px solid var(--border)}
+.f span{color:var(--t-dim);font-size:13.5px;display:flex;gap:6px;align-items:center}
+.tag{background:var(--bg-elev);color:var(--t-primary);border-radius:99px;padding:3px 9px;font-size:11.5px}
+.sw{width:42px;height:24px;border-radius:99px;background:var(--accent);position:relative}
+.sw::after{content:"";position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--on-accent)}
+.acct{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 18%,var(--bg-card)),var(--bg-card));border-radius:var(--r-md);box-shadow:var(--ring);padding:14px;display:flex;gap:12px;align-items:center;margin-top:4px}
+.av{width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:700}
+.acct b{color:var(--t-bright);font-size:15px;display:block}.acct span{font-size:12.5px;color:var(--ok)}
+.sw-theme{display:flex;gap:10px}.sw-theme i{width:22px;height:22px;border-radius:50%;box-shadow:var(--ring)}
+.seg{display:flex;background:var(--bg-card);border-radius:99px;padding:3px;box-shadow:var(--ring);margin:6px 0 4px}
+.seg div{flex:1;text-align:center;padding:7px 0;border-radius:99px;font-size:13px;font-weight:600;color:var(--t-dim)}
+.seg div.on{background:var(--bg-elev);color:var(--t-bright)}
+
+/* spec */
+.spec{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:20px}
+.card{background:var(--bg-card);border-radius:var(--r-md);box-shadow:var(--ring);padding:20px}
+.card h3{font-size:15px;color:var(--t-bright);margin-bottom:10px}
+.card ul{padding-left:18px;font-size:13.5px;line-height:1.65;color:var(--t-primary)}
+.card code{font:12px var(--mono);background:var(--bg-input);padding:1px 6px;border-radius:5px;color:var(--accent)}
+.sws{display:flex;flex-wrap:wrap;gap:8px}
+.sws div{width:92px;font:11px var(--mono);color:var(--t-dim)}
+.sws i{display:block;height:36px;border-radius:8px;box-shadow:var(--ring);margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{text-align:left;padding:7px 8px;border-top:1px solid var(--border);vertical-align:top}
+th{color:var(--t-dim);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em;border-top:0}
+td:first-child{color:var(--t-bright);font-weight:600}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+<symbol id="sync" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 0-15-6.7L3 8M3 3v5h5M3 12a9 9 0 0 0 15 6.7L21 16M16 16h5v5"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="vault" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5V6M12 18v-2.5"/></symbol>
+<symbol id="conn" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></symbol>
+<symbol id="braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5"/></symbol>
+<symbol id="kb" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 17v5M9 3h6l-1 7 3 3H7l3-3z"/></symbol>
+<symbol id="arrows" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></symbol>
+<symbol id="tunnel" viewBox="0 0 24 24"><path d="M5 8h14M15 4l4 4-4 4M19 16H5M9 12l-4 4 4 4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+<symbol id="laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 20h20"/></symbol>
+</defs>
+</svg>
+
+<div class="top">
+  <div>
+    <h1>Voltius Android – Redesign „Carbon &amp; Electric“</h1>
+    <p>Mockup v1 · Synthese aus eigener Code-Prüfung, Opus (Struktur/Tokens) und Gemini (Visual Language). Codex ist ausgefallen (Host-Binary fehlt), seine Terminal-UX-Perspektive ist aus dem Code abgeleitet. Platzhalter: OS-Kacheln zeigen Initialen statt Devicon-Glyphen, Terminal bleibt in beiden Themes dunkel.</p>
+  </div>
+  <div class="toggle"><button class="on" onclick="setTheme('dark',this)">Dark</button><button onclick="setTheme('light',this)">Light</button></div>
+</div>
+
+<h2 class="sec">Kernscreens</h2>
+<div class="gallery">
+
+<!-- 1 HOSTS -->
+<figure>
+<div class="phone">
+  <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="bar">
+      <div class="vault"><svg class="i"><use href="#vault"/></svg>Personal<svg class="i s"><use href="#down"/></svg><small>21 Hosts</small></div>
+      <div class="acts"><svg class="i"><use href="#sync"/></svg><svg class="i"><use href="#bell"/></svg></div>
+    </div>
+    <div class="scroll">
+      <div class="search"><svg class="i"><use href="#search"/></svg>Hosts, Tags, user@host …<svg class="i qc"><use href="#arrows"/></svg></div>
+      <div class="chips"><span class="chip on">Alle</span><span class="chip">Angepinnt</span><span class="chip">Snippets</span><span class="chip">Keys</span></div>
+      <div class="label">Gruppen</div>
+      <div class="grid2">
+        <div class="gcard"><div class="gi" style="background:#2563eb"><svg class="i"><use href="#folder"/></svg></div><div><b>Production</b><span>12 Hosts</span></div></div>
+        <div class="gcard"><div class="gi" style="background:#7c3aed"><svg class="i"><use href="#folder"/></svg></div><div><b>Homelab</b><span>6 Hosts</span></div></div>
+      </div>
+      <div class="label">Angepinnt &amp; Hosts</div>
+      <div class="group">
+        <div class="row"><div class="tile u">U<i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12</span></div><svg class="i s pin"><use href="#pin"/></svg><span class="lat">12 ms</span></div>
+        <div class="row"><div class="tile a">A<i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal:2222</span></div><span class="lat">28 ms</span></div>
+        <div class="row"><div class="tile k">D<i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ubuntu@edge-01.net</span></div><span class="lat">9 ms</span></div>
+        <div class="row"><div class="tile d">D<i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>deploy@proxy.eu-west-3</span></div><span class="lat">–</span></div>
+      </div>
+    </div>
+    <div class="fab"><svg class="i"><use href="#plus"/></svg>Host</div>
+    <div class="dock"><span class="dot"></span><b style="font-weight:600">2 Sessions</b><span style="color:var(--t-dim)">· prod-api-01</span><span class="go">Öffnen ›</span></div>
+    <div class="nav">
+      <div class="on"><span class="pill"><svg class="i"><use href="#vault"/></svg></span>Vaults</div>
+      <div><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
+      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
+    </div>
+  </div>
+</div>
+<figcaption><b>1 · Vaults (Host-Liste)</b>Gruppen als 2-Spalten-Karten, Hosts inset-gruppiert mit farbigen OS-Kacheln, Status-Dot, mono Subline und Latenz. Quick-Connect im Suchfeld. Sessions-Dock über der 3-Tab-Nav.</figcaption>
+</figure>
+
+<!-- 2 TERMINAL -->
+<figure>
+<div class="phone term">
+  <div class="status term"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="tbar">
+      <span class="ib"><svg class="i"><use href="#down"/></svg></span>
+      <div class="tabs">
+        <span class="tchip on"><i class="sd"></i>prod-api<svg class="i s"><use href="#x"/></svg></span>
+        <span class="tchip"><i class="sd"></i>arch-build</span>
+        <span class="tchip warn"><i class="sd"></i>edge</span>
+      </div>
+      <span class="ib"><svg class="i"><use href="#plus"/></svg></span>
+      <span class="ib"><svg class="i"><use href="#grid"/></svg></span>
+    </div>
+    <div class="out"><span class="m">Logged as:</span>    <span class="g">stan@prod-api-01</span>
+<span class="m">OS:</span>           Ubuntu 22.04.5 LTS
+<span class="m">Uptime:</span>       23 weeks, 5 days
+<span class="m">Load:</span>         <span class="m">0.08, 0.02, 0.01</span>
+<span class="m">Memory:</span>       487M / 957M
+              <span class="g">[=============</span>-----------]
+<span class="m">Disk (/):</span>     15G used, 9.1G free
+              <span class="g">[=================</span>---------]
+<span class="m">Services:</span>     <span class="r">▼ UFW</span>, <span class="y">▲ Nginx</span>, <span class="y">▲ SSH</span>
+<span class="m">Updates:</span>      <span class="y">13 available</span>
+
+<span class="g">stan@prod-api-01</span>:<span class="c">~</span>$ docker ps
+CONTAINER   IMAGE        STATUS
+9a1f2c3d    nginx:1.27   Up 14 days
+4b8e1102    api:v4.2     Up 2 hours
+
+<span class="g">stan@prod-api-01</span>:<span class="c">~</span>$ <span class="cur"></span>
+</div>
+    <div class="snips">
+      <span class="snip ai"><svg class="i s"><use href="#spark"/></svg>AI</span>
+      <span class="snip">docker ps</span><span class="snip">tail -f</span><span class="snip">htop</span><span class="snip">systemctl</span>
+    </div>
+    <div class="keys">
+      <div class="grp"><span class="k1">Esc</span><span class="k1">Tab</span><span class="k1 armed">Ctrl</span><span class="k1">Alt</span></div>
+      <i class="sep"></i>
+      <div class="scrollkeys"><span class="k1 joy"><svg class="i s"><use href="#arrows"/></svg></span><span class="k1">-<sup>|</sup></span><span class="k1">/<sup>\</sup></span><span class="k1">~</span><span class="k1">$</span></div>
+      <span class="k1"><svg class="i s"><use href="#kb"/></svg></span>
+    </div>
+  </div>
+</div>
+<figcaption><b>2 · Terminal, Tastatur zu</b>Maximale Fläche. Aktiver Chip: tonal + Accent-Ring statt weiß auf Cyan (Kontrast). Bell raus, ⊞ öffnet Session-Switcher, ⌄ schließt das Overlay. Ctrl <i>armed</i> zu sehen.</figcaption>
+</figure>
+
+<!-- 3 TERMINAL KEYBOARD -->
+<figure>
+<div class="phone term">
+  <div class="status term"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="tbar">
+      <span class="ib"><svg class="i"><use href="#down"/></svg></span>
+      <div class="tabs">
+        <span class="tchip on"><i class="sd"></i>prod-api<svg class="i s"><use href="#x"/></svg></span>
+        <span class="tchip"><i class="sd"></i>arch-build</span>
+      </div>
+      <span class="ib"><svg class="i"><use href="#plus"/></svg></span>
+      <span class="ib"><svg class="i"><use href="#grid"/></svg></span>
+    </div>
+    <div class="out" style="flex:none;height:74px"><span class="g">stan@prod-api-01</span>:<span class="c">~</span>$ <span class="cur"></span></div>
+    <div class="out" style="flex:1;padding-top:0;color:#64748b">  <span class="pill-float"><svg class="i s"><use href="#down"/></svg>zum Prompt</span></div>
+    <div class="aibar">
+      <div class="q"><svg class="i s"><use href="#spark"/></svg>große Logs über 100 MB finden</div>
+      <div class="cmd"><span>find /var/log -size +100M</span><i class="btn g">Edit</i><i class="btn">Einfügen</i></div>
+    </div>
+    <div class="keys">
+      <div class="grp"><span class="k1">Esc</span><span class="k1">Tab</span><span class="k1 lock">Ctrl</span><span class="k1">Alt</span></div>
+      <i class="sep"></i>
+      <div class="scrollkeys"><span class="k1 joy"><svg class="i s"><use href="#arrows"/></svg></span><span class="k1">-<sup>|</sup></span><span class="k1">/<sup>\</sup></span><span class="k1">~</span></div>
+      <span class="k1 ai"><svg class="i s"><use href="#spark"/></svg></span>
+    </div>
+    <div class="kbd">
+      <div><span>q</span><span>w</span><span>e</span><span>r</span><span>t</span><span>y</span><span>u</span><span>i</span><span>o</span><span>p</span></div>
+      <div><span>a</span><span>s</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span>l</span></div>
+      <div><span>⇧</span><span>z</span><span>x</span><span>c</span><span>v</span><span>b</span><span>n</span><span>m</span><span>⌫</span></div>
+      <div><span style="flex:1.4;max-width:none">?123</span><span class="w">Space</span><span style="flex:1.4;max-width:none">↵</span></div>
+    </div>
+  </div>
+</div>
+<figcaption><b>3 · Terminal mit Tastatur + AI-Leiste</b>Feste linke Modifier-Gruppe (Ctrl <i>locked</i>: Accent solid + Unterstrich), scrollbarer Rest, Joystick-Pfeiltaste. ✦ öffnet Command-Eingabe; Ergebnis wird nur eingefügt, nie direkt ausgeführt. <i>AI = eigenes Vorhaben.</i></figcaption>
+</figure>
+
+<!-- 4 SESSION SWITCHER -->
+<figure>
+<div class="phone term">
+  <div class="status term"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="tbar"><span class="ib"><svg class="i"><use href="#down"/></svg></span><div class="tabs"><span class="tchip on"><i class="sd"></i>prod-api</span><span class="tchip"><i class="sd"></i>arch-build</span></div><span class="ib"><svg class="i"><use href="#plus"/></svg></span><span class="ib"><svg class="i"><use href="#grid"/></svg></span></div>
+    <div class="out" style="opacity:.5"><span class="g">stan@prod-api-01</span>:~$ docker ps</div>
+    <div class="scrim"></div>
+    <div class="sheet" style="top:92px">
+      <div class="h"></div>
+      <h3>Aktive Sessions (3)<span class="btn">+ Neu</span></h3>
+      <div class="grid2">
+        <div class="sess on"><div class="hd"><span class="tile sm u">U</span>prod-api<svg class="i s"><use href="#x"/></svg></div><div class="st">● verbunden · 12 min</div><pre>$ docker ps
+9a1f nginx Up 14d
+4b8e api   Up 2h</pre></div>
+        <div class="sess"><div class="hd"><span class="tile sm a">A</span>arch-build<svg class="i s"><use href="#x"/></svg></div><div class="st">● verbunden · 4 min</div><pre>$ cargo test
+running 42 tests
+test result: ok</pre></div>
+        <div class="sess"><div class="hd"><span class="tile sm k">D</span>edge<svg class="i s"><use href="#x"/></svg></div><div class="st" style="color:var(--warn)">● reconnect in 4 s</div><pre style="opacity:.6">$ tail -f app.log
+connection lost</pre></div>
+      </div>
+      <div class="label" style="margin-top:14px">Panels dieser Session</div>
+      <div class="panels"><div><svg class="i"><use href="#file"/></svg>SFTP</div><div><svg class="i"><use href="#tunnel"/></svg>Ports</div><div><svg class="i"><use href="#braces"/></svg>Snippets</div><div><svg class="i"><use href="#more"/></svg>Mehr</div></div>
+      <div class="label">Live auf anderen Geräten</div>
+      <div class="remote"><svg class="i"><use href="#laptop"/></svg><div style="flex:1">MacBook Pro<span>prod-db</span></div><b style="color:var(--accent);font-size:12px">Beitreten</b></div>
+    </div>
+  </div>
+</div>
+<figcaption><b>4 · Session-Switcher</b>Ersetzt das ⋮-Dropdown. Karten mit 3-Zeilen-Text-Snapshot (kein Canvas-Klon), Reconnect-Status je Session, Panels (SFTP/Ports/Snippets) und Remote-Sessions im selben Sheet. Öffnen per ⊞ oder Pull-down auf die Chip-Leiste.</figcaption>
+</figure>
+
+</div>
+
+<h2 class="sec">Weitere Screens</h2>
+<div class="gallery">
+
+<!-- 5 CONNECTIONS -->
+<figure>
+<div class="phone">
+  <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Connections</div><div class="acts"><svg class="i"><use href="#plus"/></svg></div></div>
+    <div class="scroll">
+      <div class="seg"><div class="on">Sessions 3</div><div>Tunnel 1</div><div>SFTP 1</div></div>
+      <div class="label">Aktive Terminals</div>
+      <div class="group">
+        <div class="row"><div class="tile u">U<i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12 · 12 ms</span></div><span class="lat">14 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+        <div class="row"><div class="tile a">A<i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal</span></div><span class="lat">4 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+        <div class="row"><div class="tile k">D<i class="dot" style="background:var(--warn)"></i></div><div class="meta"><b>docker-edge</b><span style="color:var(--warn)">reconnect in 4 s</span></div><span class="lat">–</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+      </div>
+      <div class="label">Port-Forwards</div>
+      <div class="group"><div class="row"><div class="tile" style="background:#0f766e"><svg class="i"><use href="#tunnel"/></svg></div><div class="meta"><b>localhost:5432</b><span>→ prod-db:5432 via prod-api-01</span></div><div class="sw"></div></div></div>
+      <div class="label">SFTP</div>
+      <div class="group"><div class="row"><div class="tile" style="background:#475569"><svg class="i"><use href="#folder"/></svg></div><div class="meta"><b>prod-api-01</b><span>/var/www/app</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#right"/></svg></div></div>
+    </div>
+    <div class="nav">
+      <div><span class="pill"><svg class="i"><use href="#vault"/></svg></span>Vaults</div>
+      <div class="on"><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">3</i></span>Connections</div>
+      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
+    </div>
+  </div>
+</div>
+<figcaption><b>5 · Connections</b>Live-Cockpit: Sessions, Tunnel, SFTP an einem Ort. Ersetzt die separaten Tabs Terminal und SFTP.</figcaption>
+</figure>
+
+<!-- 6 HOST EDIT -->
+<figure>
+<div class="phone">
+  <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="bar"><div class="acts"><svg class="i"><use href="#back"/></svg></div><b style="color:var(--t-bright);font-size:16px">Host bearbeiten</b><div class="acts"><svg class="i" style="color:var(--ok)"><use href="#check"/></svg><svg class="i"><use href="#more"/></svg></div></div>
+    <div class="scroll">
+      <div class="hero"><div class="tile u">U</div><div><b>prod-api-01</b><span>ubuntu · 10.0.1.12:22</span></div></div>
+      <div class="qa"><div class="p"><svg class="i s"><use href="#conn"/></svg>Connect</div><div><svg class="i s"><use href="#file"/></svg>SFTP</div><div>Testen</div></div>
+      <div class="label">Verbindung</div>
+      <div class="group"><div class="f">Label<span>prod-api-01</span></div><div class="f">Adresse<span>10.0.1.12</span></div><div class="f">Port<span>22</span></div></div>
+      <div class="label">Authentifizierung</div>
+      <div class="group"><div class="f">Identität<span>ops-ed25519 <svg class="i s"><use href="#right"/></svg></span></div><div class="f">Methode<span>SSH-Key <svg class="i s"><use href="#right"/></svg></span></div></div>
+      <div class="label">Organisation &amp; Terminal</div>
+      <div class="group"><div class="f">Gruppe<span>Production <svg class="i s"><use href="#right"/></svg></span></div><div class="f">Tags<span><i class="tag">prod</i><i class="tag">eu-west</i></span></div><div class="f">Jump-Host<span>bastion-eu <svg class="i s"><use href="#right"/></svg></span></div></div>
+    </div>
+  </div>
+</div>
+<figcaption><b>6 · Host-Detail</b>Hero mit OS-Kachel (Tap = OS/Farbe wählen) und Quick-Actions, darunter gerahmte Karten-Sektionen statt nackter Felder, Autosave-Haken oben.</figcaption>
+</figure>
+
+<!-- 7 SETTINGS -->
+<figure>
+<div class="phone">
+  <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Settings</div></div>
+    <div class="scroll">
+      <div class="acct"><div class="av">JD</div><div style="flex:1"><b>jane@company.dev</b><span>● Vaults synchronisiert vor 1 min</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#right"/></svg></div>
+      <div class="label">Darstellung</div>
+      <div class="group"><div class="f">Theme<span class="sw-theme"><i style="background:#0C1220"></i><i style="background:#F1F5F9"></i><i style="background:#282a36"></i><i style="background:conic-gradient(#38D9E8,#A78BFA,#F59E0B,#38D9E8)"></i></span></div><div class="f">Terminal-Schrift<span>JetBrains Mono 14 <svg class="i s"><use href="#right"/></svg></span></div></div>
+      <div class="label">Terminal &amp; Eingabe</div>
+      <div class="group"><div class="f">Extra-Keys<span>Anpassen <svg class="i s"><use href="#right"/></svg></span></div><div class="f">Snippet-Leiste<span><i class="sw" style="display:block"></i></span></div><div class="f">Gesten &amp; Touch<span><svg class="i s"><use href="#right"/></svg></span></div><div class="f">Scrollback<span>10.000 Zeilen <svg class="i s"><use href="#right"/></svg></span></div></div>
+      <div class="label">Sicherheit &amp; Vault</div>
+      <div class="group"><div class="f">Keychain &amp; Identitäten<span><svg class="i s"><use href="#right"/></svg></span></div><div class="f">Biometrische Sperre<span><i class="sw" style="display:block"></i></span></div><div class="f">Known Hosts · Logs<span><svg class="i s"><use href="#right"/></svg></span></div></div>
+    </div>
+    <div class="nav">
+      <div><span class="pill"><svg class="i"><use href="#vault"/></svg></span>Vaults</div>
+      <div><span class="pill"><svg class="i"><use href="#conn"/></svg></span>Connections</div>
+      <div class="on"><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
+    </div>
+  </div>
+</div>
+<figcaption><b>7 · Settings</b>Native Seiten statt Desktop-Modal: Account/Sync-Karte, Theme-Swatches direkt sichtbar, Terminal-Optionen (Extra-Keys, Snippet-Leiste) auffindbar.</figcaption>
+</figure>
+
+</div>
+
+<h2 class="sec">Spezifikation</h2>
+<div class="spec">
+  <div class="card"><h3>Entscheidungen aus der Synthese</h3><ul>
+    <li><b>3 Tabs</b> (Vaults · Connections · Settings), Opus + Gemini + Termius einig. Snippets/SFTP/Keychain wandern in Vaults-Chips, Connections und Settings.</li>
+    <li><b>Terminal = Overlay</b> über der Nav, nicht Tab. Sessions bleiben gemountet; Dock-Pill zeigt laufende Sessions (<code>MobileSessionDock</code>).</li>
+    <li><b>Aktiver Chip</b> tonal + Accent-Ring; hartes <code>#fff</code> auf Accent entfällt (Kontrast ~2:1).</li>
+    <li><b>Extra-Keys</b> ohne Rahmen, 40–42 dp, fixe Modifier-Gruppe, Joystick-Pfeile, 3 Latch-Zustände.</li>
+    <li><b>Blur nur</b> auf schwebendem Dock, nie auf Listen (Android-WebView-Perf).</li>
+  </ul></div>
+  <div class="card"><h3>Tokens (Dark)</h3><div class="sws">
+    <div><i style="background:#070B14"></i>bg-terminal</div><div><i style="background:#0C1220"></i>bg-base</div><div><i style="background:#101829"></i>bg-chrome</div><div><i style="background:#151F33"></i>bg-card</div><div><i style="background:#1C2A45"></i>bg-elevated</div><div><i style="background:#38D9E8"></i>accent</div><div><i style="background:#A78BFA"></i>ai-accent</div><div><i style="background:#22C55E"></i>ok</div>
+  </div><ul style="margin-top:12px"><li>Radien: key 8 · tile 12 · card 16 · sheet 24 · pill 99</li><li>Touch ≥ 48 dp (Keys 40–42 + Hit-Padding), Top-Bar 44, Nav 64</li><li>Typo: Titel 28/600, Host 15.5/600, Section 11/700 caps, Subline 12.5 mono</li></ul></div>
+  <div class="card"><h3>Umsetzungs-Etappen</h3><table>
+    <tr><th>Etappe</th><th>Inhalt</th><th>Gr.</th></tr>
+    <tr><td>1 Tokens + Quick Wins</td><td>Mobile-Tokens, Extra-Keys, Chips, Host-Kachel, Sheet-Radius</td><td>S</td></tr>
+    <tr><td>2 Listen</td><td>Gruppenkarten, inset-grouped, Quick-Connect, Recent</td><td>M</td></tr>
+    <tr><td>3 Terminal</td><td>Session-Switcher, Snippet-Leiste, Joystick</td><td>M</td></tr>
+    <tr><td>4 Navigation</td><td>3 Tabs, Terminal-Overlay, Dock, Connections-Tab</td><td>L</td></tr>
+    <tr><td>5 Settings</td><td>Native Seiten statt Modal</td><td>L</td></tr>
+    <tr><td>6 AI-Command</td><td>Eigenes Vorhaben (Provider/Backend offen)</td><td>L</td></tr>
+  </table></div>
+  <div class="card"><h3>Offene Punkte</h3><ul>
+    <li>AI-Command: Provider, Datenschutz (Befehle/Output an Dritte?), Opt-in.</li>
+    <li>Snippets verlieren den eigenen Tab: Auffindbarkeit prüfen.</li>
+    <li>Latenz-Anzeige braucht Ping-Quelle (existiert im Store?).</li>
+    <li>Terminal bleibt auch im Light-Theme dunkel? (Vorschlag: Terminal-Theme unabhängig.)</li>
+  </ul></div>
+</div>
+
+<script>
+function setTheme(t,b){document.documentElement.dataset.theme=t;document.querySelectorAll('.toggle button').forEach(x=>x.classList.toggle('on',x===b))}
+</script>
+</body>
+</html>

@@ -894,9 +894,9 @@ html[data-android] {
   --r-card: 12px;
   --r-sheet: 24px;
   /* Tonal surfaces instead of borders: lifted from the theme base, so they follow every theme. */
-  --m-surface-1: color-mix(in srgb, var(--t-bg-base) 94%, var(--t-bg-elevated) 6%);
-  --m-surface-2: color-mix(in srgb, var(--t-bg-base) 88%, var(--t-bg-elevated) 12%);
-  --m-surface-3: color-mix(in srgb, var(--t-bg-base) 82%, var(--t-bg-elevated) 18%);
+  --m-surface-1: color-mix(in srgb, var(--t-bg-elevated) 95%, #ffffff 5%);
+  --m-surface-2: color-mix(in srgb, var(--t-bg-elevated) 91%, #ffffff 9%);
+  --m-surface-3: color-mix(in srgb, var(--t-bg-elevated) 86%, #ffffff 14%);
   --m-key-bg: var(--m-surface-3);
   --m-key-armed: color-mix(in srgb, var(--t-accent) 14%, var(--m-surface-3));
   /* Online/offline/reconnect edge on host cards. */

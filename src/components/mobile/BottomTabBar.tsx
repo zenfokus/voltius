@@ -15,9 +15,7 @@ function getTabs(t: TFunction) {
   ];
 }
 
-/** Floating glass capsule; margins and safe area stay in flow to reserve content/FAB space.
- * `visible` false retains the shell's existing slide-away transition.
- */
+/** Floating glass capsule above tab content, including during slide-away. */
 export default function BottomTabBar({ visible = true }: { visible?: boolean }) {
   const { t } = useTranslation();
   const TABS = getTabs(t);
@@ -27,9 +25,6 @@ export default function BottomTabBar({ visible = true }: { visible?: boolean }) 
   const sessionCount = useMobileSessionCount();
   const { phase, ref } = useSlideAway<HTMLElement>(visible);
   if (phase === "hidden") return null;
-  // While it slides it floats over the shell's bottom edge (above pushed pages, under
-  // sheets), so the content resizes once instead of following the bar every frame.
-  const sliding = phase === "hiding" || phase === "showing";
 
   return (
     <nav
@@ -39,9 +34,9 @@ export default function BottomTabBar({ visible = true }: { visible?: boolean }) 
       style={{
         height: 64,
         padding: 4,
-        marginTop: 12, marginLeft: 12, marginRight: 12,
+        marginLeft: 12, marginRight: 12,
         marginBottom: "calc(12px + var(--vt-safe-bottom))",
-        ...(sliding && { position: "absolute", left: "var(--vt-safe-left)", right: "var(--vt-safe-right)", bottom: 0, zIndex: 35 }),
+        position: "absolute", left: "var(--vt-safe-left)", right: "var(--vt-safe-right)", bottom: 0, zIndex: 35,
         ...(phase === "hiding" && { pointerEvents: "none" }),
       }}
     >

@@ -1,6 +1,6 @@
 # Android-Redesign · Etappe 4: Navigation
 
-Stand: Etappe 4/6 Navigation abgeschlossen · Nav-Polish abgeschlossen · nächster Schritt: Etappe 5 Settings separat beauftragen · 2026-12-19
+Stand: Etappe 4/6 Navigation abgeschlossen · Nav-Polish mit überlagernder Nav abgeschlossen · nächster Schritt: Etappe 5 Settings separat beauftragen · 2026-12-19
 
 ## Alltag
 
@@ -64,13 +64,15 @@ Stand: Etappe 4/6 Navigation abgeschlossen · Nav-Polish abgeschlossen · nächs
 ## Verifikation
 
 - `npx --no-install vitest run src/components/mobile src/components/shared
-  --maxWorkers=2`: **116 Dateien, 885 Tests grün**,
+  --maxWorkers=2`: **116 Dateien, 906 Tests grün**,
   einschließlich aller zwölf aufgelösten Mobile-Locales und Fallbacks.
 - `npx --no-install tsc --noEmit`: **grün** nach allen Code-/Teständerungen.
 - Zusätzliche JSON-/Navigationslabel-/Statusprüfung: **11 Locale-Dateien grün**.
 - `git diff --check`: **grün**; Diff auf vermeidbare Kopien geprüft.
-- Nav-Polish: sichtbare Labels, Auswahl-/Icon-Wechsel, Safe-Area-Abstände
-  sowie Glas-Dock direkt über der Nav im Shell-Integrationstest geprüft.
+- Nav-Polish: sichtbare Labels, Auswahl-/Icon-Wechsel, absolute Nav mit
+  Safe-Area-Abständen, Scroll-Helfer, FAB und Glas-Dock geprüft.
+  Shell-Integration: Clearance bei Terminal/Vollbildseiten abgeschaltet,
+  Preview-Entwurfsleiste über der Nav und Session-Layer weiterhin erhalten.
 - Bestehende Test-Hinweise zu nicht vorhandener Tauri-`invoke`-Bridge im
   DOM-Testlauf bleiben ohne fehlgeschlagene Tests. Zwei Worker wie in Etappe 3
   begrenzen die Parallelität für die vorhandenen Header-/SFTP-Tests.
@@ -101,9 +103,20 @@ Stand: Etappe 4/6 Navigation abgeschlossen · Nav-Polish abgeschlossen · nächs
   Aktive Kapsel in `--m-surface-3`; Transform-/Opacity-Wechsel 180 ms,
   bei `prefers-reduced-motion` ohne Übergang. Tastaturfokus mit Akzentring.
 - Sessions-Dock nutzt dieselbe Glasfläche und Seitenabstände, 12 px über
-  der Nav. Beide bleiben im Flex-Layout und reservieren ihre gesamte Höhe
-  einschließlich Außenabständen. Inhalt und bestehender FAB enden darüber;
-  `min-h-0` erlaubt dem Inhaltsbereich, entsprechend zu schrumpfen.
+  der Nav, absolut über dem Inhalt (64 px Höhe).
+  Nav ebenfalls absolut am unteren Shellrand: Tab-Inhalt reicht bis unten,
+  Listen, Karten und Settings scrollen sichtbar unter der Glasfläche durch.
+  Kein reservierter Hintergrundstreifen; Glasfüllung weiterhin 78 % + Blur.
+- Gemeinsame Klasse `mobile-nav-scroll`: unteres Scroll-Padding über
+  `--m-nav-clear` (64 + 12 + 12 px + Safe-Area), bei versteckter Nav 0.
+  Hosts, Connections, GroupedSettings, Snippets und SFTP nutzen denselben
+  Helfer; Community-Liste und Detailansicht dieselbe CSS-Regel.
+  Bei zwei SFTP-Panes erhält nur die untere Liste den Abstand.
+  Sichtbares Dock addiert `--m-dock-clear` (64 + 12 px); FAB und
+  Transfermeldungen bleiben damit über den Kapseln erreichbar.
+  Settings behalten zusätzlich 24 px Endabstand; Hosts ihren FAB-Freiraum.
+  Preview-Entwurfsaktionen schweben ebenfalls darüber, mit gemeinsamem
+  Zusatzabstand `--m-draft-clear` (56 + 12 px).
   Snackbar-Erkennung berücksichtigt weiterhin Nav und Dock.
 - Terminal bleibt vollflächig ohne Nav; Terminal- und Hardware-Keyboard-Code
   unverändert. Bestehende Navigation, Session-Layer und Dock-Lebenszyklus

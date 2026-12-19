@@ -142,6 +142,7 @@ export default function MobileShell() {
   useBackInterceptor(navTab === "terminal" && !top && !sheet, leaveMobileTerminal);
   useBackInterceptor(connectionsTab && !top && !sheet, () => selectMobileTab("vaults"));
   const dockSession = sessions.find((session) => session.id === activeSessionId) ?? sessions[0];
+  const dockVisible = docked && tabBarVisible && !!dockSession && !blockedTeamVault;
   const terminalVisible = tab === "terminal" && tabScreen;
   // SFTP tab is always-mounted (below) so its connections/cwd survive tab switches; this only gates visibility.
   const sftpVisible = !terminalVisible && tab === "sftp" && tabScreen;
@@ -200,6 +201,9 @@ export default function MobileShell() {
     <div
       className="relative h-full w-full flex flex-col overflow-hidden bg-(--t-bg-base)"
       data-mobile-shell
+      data-mobile-nav-visible={tabBarVisible || undefined}
+      data-mobile-dock-visible={dockVisible || undefined}
+      data-mobile-draft-floating={(draftDocked && tabBarVisible) || undefined}
       style={{
         paddingTop: "var(--vt-safe-top)", paddingLeft: "var(--vt-safe-left)", paddingRight: "var(--vt-safe-right)",
         height: shellHeight,
@@ -268,8 +272,8 @@ export default function MobileShell() {
           )}
         </PreviewContentScope>
       </div>
-      {draftDocked && <MobileViewAsDraftBar safeBottom={!tabBarVisible && !keyboardVisible} />}
-      {docked && tabBarVisible && dockSession && !blockedTeamVault && (
+      {draftDocked && <MobileViewAsDraftBar floating={tabBarVisible} safeBottom={!tabBarVisible && !keyboardVisible} />}
+      {dockVisible && dockSession && (
         <PreviewContentScope><MobileSessionCard session={dockSession} dock /></PreviewContentScope>
       )}
       {/* Hide the tab bar while a full-screen page is pushed — it would otherwise sit

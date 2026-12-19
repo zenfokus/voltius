@@ -212,7 +212,7 @@ export default function MobileSftpScreen({ presetConnectionId, asTab, visible = 
       </div>
 
       {active.length > 0 && (
-        <div data-snackbar-anchor className="absolute left-0 right-0 bottom-0 px-3 pb-3 flex flex-col gap-1.5" style={{ paddingBottom: "calc(var(--vt-safe-bottom) + 0.75rem)" }}>
+        <div data-snackbar-anchor className="absolute left-0 right-0 bottom-0 px-3 pb-3 flex flex-col gap-1.5" style={{ bottom: "calc(var(--m-nav-clear, 0px) + var(--m-dock-clear, 0px) + var(--m-draft-clear, 0px))", paddingBottom: "calc(var(--vt-safe-bottom) + 0.75rem)" }}>
           {active.map((tr) => {
             const pct = tr.total > 0 ? Math.round((tr.transferred / tr.total) * 100) : 0;
             const failed = tr.status === "error";

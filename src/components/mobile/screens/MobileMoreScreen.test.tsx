@@ -28,6 +28,7 @@ afterEach(() => {
 test("opens Import/Export from More", () => {
   const open = vi.spyOn(useUIStore.getState(), "openImportExport");
   const { container } = render(<MobileMoreScreen />);
+  expect(container.querySelector(".overflow-y-auto")!.classList.contains("mobile-nav-scroll")).toBe(true);
   fireEvent.click(container.querySelector('[data-more-page="import-export"]')!);
   expect(open).toHaveBeenCalledWith("import");
 });

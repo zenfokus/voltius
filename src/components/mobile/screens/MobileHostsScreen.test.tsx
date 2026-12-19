@@ -43,6 +43,7 @@ test("root sections use effective pins, cap recents by last use, and list each h
   const recent = Array.from({ length: 7 }, (_, i) => host(`recent-${i}`, { last_used_at: `2026-12-${10 + i}T12:00:00.000Z` }));
   useConnectionStore.setState({ connections: [host("z-pin", { pinned: true }), ...recent, host("a-unused"), host("other-vault", { vault_id: "elsewhere" })] });
   const { container } = render(<MobileHostsScreen />);
+  expect(container.querySelector("[data-mobile-hosts-scroll]")!.classList.contains("mobile-nav-scroll")).toBe(true);
   const section = (key: string) => container.querySelector(`[data-mobile-host-section="${key}"]`)!;
   expect(ids(section("pinned"))).toEqual(["z-pin"]);
   expect(ids(section("recent"))).toEqual(["recent-6", "recent-5", "recent-4", "recent-3", "recent-2"]);

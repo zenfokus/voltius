@@ -84,14 +84,16 @@ test("sessions_page_renders_team_sessions", () => {
   expect(screen.getByTestId("team-sessions").parentElement!.className).toMatch(/(?=.*\bpx-4\b)(?=.*\bbreak-words\b)/);
 });
 
-test("draft_bar_in_the_column_only_while_the_sheet_is_closed", () => {
+test("draft bar floats above navigation only while the sheet is closed", () => {
   const bars = () => document.querySelectorAll("[data-mobile-view-as-draft]");
-  const { rerender } = render(<MobileShell />);
+  const { container, rerender } = render(<MobileShell />);
   expect(bars().length).toBe(0);
 
   act(() => usePreviewStore.setState({ draft: { role_ids: [], allow: 0, deny: 0 } }));
   rerender(<MobileShell />);
   expect(bars().length).toBe(1);
+  expect(bars()[0].classList.contains("mobile-draft-overlay")).toBe(true);
+  expect(container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-draft-floating")).toBe(true);
   expect(bars()[0].previousElementSibling!.hasAttribute("data-mobile-tab-content")).toBe(true);
   expect(bars()[0].nextElementSibling!.hasAttribute("data-mobile-tab-bar")).toBe(true);
 
@@ -112,14 +114,19 @@ test("terminal overlay preserves the session layer, exits to Connections, and do
   fireEvent.click(view.container.querySelector('[data-mobile-live-session="live"]')!);
   await waitFor(() => expect(layer.getAttribute("data-visible")).toBe("true"));
   await waitFor(() => expect(view.container.querySelector("[data-mobile-tab-bar]")).toBeNull());
+  expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-nav-visible")).toBe(false);
+  expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-dock-visible")).toBe(false);
   fireEvent.click(view.container.querySelector("[data-mobile-terminal-exit]")!);
   await waitFor(() => expect(view.container.querySelector("[data-mobile-connections]")).not.toBeNull());
   expect(screen.getByTestId("session-layer")).toBe(layer);
   const dock = view.container.querySelector<HTMLElement>("[data-mobile-session-dock]")!;
   expect(dock).not.toBeNull();
+  expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-nav-visible")).toBe(true);
   expect(dock.className).toContain("rounded-full");
   expect(dock.className).toContain("mobile-glass-capsule");
-  expect(dock.className).toContain("shrink-0");
+  expect(dock.className).toContain("absolute");
+  expect(dock.className).toContain("mobile-session-dock");
+  expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-dock-visible")).toBe(true);
   expect(dock.nextElementSibling!.hasAttribute("data-mobile-tab-bar")).toBe(true);
   expect(view.container.querySelector("[data-mobile-tab-content]")!.className).toContain("min-h-0");
   expect(dock.hasAttribute("data-snackbar-anchor")).toBe(true);
@@ -144,4 +151,15 @@ test("Snippets uses the shared panel header back button and returns to Vaults", 
   await waitFor(() => expect(screen.getByTestId("hosts")).toBeTruthy());
   expect(useMobileNavStore.getState().tab).toBe("hosts");
   expect(useMobileNavigation.getState().connections).toBe(false);
+});
+
+
+test("pushed pages disable bottom clearance and keep the tab content full height", () => {
+  const view = render(<MobileShell />);
+  const shell = view.container.querySelector("[data-mobile-shell]")!;
+  expect(shell.hasAttribute("data-mobile-nav-visible")).toBe(true);
+  expect(view.container.querySelector<HTMLElement>("[data-mobile-tab-content]")!.style.paddingBottom).toBe("");
+  act(() => useMobileNavStore.getState().push({ kind: "more-page", page: "keychain" }));
+  expect(shell.hasAttribute("data-mobile-nav-visible")).toBe(false);
+  expect(shell.hasAttribute("data-mobile-dock-visible")).toBe(false);
 });

@@ -271,7 +271,7 @@ export default function MobileSftpPane({
         ))}
       </div>
       <div className="relative flex-1 min-h-0 overflow-hidden">
-        <div ref={scrollRef} data-sftp-list className="absolute inset-0 overflow-y-auto" style={{ overscrollBehaviorY: "contain" }}>
+        <div ref={scrollRef} data-sftp-list className="mobile-nav-scroll absolute inset-0 overflow-y-auto" style={{ overscrollBehaviorY: "contain" }}>
           {phase.tag === "connecting" && (
             <div className="flex items-center justify-center pt-10 text-sm text-(--t-text-dim) gap-2">
               <Icon icon="lucide:loader-circle" width={18} className="animate-spin" /> {t("mobile.sftp.connecting")}

@@ -20,7 +20,7 @@ export default function MobileConnectionsScreen() {
   return (
     <div className="flex-1 flex flex-col overflow-hidden" data-mobile-connections>
       <MobileHeader title={t("mobile.navigation.connections")} />
-      <div className="flex-1 overflow-y-auto">
+      <div className="mobile-nav-scroll flex-1 overflow-y-auto">
         <MobileSectionHeading label={t("mobile.navigation.liveSessions")} />
         <div className="px-4">
           {sessions.map((session) => <MobileSessionCard key={session.id} session={session} />)}

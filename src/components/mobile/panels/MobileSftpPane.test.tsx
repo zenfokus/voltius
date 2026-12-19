@@ -52,6 +52,7 @@ function mountPane(ctrl = controller(), dropHover = false, target: { device?: ob
       selected={[]} onSelectionChange={() => {}} onPickHost={() => {}} onCopyToOther={() => {}} otherConnected={false}
       headerSlot={null} onScreen backUp={false} dropRef={dropRef} dropHover={dropHover} />,
   );
+  expect(view.container.querySelector("[data-sftp-list]")!.classList.contains("mobile-nav-scroll")).toBe(true);
   return { view, ctrl, drop: (files = PICKED) => dropRef.current!(files) };
 }
 

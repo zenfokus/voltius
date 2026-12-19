@@ -67,6 +67,7 @@ test("live cards follow status changes, filter pane sessions, and activate the t
   useSessionStore.setState({ sessions: [ssh, { ...ssh, id: "s2", status: "connecting" }, { ...ssh, id: "db", type: "database" }] });
   selectMobileTab("connections");
   const view = render(<MobileConnectionsScreen />);
+  expect(view.container.querySelector(".overflow-y-auto")!.classList.contains("mobile-nav-scroll")).toBe(true);
   expect(view.container.querySelectorAll("[data-mobile-live-session]")).toHaveLength(2);
   act(() => useSessionStore.setState({ sessions: [{ ...ssh, status: "disconnected" }] }));
   expect(screen.getByText("mobile.navigation.status.disconnected")).toBeTruthy();
@@ -122,14 +123,18 @@ test("tab selection respects the existing database close guard", () => {
 });
 
 
-test("glass navigation keeps visible labels, accent selection, and reserved safe-area spacing", () => {
+test("glass navigation keeps visible labels, accent selection, and floating safe-area spacing", () => {
   const view = render(<BottomTabBar />);
   expect(screen.getByText("mobile.navigation.vaults")).toBeTruthy();
   expect(screen.getByRole("button", { name: "mobile.navigation.vaults" })).toBeTruthy();
   const nav = view.container.querySelector("nav")!;
   expect(nav.className).toContain("mobile-glass-capsule");
   expect(nav.className).toContain("shrink-0");
-  expect(nav.style.position).toBe("");
+  expect(nav.style.position).toBe("absolute");
+  expect(nav.style.bottom).toBe("0px");
+  expect(nav.style.left).toBe("var(--vt-safe-left)");
+  expect(nav.style.right).toBe("var(--vt-safe-right)");
+  expect(nav.style.zIndex).toBe("35");
   expect(nav.style.height).toBe("64px");
   expect(nav.style.marginBottom).toBe("calc(12px + var(--vt-safe-bottom))");
   expect(nav.style.marginLeft).toBe("12px");

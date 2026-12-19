@@ -1190,6 +1190,44 @@ html[data-android] [data-mobile-edit-form] [data-chip-input] input {
   }
 }
 
+/* Overlay chrome reserves scroll reachability, never layout space. */
+[data-mobile-shell] {
+  --m-nav-clear: 0px;
+  --m-dock-clear: 0px;
+  --m-draft-clear: 0px;
+}
+[data-mobile-nav-visible] {
+  --m-nav-clear: calc(64px + 12px + 12px + var(--vt-safe-bottom));
+}
+[data-mobile-dock-visible] {
+  --m-dock-clear: calc(64px + 12px);
+}
+[data-mobile-draft-floating] {
+  --m-draft-clear: calc(56px + 12px);
+}
+.mobile-nav-scroll,
+[data-mobile-community] .overflow-y-auto {
+  padding-bottom: calc(var(--m-nav-clear, 0px) + var(--m-dock-clear, 0px) + var(--m-draft-clear, 0px) + var(--m-scroll-bottom, 0px));
+  scroll-padding-bottom: calc(var(--m-nav-clear, 0px) + var(--m-dock-clear, 0px) + var(--m-draft-clear, 0px));
+}
+.mobile-nav-fab {
+  bottom: calc(var(--m-nav-clear, 0px) + var(--m-dock-clear, 0px) + var(--m-draft-clear, 0px) + 16px);
+}
+.mobile-draft-overlay {
+  bottom: calc(var(--m-nav-clear, 0px) + var(--m-dock-clear, 0px));
+}
+.mobile-session-dock {
+  bottom: var(--m-nav-clear, 0px);
+  margin-left: var(--vt-safe-left);
+  margin-right: var(--vt-safe-right);
+}
+/* Only the lower pane overlaps bottom chrome in the two-pane SFTP layout. */
+[data-mobile-sftp="two"] [data-sftp-pane="a"] {
+  --m-nav-clear: 0px;
+  --m-dock-clear: 0px;
+  --m-draft-clear: 0px;
+}
+
 /* Shared floating chrome. Opaque baseline also covers WebViews without blur. */
 .mobile-glass-capsule {
   border-radius: 9999px;

@@ -61,7 +61,7 @@ export default function MobileSnippetsScreen() {
           <MobileSnippetList scope={scope} addFolderOpen={addFolderOpen} onCloseAddFolder={() => setAddFolderOpen(false)} />
         </>
       ) : (
-        <div className="flex-1 min-h-0 flex flex-col px-4 pb-4" data-mobile-community>
+        <div className="flex-1 min-h-0 flex flex-col px-4" data-mobile-community>
           <CommunityBrowser
             search={communitySearch}
             layout="list"

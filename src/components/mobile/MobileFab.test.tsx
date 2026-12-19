@@ -13,6 +13,8 @@ describe("MobileFab", () => {
     expect(btn.getAttribute("data-mobile-fab")).toBe("extended");
     expect(btn.hasAttribute("data-mobile-add")).toBe(true);
     expect(btn.hasAttribute("data-snackbar-avoid")).toBe(true);
+    expect(btn.classList.contains("mobile-nav-fab")).toBe(true);
+    expect(btn.classList.contains("bottom-4")).toBe(false);
     fireEvent.click(btn);
     expect(onTap).toHaveBeenCalledTimes(1);
     rerender(<MobileFab attr="mobile-add" icon="lucide:plus" label="New" extended={false} onTap={onTap} />);

@@ -75,7 +75,7 @@ export default function MobileGroupedSettings() {
   const moreRow = (page: MorePage, key: string, icon: string) => <Row key={page} page={page} label={t(`mobile.morePages.${key}`)} icon={icon} onClick={() => push({ kind: "more-page", page })} />;
   return <div className="flex-1 min-h-0 flex flex-col bg-(--t-bg-base)" data-mobile-grouped-settings>
     <header className="shrink-0 px-4 pt-5 pb-2"><h1 className="text-2xl font-semibold text-(--t-text-primary)">{t("mobile.more.settings")}</h1></header>
-    <div className="flex-1 overflow-y-auto px-4 pb-6">
+    <div className="mobile-nav-scroll flex-1 overflow-y-auto px-4" style={{ "--m-scroll-bottom": "24px" } as React.CSSProperties}>
       <Group id="account" title={t("mobile.settingsGroups.account")}>
         <div data-more-account={signedIn ? "" : undefined} data-more-signin={!signedIn ? "" : undefined}>
           <Row label={signedIn ? email ?? t("mobile.account.title") : t("mobile.account.signInToSync")} icon="lucide:circle-user"

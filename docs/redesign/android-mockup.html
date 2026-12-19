@@ -90,7 +90,7 @@ svg.s{width:16px;height:16px}
 .lat{font:500 12px var(--mono);color:var(--t-dim);font-variant-numeric:tabular-nums}
 .pin{color:var(--warn)}
 .u{background:#E95420}.d{background:#A80030}.a{background:#1793D1}.k{background:#2496ED}.p{background:#E57000}.n{background:#5277C3}
-.fab{position:absolute;right:16px;bottom:128px;height:48px;padding:0 20px 0 16px;border-radius:var(--r-md);background:var(--accent);color:var(--on-accent);font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;}
+.fab{position:absolute;right:16px;bottom:88px;height:48px;padding:0 20px 0 16px;border-radius:var(--r-md);background:var(--accent);color:var(--on-accent);font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;}
 
 /* dock + nav */
 .dock{position:absolute;left:14px;right:14px;bottom:74px;height:44px;border-radius:99px;background:var(--bg-elev);display:flex;align-items:center;gap:10px;padding:0 14px 0 8px;font-size:13px;color:var(--t-bright)}
@@ -199,6 +199,35 @@ table{width:100%;border-collapse:collapse;font-size:13px}
 td,th{text-align:left;padding:7px 8px;border-top:1px solid var(--border);vertical-align:top}
 th{color:var(--t-dim);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em;border-top:0}
 td:first-child{color:var(--t-bright);font-weight:600}
+
+.nav{position:absolute;left:20px;right:20px;bottom:12px;height:60px;border-radius:99px;background:var(--bg-elev);border:0;padding:4px;box-shadow:0 8px 24px -10px rgba(0,0,0,.6);z-index:5}
+.nav div{border-radius:99px}
+.nav div.on{background:var(--bg-base)}
+.nav div .pill{height:24px;width:auto;background:none!important;position:relative}
+.nav .badge{right:-10px;top:-7px}
+.nav div.on .pill{color:var(--t-bright)}
+.av2{width:24px;height:24px;border-radius:7px;background:var(--ok);color:#06210f;display:grid;place-items:center;font-size:12px;font-weight:700}
+.dock{bottom:84px}
+.scroll{padding-bottom:84px}
+.vlist{background:var(--bg-card);border-radius:22px;overflow:hidden}
+.vl{display:flex;align-items:center;gap:16px;height:66px;padding:0 18px;color:var(--t-bright);font-size:17px}
+.vl+.vl{border-top:1px solid var(--border)}
+.vl svg.i{width:26px;height:26px;stroke-width:1.5}
+.vl em{margin-left:auto;font-style:normal;color:var(--t-dim);font-size:15px}
+.vl .ch{color:var(--t-dim);width:18px;height:18px;margin-left:-4px}
+.vsel{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;color:var(--t-bright)}
+.vsel i{width:22px;height:22px;border-radius:50%;background:var(--bg-elev);display:grid;place-items:center}
+.cbar{height:48px;border-radius:99px;background:var(--bg-input);display:flex;align-items:center;padding:0 16px;gap:8px;font-size:13px;color:var(--t-dim);margin:4px 0 12px}
+.cbar b{margin-left:auto;color:var(--t-primary);font-size:13px;letter-spacing:.04em}
+.panel{background:var(--bg-card);border-radius:22px;padding:16px 12px 12px;margin-bottom:12px}
+.panel h4{font-size:16px;color:var(--t-bright);padding:0 6px}
+.panel p{font-size:12.5px;color:var(--t-dim);padding:2px 6px 10px}
+.panel .list{gap:6px}
+.panel .hcard{background:var(--bg-elev);min-height:58px}
+.panel .tile{width:38px;height:38px}
+.cmd2{font:12px var(--mono);color:var(--t-dim)}
+.hbar{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 14px;color:var(--t-primary);font-size:14px}
+.hbar b{font-size:17px;color:var(--t-bright)}
 </style>
 </head>
 <body>
@@ -231,13 +260,18 @@ td:first-child{color:var(--t-bright);font-weight:600}
 <symbol id="arch" viewBox="0 0 24 24"><path d="M12 4 5 20c3-2 5-2 7-.5C14 18 16 18 19 20z"/></symbol>
 <symbol id="docker" viewBox="0 0 24 24"><rect x="4" y="10" width="3.5" height="3.5"/><rect x="8.2" y="10" width="3.5" height="3.5"/><rect x="12.4" y="10" width="3.5" height="3.5"/><rect x="8.2" y="6" width="3.5" height="3.5"/><path d="M3 15c1 4 5 5 10 5 5 0 7-3 8-7-1-.8-2.500-.800-3.500 0"/></symbol>
 <symbol id="debian" viewBox="0 0 24 24"><path d="M15 6a6.500 6.500 0 1 0 2 8M12 9.500a2.500 2.500 0 1 0 2.500 2.500"/></symbol>
+<symbol id="server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.500h.01M7 16.500h.01"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/></symbol>
+<symbol id="finger" viewBox="0 0 24 24"><path d="M12 11v3a6 6 0 0 1-1 3M8 12a4 4 0 0 1 8 0v2a10 10 0 0 1-1.500 5M5 12a7 7 0 0 1 14 0M9 20c.5-1 1-2 1-4"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="vaulti" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="12" cy="12" r="3.500"/></symbol>
 </defs>
 </svg>
 
 <div class="top">
   <div>
     <h1>Voltius Android – Redesign</h1>
-    <p>Mockup v2 · Platzhalter: OS-Symbole sind vereinfacht (später Devicon), Terminal bleibt in beiden Themes dunkel.</p>
+    <p>Mockup v4 · Platzhalter: OS-Symbole sind vereinfacht (später Devicon), Terminal bleibt in beiden Themes dunkel.</p>
   </div>
   <div class="toggle"><button class="on" onclick="setTheme('dark',this)">Dark</button><button onclick="setTheme('light',this)">Light</button></div>
 </div>
@@ -245,41 +279,31 @@ td:first-child{color:var(--t-bright);font-weight:600}
 <h2 class="sec">Kernscreens</h2>
 <div class="gallery">
 
-<!-- 1 HOSTS -->
+<!-- 1 VAULTS -->
 <figure>
 <div class="phone">
   <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
   <div class="screen">
-    <div class="bar">
-      <div class="vault"><svg class="i"><use href="#vault"/></svg>Alle Vaults<svg class="i s"><use href="#down"/></svg><small>29 Hosts</small></div>
-      <div class="acts"><svg class="i"><use href="#sync"/></svg><svg class="i"><use href="#bell"/></svg></div>
-    </div>
-    <div class="scroll">
-      <div class="search"><svg class="i"><use href="#search"/></svg>Hosts, Tags, user@host …<svg class="i qc"><use href="#arrows"/></svg></div>
-      <div class="chips"><span class="chip on">Alle</span><span class="chip">Angepinnt</span><span class="chip">Snippets</span><span class="chip">Keys</span></div>
-      <div class="label">Vaults</div>
-      <div class="vrow">
-        <div class="vcard"><div class="gi"><svg class="i"><use href="#vault"/></svg></div><b>Personal</b><span>14 Hosts</span></div>
-        <div class="vcard"><div class="gi"><svg class="i"><use href="#vault"/></svg></div><b>Acme Team</b><span>9 Hosts</span><div class="avs"><i style="background:#c2410c"></i><i style="background:#1d4ed8"></i><i style="background:#15803d"></i></div></div>
-        <div class="vcard"><div class="gi"><svg class="i"><use href="#vault"/></svg></div><b>Homelab</b><span>6 Hosts</span></div>
-      </div>
-      <div class="label">Hosts</div>
-      <div class="list"><div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12</span></div><svg class="i s pin"><use href="#pin"/></svg></div>
-        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal:2222</span></div></div>
-        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ubuntu@edge-01.net</span></div></div>
-        <div class="hcard"><div class="tile d"><svg class="i"><use href="#debian"/></svg><i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>deploy@proxy.eu-west-3</span></div></div>
+    <div class="bar" style="justify-content:center"><div class="vsel"><svg class="i"><use href="#vaulti"/></svg>Alle Vaults<i><svg class="i s"><use href="#down"/></svg></i></div></div>
+    <div class="scroll" style="padding-top:14px">
+      <div class="vlist">
+        <div class="vl"><svg class="i"><use href="#server"/></svg>Hosts<em>16</em><svg class="i ch"><use href="#right"/></svg></div>
+        <div class="vl"><svg class="i"><use href="#key"/></svg>Keychain<em>4</em><svg class="i ch"><use href="#right"/></svg></div>
+        <div class="vl"><svg class="i"><use href="#tunnel"/></svg>Port-Forwarding<em></em><svg class="i ch"><use href="#right"/></svg></div>
+        <div class="vl"><svg class="i"><use href="#braces"/></svg>Snippets<em></em><svg class="i ch"><use href="#right"/></svg></div>
+        <div class="vl"><svg class="i"><use href="#finger"/></svg>Known Hosts<em>41</em><svg class="i ch"><use href="#right"/></svg></div>
+        <div class="vl"><svg class="i"><use href="#clock"/></svg>Logs<em>12</em><svg class="i ch"><use href="#right"/></svg></div>
       </div>
     </div>
-    <div class="fab"><svg class="i"><use href="#plus"/></svg>Host</div>
     <div class="dock"><span class="dot"></span><b style="font-weight:600">2 Sessions</b><span style="color:var(--t-dim)">· prod-api-01</span><span class="go">Öffnen ›</span></div>
     <div class="nav">
-      <div class="on"><span class="pill"><svg class="i"><use href="#vault"/></svg></span>Vaults</div>
+      <div class="on"><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
       <div><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
-      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
+      <div><span class="pill"><i class="av2">J</i></span>Profil</div>
     </div>
   </div>
 </div>
-<figcaption><b>1 · Vaults (Host-Liste)</b>Vaults als Karten (Personal, Team, Homelab; Team mit Mitglieder-Avataren), alle Hosts darunter, jeder als eigene Karte mit OS-Symbol, Status-Dot und mono Subline. Quick-Connect im Suchfeld. Sessions-Dock über der 3-Tab-Nav.</figcaption>
+<figcaption><b>1 · Vaults</b>Wie Termius: Vault-Wähler oben („Alle Vaults ▾“), darunter eine Kategorienliste in einer Karte (Hosts, Keychain, Port-Forwarding, Snippets, Known Hosts, Logs) mit Zähler. Schwebende Pill-Nav mit 3 Zielen, Sessions-Dock darüber.</figcaption>
 </figure>
 
 <!-- 2 TERMINAL -->
@@ -403,33 +427,59 @@ connection lost</pre></div>
 <h2 class="sec">Weitere Screens</h2>
 <div class="gallery">
 
-<!-- 5 CONNECTIONS -->
+<!-- 5 HOSTS -->
 <figure>
 <div class="phone">
   <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
   <div class="screen">
-    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Connections</div><div class="acts"><svg class="i"><use href="#plus"/></svg></div></div>
+    <div class="hbar"><span style="display:flex;gap:4px;align-items:center"><svg class="i"><use href="#back"/></svg>Alle Vaults</span><b>Hosts</b><svg class="i"><use href="#search"/></svg></div>
     <div class="scroll">
-      <div class="seg"><div class="on">Sessions 3</div><div>Tunnel 1</div><div>SFTP 1</div></div>
-      <div class="label">Aktive Terminals</div>
-      <div class="list">
-        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12 · 12 ms</span></div><span class="lat">14 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
-        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal</span></div><span class="lat">4 m</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
-        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot" style="background:var(--warn)"></i></div><div class="meta"><b>docker-edge</b><span style="color:var(--warn)">reconnect in 4 s</span></div><span class="lat">–</span><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+      <div class="list" style="margin-top:6px">
+        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>ssh, root, ubuntu</span></div><svg class="i s pin"><use href="#pin"/></svg></div>
+        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ssh, ops, arch</span></div></div>
+        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ssh, ubuntu, docker</span></div></div>
+        <div class="hcard"><div class="tile d"><svg class="i"><use href="#debian"/></svg><i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>ssh, deploy, debian</span></div></div>
+        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>acme-db-dev</b><span>ssh, ubuntu, sudo</span></div></div>
       </div>
-      <div class="label">Port-Forwards</div>
-      <div class="group"><div class="row"><div class="tile" style="background:#0f766e"><svg class="i"><use href="#tunnel"/></svg></div><div class="meta"><b>localhost:5432</b><span>→ prod-db:5432 via prod-api-01</span></div><div class="sw"></div></div></div>
-      <div class="label">SFTP</div>
-      <div class="group"><div class="row"><div class="tile" style="background:#475569"><svg class="i"><use href="#folder"/></svg></div><div class="meta"><b>prod-api-01</b><span>/var/www/app</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#right"/></svg></div></div>
     </div>
+    <div class="fab"><svg class="i"><use href="#plus"/></svg>Host</div>
     <div class="nav">
-      <div><span class="pill"><svg class="i"><use href="#vault"/></svg></span>Vaults</div>
-      <div class="on"><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">3</i></span>Connections</div>
-      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
+      <div class="on"><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
+      <div><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
+      <div><span class="pill"><i class="av2">J</i></span>Profil</div>
     </div>
   </div>
 </div>
-<figcaption><b>5 · Connections</b>Live-Cockpit: Sessions, Tunnel, SFTP an einem Ort. Ersetzt die separaten Tabs Terminal und SFTP.</figcaption>
+<figcaption><b>5 · Hosts</b>Jeder Host eine eigene Karte (wie Termius): OS-Symbol, Name, Tags als Subline, Status-Dot. Kein Zusatz-Chrome. Tipp = verbinden, Long-Press = Aktionen.</figcaption>
+</figure>
+
+<!-- 6 CONNECTIONS -->
+<figure>
+<div class="phone">
+  <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
+  <div class="screen">
+    <div class="bar" style="justify-content:center"><b style="color:var(--t-bright);font-size:19px">Connections</b></div>
+    <div class="scroll">
+      <div class="cbar">Suchen oder „ssh user@host -p port“<b>CONNECT</b></div>
+      <div class="panel"><h4>Aktiv</h4><p>Laufende Sessions</p>
+        <div class="list">
+          <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>verbunden · 14 min</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+          <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot" style="background:var(--warn)"></i></div><div class="meta"><b>docker-edge</b><span style="color:var(--warn)">reconnect in 4 s</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
+        </div></div>
+      <div class="panel"><h4>Zuletzt verbunden</h4><p>Eine frühere Verbindung neu starten</p>
+        <div class="list">
+          <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg></div><div class="meta"><b>arch-build</b><span>ssh arch-build -p 2222</span></div></div>
+          <div class="hcard"><div class="tile d"><svg class="i"><use href="#debian"/></svg></div><div class="meta"><b>app-proxy-eu</b><span>ssh app-proxy-eu</span></div></div>
+        </div></div>
+    </div>
+    <div class="nav">
+      <div><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
+      <div class="on"><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
+      <div><span class="pill"><i class="av2">J</i></span>Profil</div>
+    </div>
+  </div>
+</div>
+<figcaption><b>6 · Connections</b>Wie Termius: Quick-Connect-Feld oben, Karten „Aktiv“ und „Zuletzt verbunden“ mit ssh-Befehl als Subline. Darunter „Verbindungswege“ (SFTP, lokale Geräte, Port-Forwards).</figcaption>
 </figure>
 
 <!-- 6 HOST EDIT -->
@@ -450,7 +500,7 @@ connection lost</pre></div>
     </div>
   </div>
 </div>
-<figcaption><b>6 · Host-Detail</b>Hero mit OS-Kachel (Tap = OS/Farbe wählen) und Quick-Actions, darunter gerahmte Karten-Sektionen statt nackter Felder, Autosave-Haken oben.</figcaption>
+<figcaption><b>7 · Host-Detail</b>Hero mit OS-Kachel (Tap = OS/Farbe wählen) und Quick-Actions, darunter gerahmte Karten-Sektionen statt nackter Felder, Autosave-Haken oben.</figcaption>
 </figure>
 
 <!-- 7 SETTINGS -->
@@ -458,7 +508,7 @@ connection lost</pre></div>
 <div class="phone">
   <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
   <div class="screen">
-    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Settings</div></div>
+    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Profil</div></div>
     <div class="scroll">
       <div class="acct"><div class="av">JD</div><div style="flex:1"><b>jane@company.dev</b><span>● Vaults synchronisiert vor 1 min</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#right"/></svg></div>
       <div class="label">Darstellung</div>
@@ -468,14 +518,14 @@ connection lost</pre></div>
       <div class="label">Sicherheit &amp; Vault</div>
       <div class="group"><div class="f">Keychain &amp; Identitäten<span><svg class="i s"><use href="#right"/></svg></span></div><div class="f">Biometrische Sperre<span><i class="sw" style="display:block"></i></span></div><div class="f">Known Hosts · Logs<span><svg class="i s"><use href="#right"/></svg></span></div></div>
     </div>
-    <div class="nav">
-      <div><span class="pill"><svg class="i"><use href="#vault"/></svg></span>Vaults</div>
+        <div class="nav">
+      <div><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
       <div><span class="pill"><svg class="i"><use href="#conn"/></svg></span>Connections</div>
-      <div class="on"><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
+      <div class="on"><span class="pill"><i class="av2">J</i></span>Profil</div>
     </div>
   </div>
 </div>
-<figcaption><b>7 · Settings</b>Native Seiten statt Desktop-Modal: Account/Sync-Karte, Theme-Swatches direkt sichtbar, Terminal-Optionen (Extra-Keys, Snippet-Leiste) auffindbar.</figcaption>
+<figcaption><b>8 · Profil</b>Wie Termius „Profile“: Native Seiten statt Desktop-Modal: Account/Sync-Karte, Theme-Swatches direkt sichtbar, Terminal-Optionen (Extra-Keys, Snippet-Leiste) auffindbar.</figcaption>
 </figure>
 
 </div>
@@ -483,22 +533,22 @@ connection lost</pre></div>
 <h2 class="sec">Spezifikation</h2>
 <div class="spec">
   <div class="card"><h3>Entscheidungen aus der Synthese</h3><ul>
-    <li><b>3 Tabs</b> (Vaults · Connections · Settings), Opus + Gemini + Termius einig. Snippets/SFTP/Keychain wandern in Vaults-Chips, Connections und Settings.</li>
+    <li><b>3 Tabs</b> (Vaults · Connections · Profil, schwebende Pill-Nav), Opus + Gemini + Termius einig. Snippets/SFTP/Keychain wandern in Vaults-Chips, Connections und Settings.</li>
     <li><b>Terminal = Overlay</b> über der Nav, nicht Tab. Sessions bleiben gemountet; Dock-Pill zeigt laufende Sessions (<code>MobileSessionDock</code>).</li>
     <li><b>Aktiver Chip</b> tonale Fläche; hartes <code>#fff</code> auf Accent entfällt (Kontrast ~2:1).</li>
     <li><b>Extra-Keys</b> ohne Rahmen, 40–42 dp, fixe Modifier-Gruppe, Joystick-Pfeile, 3 Latch-Zustände.</li>
     <li><b>Blur nur</b> auf schwebendem Dock, nie auf Listen (Android-WebView-Perf).</li>
   </ul></div>
   <div class="card"><h3>Tokens (Dark)</h3><div class="sws">
-    <div><i style="background:#070B14"></i>bg-terminal</div><div><i style="background:#0C1220"></i>bg-base</div><div><i style="background:#101829"></i>bg-chrome</div><div><i style="background:#151F33"></i>bg-card</div><div><i style="background:#1C2A45"></i>bg-elevated</div><div><i style="background:#38D9E8"></i>accent</div><div><i style="background:#A78BFA"></i>ai-accent</div><div><i style="background:#22C55E"></i>ok</div>
-  </div><ul style="margin-top:12px"><li>Radien: key 8 · tile 12 · card 16 · sheet 24 · pill 99</li><li>Touch ≥ 48 dp (Keys 40–42 + Hit-Padding), Top-Bar 44, Nav 64</li><li>Typo: Titel 28/600, Host 15.5/600, Section 11/700 caps, Subline 12.5 mono</li></ul></div>
+    <div><i style="background:#070B14"></i>bg-terminal</div><div><i style="background:#0C1220"></i>bg-base</div><div><i style="background:#101829"></i>bg-chrome</div><div><i style="background:#151F33"></i>bg-card</div><div><i style="background:#1C2A45"></i>bg-elevated</div><div><i style="background:#38D9E8"></i>accent</div><div><i style="background:#22C55E"></i>ok</div>
+  </div><ul style="margin-top:12px"><li>Radien: key 8 · tile 12 · card 16 · sheet 24 · pill 99</li><li>Touch ≥ 48 dp (Keys 40–42 + Hit-Padding), Top-Bar 44, Nav 64</li><li>Typo: Titel 28/600, Host 15.5/600, Section 13/500, Subline 12.5 mono</li></ul></div>
   <div class="card"><h3>Umsetzungs-Etappen</h3><table>
     <tr><th>Etappe</th><th>Inhalt</th><th>Gr.</th></tr>
     <tr><td>1 Tokens + Quick Wins</td><td>Mobile-Tokens, Extra-Keys, Chips, Host-Kachel, Sheet-Radius</td><td>S</td></tr>
-    <tr><td>2 Listen</td><td>Vault-Karten, Host-Karten, Quick-Connect, Recent</td><td>M</td></tr>
+    <tr><td>2 Listen</td><td>Kategorienliste, Host-Karten, Quick-Connect, Recent</td><td>M</td></tr>
     <tr><td>3 Terminal</td><td>Session-Switcher, Snippet-Leiste, Joystick</td><td>M</td></tr>
     <tr><td>4 Navigation</td><td>3 Tabs, Terminal-Overlay, Dock, Connections-Tab</td><td>L</td></tr>
-    <tr><td>5 Settings</td><td>Native Seiten statt Modal</td><td>L</td></tr>
+    <tr><td>5 Profil</td><td>Native Seiten statt Modal</td><td>L</td></tr>
     <tr><td>6 AI-Command</td><td>Eigenes Vorhaben (Provider/Backend offen)</td><td>L</td></tr>
   </table></div>
   <div class="card"><h3>Offene Punkte</h3><ul>

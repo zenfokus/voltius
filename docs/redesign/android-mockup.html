@@ -228,6 +228,37 @@ td:first-child{color:var(--t-bright);font-weight:600}
 .cmd2{font:12px var(--mono);color:var(--t-dim)}
 .hbar{height:52px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 14px;color:var(--t-primary);font-size:14px}
 .hbar b{font-size:17px;color:var(--t-bright)}
+
+/* v5: eigene Linie, kein Termius-Klon */
+.nav{left:0;right:0;bottom:0;height:64px;border-radius:0;background:var(--bg-chrome);border-top:1px solid var(--border);padding:0;box-shadow:none}
+.nav div{border-radius:0;position:relative}
+.nav div.on{background:none}
+.nav div.on::before{content:"";position:absolute;top:-1px;left:50%;width:34px;height:3px;margin-left:-17px;border-radius:0 0 3px 3px;background:var(--accent)}
+.nav div.on .pill{color:var(--accent)}
+.dock{bottom:72px;left:12px;right:12px;border-radius:var(--r-sm)}
+.scroll{padding-bottom:76px}
+.fab{bottom:80px;border-radius:var(--r-sm)}
+.hcard{position:relative;padding-left:18px;border-radius:var(--r-sm)}
+.hcard::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--ok)}
+.hcard.off::before{background:var(--t-dim);opacity:.5}
+.hcard.warn::before{background:var(--warn)}
+.hcard.nost::before{display:none}
+.hcard .tile .dot{display:none}
+.hcard .tile{border-radius:10px;width:38px;height:38px}
+.when{font-size:11.5px;color:var(--t-dim);white-space:nowrap}
+.cats{display:flex;gap:8px;margin:12px -14px 2px;padding:0 14px;overflow:hidden}
+.cat{display:flex;align-items:center;gap:7px;padding:8px 12px;border-radius:var(--r-sm);background:var(--bg-card);font-size:13px;font-weight:500;color:var(--t-primary);white-space:nowrap}
+.cat svg.i{width:16px;height:16px;color:var(--t-dim)}
+.cat em{font-style:normal;color:var(--t-dim);font-size:12px}
+.cat.on{background:var(--bg-elev);color:var(--t-bright)}
+.cat.on svg.i{color:var(--accent)}
+.live{display:flex;gap:10px;margin:0 -14px;padding:0 14px;overflow:hidden}
+.lc{flex:none;width:216px;background:var(--bg-card);border-radius:var(--r-md);padding:10px;position:relative}
+.lc .hd{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--t-bright)}
+.lc .hd i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.lc .hd span{margin-left:auto;font-size:11.5px;color:var(--t-dim);font-weight:500}
+.lc pre{margin-top:8px;background:var(--bg-term);border-radius:8px;padding:8px;font:10.5px/1.5 var(--mono);color:#94a3b8;height:84px;overflow:hidden}
+.lc.warn .hd i{background:var(--warn)}
 </style>
 </head>
 <body>
@@ -271,7 +302,7 @@ td:first-child{color:var(--t-bright);font-weight:600}
 <div class="top">
   <div>
     <h1>Voltius Android – Redesign</h1>
-    <p>Mockup v4 · Platzhalter: OS-Symbole sind vereinfacht (später Devicon), Terminal bleibt in beiden Themes dunkel.</p>
+    <p>Mockup v5 · Platzhalter: OS-Symbole sind vereinfacht (später Devicon), Terminal bleibt in beiden Themes dunkel.</p>
   </div>
   <div class="toggle"><button class="on" onclick="setTheme('dark',this)">Dark</button><button onclick="setTheme('light',this)">Light</button></div>
 </div>
@@ -284,15 +315,28 @@ td:first-child{color:var(--t-bright);font-weight:600}
 <div class="phone">
   <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
   <div class="screen">
-    <div class="bar" style="justify-content:center"><div class="vsel"><svg class="i"><use href="#vaulti"/></svg>Alle Vaults<i><svg class="i s"><use href="#down"/></svg></i></div></div>
-    <div class="scroll" style="padding-top:14px">
-      <div class="vlist">
-        <div class="vl"><svg class="i"><use href="#server"/></svg>Hosts<em>16</em><svg class="i ch"><use href="#right"/></svg></div>
-        <div class="vl"><svg class="i"><use href="#key"/></svg>Keychain<em>4</em><svg class="i ch"><use href="#right"/></svg></div>
-        <div class="vl"><svg class="i"><use href="#tunnel"/></svg>Port-Forwarding<em></em><svg class="i ch"><use href="#right"/></svg></div>
-        <div class="vl"><svg class="i"><use href="#braces"/></svg>Snippets<em></em><svg class="i ch"><use href="#right"/></svg></div>
-        <div class="vl"><svg class="i"><use href="#finger"/></svg>Known Hosts<em>41</em><svg class="i ch"><use href="#right"/></svg></div>
-        <div class="vl"><svg class="i"><use href="#clock"/></svg>Logs<em>12</em><svg class="i ch"><use href="#right"/></svg></div>
+    <div class="bar">
+      <div class="vsel" style="font-size:16px"><svg class="i"><use href="#vaulti"/></svg>Alle Vaults<i><svg class="i s"><use href="#down"/></svg></i></div>
+      <div class="acts"><svg class="i"><use href="#sync"/></svg><svg class="i"><use href="#bell"/></svg></div>
+    </div>
+    <div class="scroll">
+      <div class="search"><svg class="i"><use href="#search"/></svg>Host suchen oder user@host …<svg class="i qc"><use href="#arrows"/></svg></div>
+      <div class="cats">
+        <span class="cat on"><svg class="i"><use href="#server"/></svg>Hosts <em>16</em></span>
+        <span class="cat"><svg class="i"><use href="#key"/></svg>Keys <em>4</em></span>
+        <span class="cat"><svg class="i"><use href="#tunnel"/></svg>Tunnel</span>
+        <span class="cat"><svg class="i"><use href="#braces"/></svg>Snippets</span>
+        <span class="cat"><svg class="i"><use href="#finger"/></svg>Known <em>41</em></span>
+      </div>
+      <div class="label">Angepinnt</div>
+      <div class="list">
+        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12</span></div><span class="when">jetzt</span></div>
+        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg></div><div class="meta"><b>arch-build</b><span>ops@build.internal:2222</span></div><span class="when">vor 2 h</span></div>
+      </div>
+      <div class="label">Zuletzt verbunden</div>
+      <div class="list">
+        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg></div><div class="meta"><b>docker-edge</b><span>ubuntu@edge-01.net</span></div><span class="when">gestern</span></div>
+        <div class="hcard off"><div class="tile d"><svg class="i"><use href="#debian"/></svg></div><div class="meta"><b>app-proxy-eu</b><span>deploy@proxy.eu-west-3</span></div><span class="when">vor 3 d</span></div>
       </div>
     </div>
     <div class="dock"><span class="dot"></span><b style="font-weight:600">2 Sessions</b><span style="color:var(--t-dim)">· prod-api-01</span><span class="go">Öffnen ›</span></div>
@@ -303,7 +347,7 @@ td:first-child{color:var(--t-bright);font-weight:600}
     </div>
   </div>
 </div>
-<figcaption><b>1 · Vaults</b>Wie Termius: Vault-Wähler oben („Alle Vaults ▾“), darunter eine Kategorienliste in einer Karte (Hosts, Keychain, Port-Forwarding, Snippets, Known Hosts, Logs) mit Zähler. Schwebende Pill-Nav mit 3 Zielen, Sessions-Dock darüber.</figcaption>
+<figcaption><b>1 · Home</b>Startseite zeigt direkt Hosts statt einer Kategorienliste: Vault-Wähler, Suche mit Quick-Connect, Kategorien als Chips, Angepinnt und Zuletzt als Karten. Statuskante statt Punkt, mono Subline, „zuletzt“-Zeit. Flache Tab-Leiste mit Indikator oben.</figcaption>
 </figure>
 
 <!-- 2 TERMINAL -->
@@ -435,11 +479,11 @@ connection lost</pre></div>
     <div class="hbar"><span style="display:flex;gap:4px;align-items:center"><svg class="i"><use href="#back"/></svg>Alle Vaults</span><b>Hosts</b><svg class="i"><use href="#search"/></svg></div>
     <div class="scroll">
       <div class="list" style="margin-top:6px">
-        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>ssh, root, ubuntu</span></div><svg class="i s pin"><use href="#pin"/></svg></div>
-        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ssh, ops, arch</span></div></div>
-        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ssh, ubuntu, docker</span></div></div>
-        <div class="hcard"><div class="tile d"><svg class="i"><use href="#debian"/></svg><i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>ssh, deploy, debian</span></div></div>
-        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>acme-db-dev</b><span>ssh, ubuntu, sudo</span></div></div>
+        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>root@10.0.1.12</span></div><svg class="i s pin"><use href="#pin"/></svg></div>
+        <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg><i class="dot"></i></div><div class="meta"><b>arch-build</b><span>ops@build.internal</span></div></div>
+        <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot"></i></div><div class="meta"><b>docker-edge</b><span>ubuntu@edge-01.net</span></div></div>
+        <div class="hcard off"><div class="tile d"><svg class="i"><use href="#debian"/></svg><i class="dot off"></i></div><div class="meta"><b>app-proxy-eu</b><span>deploy@proxy.eu-west-3</span></div></div>
+        <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>acme-db-dev</b><span>ubuntu@acme-db-dev</span></div></div>
       </div>
     </div>
     <div class="fab"><svg class="i"><use href="#plus"/></svg>Host</div>
@@ -450,7 +494,7 @@ connection lost</pre></div>
     </div>
   </div>
 </div>
-<figcaption><b>5 · Hosts</b>Jeder Host eine eigene Karte (wie Termius): OS-Symbol, Name, Tags als Subline, Status-Dot. Kein Zusatz-Chrome. Tipp = verbinden, Long-Press = Aktionen.</figcaption>
+<figcaption><b>5 · Hosts</b>Jeder Host eine eigene Karte: OS-Symbol, Name, user@host in mono, Status als farbige Kante links (grün online, grau offline, gelb reconnect). Tipp = verbinden, Long-Press = Aktionen.</figcaption>
 </figure>
 
 <!-- 6 CONNECTIONS -->
@@ -460,16 +504,20 @@ connection lost</pre></div>
   <div class="screen">
     <div class="bar" style="justify-content:center"><b style="color:var(--t-bright);font-size:19px">Connections</b></div>
     <div class="scroll">
-      <div class="cbar">Suchen oder „ssh user@host -p port“<b>CONNECT</b></div>
-      <div class="panel"><h4>Aktiv</h4><p>Laufende Sessions</p>
+      <div class="cbar">Host oder „ssh user@host -p port“<b>CONNECT</b></div>
+      <div class="label" style="margin-top:6px">Live</div>
+      <div class="live">
+        <div class="lc"><div class="hd"><i></i>prod-api-01<span>14 min</span></div><pre>$ docker ps
+9a1f nginx  Up 14d
+4b8e api    Up 2h
+$ _</pre></div>
+        <div class="lc warn"><div class="hd"><i></i>docker-edge<span>reconnect 4 s</span></div><pre style="opacity:.6">$ tail -f app.log
+connection lost</pre></div>
+      </div>
+      <div class="panel" style="margin-top:14px"><h4>Zuletzt verbunden</h4><p>Eine frühere Verbindung neu starten</p>
         <div class="list">
-          <div class="hcard"><div class="tile u"><svg class="i"><use href="#ubuntu"/></svg><i class="dot"></i></div><div class="meta"><b>prod-api-01</b><span>verbunden · 14 min</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
-          <div class="hcard"><div class="tile k"><svg class="i"><use href="#docker"/></svg><i class="dot" style="background:var(--warn)"></i></div><div class="meta"><b>docker-edge</b><span style="color:var(--warn)">reconnect in 4 s</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#x"/></svg></div>
-        </div></div>
-      <div class="panel"><h4>Zuletzt verbunden</h4><p>Eine frühere Verbindung neu starten</p>
-        <div class="list">
-          <div class="hcard"><div class="tile a"><svg class="i"><use href="#arch"/></svg></div><div class="meta"><b>arch-build</b><span>ssh arch-build -p 2222</span></div></div>
-          <div class="hcard"><div class="tile d"><svg class="i"><use href="#debian"/></svg></div><div class="meta"><b>app-proxy-eu</b><span>ssh app-proxy-eu</span></div></div>
+          <div class="hcard nost"><div class="tile a"><svg class="i"><use href="#arch"/></svg></div><div class="meta"><b>arch-build</b><span>ssh arch-build -p 2222</span></div></div>
+          <div class="hcard nost"><div class="tile d"><svg class="i"><use href="#debian"/></svg></div><div class="meta"><b>app-proxy-eu</b><span>ssh app-proxy-eu</span></div></div>
         </div></div>
     </div>
     <div class="nav">
@@ -479,7 +527,7 @@ connection lost</pre></div>
     </div>
   </div>
 </div>
-<figcaption><b>6 · Connections</b>Wie Termius: Quick-Connect-Feld oben, Karten „Aktiv“ und „Zuletzt verbunden“ mit ssh-Befehl als Subline. Darunter „Verbindungswege“ (SFTP, lokale Geräte, Port-Forwards).</figcaption>
+<figcaption><b>6 · Connections</b>Laufende Sessions als Live-Karten mit Terminal-Vorschau (Tipp = ins Terminal), darunter zuletzt verbunden. Quick-Connect-Feld oben.</figcaption>
 </figure>
 
 <!-- 6 HOST EDIT -->

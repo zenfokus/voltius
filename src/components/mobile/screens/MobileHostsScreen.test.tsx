@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
-import { act, cleanup, fireEvent, render, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, within, waitFor } from "@testing-library/react";
 import MobileHostsScreen from "./MobileHostsScreen";
 import { useConnectionStore } from "@/stores/connectionStore";
 import { useFolderStore } from "@/stores/folderStore";
@@ -92,4 +92,25 @@ test("root folder chips retain long-press and accessible actions; folder lists s
   expect(container.querySelector("[data-mobile-host-section]")).toBeNull();
   expect(container.querySelector("[data-mobile-folder-chip]")).toBeNull();
   expect(container.querySelector("[data-mobile-folder]")?.textContent).toContain("Nested");
+});
+
+
+test("former tab chips appear only at root without search, and return after navigating home", async () => {
+  useFolderStore.setState({ folders: [folder("ChipRoot"), folder("ChipNested", "ChipRoot")] });
+  const { container } = render(<MobileHostsScreen />);
+  const chips = () => container.querySelector("[data-mobile-vault-categories]");
+  expect(chips()).not.toBeNull();
+  expect(container.querySelector("[data-more-page]")).toBeNull();
+  act(() => useMobileNavStore.getState().setHostSearch("server"));
+  expect(chips()).toBeNull();
+  act(() => useMobileNavStore.getState().setHostSearch(""));
+  expect(chips()).not.toBeNull();
+  fireEvent.click(within(container.querySelector('[data-mobile-folder-chip="ChipRoot"]') as HTMLElement).getByText("ChipRoot"));
+  await waitFor(() => expect(chips()).toBeNull());
+  act(() => useMobileNavStore.getState().setHostSearch("nested"));
+  expect(chips()).toBeNull();
+  act(() => useMobileNavStore.getState().setHostSearch(""));
+  expect(chips()).toBeNull();
+  fireEvent.click(within(container.querySelector("[data-folder-breadcrumb]") as HTMLElement).getByText("mobile.folders.home"));
+  await waitFor(() => expect(chips()).not.toBeNull());
 });

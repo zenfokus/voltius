@@ -1,6 +1,6 @@
 # Android-Redesign · Etappe 5: Settings
 
-Stand: Etappe 5/6 Settings abgeschlossen · Bau und Test abgeschlossen · nächster Schritt: keiner im Auftrag; lokaler Commit, kein Push · 2026-12-19
+Stand: Etappe 5/6 Settings und Nacharbeit Vault-Kategorien abgeschlossen · nächster Schritt: keiner im Auftrag; zwei lokale Commits, kein Push · 2026-12-19
 
 ## Alltag
 
@@ -58,7 +58,7 @@ einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
 | Settings: Hosts | Terminal / dieselbe Hosts-Settings-Seite |
 | Settings: Diagnostik | Sonstiges / dieselbe Diagnostik-Unterseite |
 | Settings: Über | Sonstiges / Über Introitus, dieselbe About-Unterseite |
-| Vault-Kategorien: Hosts, Snippets, SFTP und sämtliche More-Ziele | Vault-Kategorien / bisherige Liste und Ziele unverändert |
+| Vault-Kategorien: Hosts, Snippets, SFTP und sämtliche More-Ziele | Nacharbeit: ausschließlich Snippets und SFTP als direkte Chips im Root ohne Suche; sämtliche Verwaltungsziele ausschließlich in Settings |
 | Settings: Geräte, Tastaturkürzel | Bereits vorher mobil ausgeblendet; unverändert |
 | Settings: Tab-Gruppierung, Drag-selects-text | Bereits vorher mobil ausgeblendete Toggles; unverändert |
 | Terminal-Menü: Snippet-Leiste | Terminal-Menü unverändert; zusätzlich Settings / Terminal, dieselbe Präferenz |
@@ -69,7 +69,8 @@ einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
   Gruppen, zugängliche Theme-Auswahl, Schriftwert, Extra-Keys und Snippet-Schalter;
   bestehende Stores, Preview-Sperren und Navigationsziele wiederverwendet.
 - `src/components/mobile/screens/MobileMoreScreen.tsx`: Tab auf neue Startseite
-  umgestellt; bisherige Vault-Kategorien bleiben im separaten internen Inhalt.
+  umgestellt; nach Nacharbeit nur noch Re-Export der Settings-Startseite,
+  doppelter More-Inhalt vollständig entfernt.
 - `src/components/mobile/screens/MobileMoreScreen.test.tsx`: Gruppierung,
   alle mobilen Settings-Ziele, More-Ziele, Konto/Plan, Anmeldung, Schrift,
   Import/Export samt Preview-Sperre, Theme-Wechsel und persistierter Schalter.
@@ -106,3 +107,50 @@ einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
   kein Push und kein Rollout. `paseo.json` nicht Teil des Commits.
 - `logo.svg.off` bleibt außerhalb des Commits; Logo ausschließlich für
   Komponentenprüfung vorübergehend zurückbenannt und danach zurückgestellt.
+
+
+## Nacharbeit: schlanke Vault-Kategorien
+
+Separater Folgeauftrag und zweiter lokaler Commit nach Etappe 5.
+
+### Problem und Verhalten
+
+Das frühere Akkordeon mountete nochmals den gesamten More-Inhalt mit
+Verwaltungs- und Settings-Zielen. Es benötigte zwei Taps und erschien auch
+innerhalb von Ordnern und bei aktiver Suche.
+
+Jetzt zeigt Vaults ausschließlich **Snippets** und **SFTP** als direkte Chips
+mit jeweils einem Tap. Die Zeile erscheint nur im Root ohne Suchtext und
+kehrt nach Löschen der Suche beziehungsweise Rückkehr zum Root zurück.
+Kein Akkordeon, kein Hosts-Chip und keine Verwaltungsziele in dieser Zeile.
+Keychain, Port Forwarding, Known Hosts, Mitglieder, Logs, Import/Export und
+Vault-Einstellungen bleiben über die gruppierte Settings-Startseite erreichbar.
+Die bestehende Host-Ordnernavigation bleibt erhalten.
+
+Snippets verwendet für den Rückweg zu Vaults denselben `MobilePanelHeader`
+wie SFTP mit `vt-icon-btn`, Pfeil-Icon und übersetztem zugänglichem Namen.
+`backLabel` ist ein optionaler Header-Parameter; bestehende Aufrufer unverändert.
+Keine neuen Strings; vorhandene Mobile-/Entity-Labels in allen Locales genutzt.
+
+### Zusätzliche Dateien und Tests
+
+- `MobileVaultCategories.tsx`: zwei direkte Chips, kein More-Screen-Import.
+- `screens/MobileHostsScreen.tsx`: Sichtbarkeit über vorhandenen Root-/Suchzustand.
+- `screens/MobileMoreScreen.tsx`: redundante Kategorien-/More-Implementierung entfernt.
+- `MobileShell.tsx`, `panels/MobilePanelHeader.tsx`: gemeinsamer Rückweg-Header.
+- `mobileNavigation.test.tsx`: exakt zwei Ziele, direktes Navigieren,
+  kein Akkordeon und keine More-Einträge.
+- `screens/MobileHostsScreen.test.tsx`: Root, Suche, Unterordner und Rückkehr.
+- `MobileShell.preview.test.tsx`: Header-Stil, zugänglicher Name und Rückweg;
+  vorhandene Settings-Zieltests sichern weiterhin alle Verwaltungsziele.
+
+### Verifikation der Nacharbeit
+
+- `npx --no-install vitest run src/components/mobile src/components/shared
+  --maxWorkers=2`: **116 Dateien, 905 Tests bestanden**.
+- `npx --no-install tsc --noEmit`: **bestanden**.
+- `git diff --check`: **bestanden**.
+- Keine Locale-Änderungen erforderlich; vorhandene Labels wiederverwendet.
+- Logo ausschließlich für Komponentenlauf vorübergehend zurückbenannt und
+  per EXIT-Trap wieder als `logo.svg.off` hergestellt; nicht im Commit.
+- Kein Geräte-/Sichttest, kein Push, kein Rollout; `paseo.json` ausgeschlossen.

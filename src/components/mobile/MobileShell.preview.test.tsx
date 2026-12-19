@@ -11,6 +11,7 @@ vi.mock("@/services/teamVaultSync", () => ({ fetchTeamData: vi.fn(async () => {}
 vi.mock("./MobileSessionLayer", () => ({ default: ({ visible }: { visible: boolean }) => <div data-testid="session-layer" data-visible={visible} /> }));
 vi.mock("@/hooks/usePfToastBridge", () => ({ usePfToastBridge: () => {} }));
 vi.mock("./screens/MobileHostsScreen", () => ({ default: () => <Probe id="hosts" /> }));
+vi.mock("./screens/MobileSnippetsScreen", () => ({ default: () => <Probe id="snippets" /> }));
 vi.mock("./screens/MobileKeychainScreen", () => ({ default: () => <Probe id="keychain" /> }));
 vi.mock("./sheets/HostActionsSheet", () => ({ default: () => <Probe id="host-actions" /> }));
 vi.mock("./sheets/VaultSwitcherSheet", () => ({ default: () => <Probe id="vault-switcher" /> }));
@@ -128,4 +129,19 @@ test("terminal overlay preserves the session layer, exits to Connections, and do
   await waitFor(() => expect(view.container.querySelector("[data-mobile-connections]")).not.toBeNull());
   act(() => useSessionStore.setState({ sessions: [], activeSessionId: null }));
   expect(view.container.querySelector("[data-mobile-session-dock]")).toBeNull();
+});
+
+
+test("Snippets uses the shared panel header back button and returns to Vaults", async () => {
+  useMobileNavStore.setState({ tab: "snippets" });
+  const view = render(<MobileShell />);
+  expect(screen.getByTestId("snippets").textContent).toBe("true");
+  const back = view.container.querySelector<HTMLButtonElement>("[data-mobile-back]")!;
+  expect(back.className).toContain("vt-icon-btn");
+  expect(back.getAttribute("aria-label")).toBe("mobile.navigation.vaults");
+  expect(back.closest("header")).not.toBeNull();
+  fireEvent.click(back);
+  await waitFor(() => expect(screen.getByTestId("hosts")).toBeTruthy());
+  expect(useMobileNavStore.getState().tab).toBe("hosts");
+  expect(useMobileNavigation.getState().connections).toBe(false);
 });

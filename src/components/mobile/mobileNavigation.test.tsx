@@ -90,21 +90,19 @@ test("recent terminals use shared ordering, selected vault scope, and host openi
   expect(openHost).toHaveBeenCalledWith("new");
 });
 
-test("Vault categories keep all previous More targets and both former standalone tabs reachable", () => {
+test("Vault categories offer only Snippets and SFTP in one tap", () => {
   const view = render(<MobileVaultCategories />);
-  fireEvent.click(screen.getByText("mobile.navigation.categories"));
-  for (const page of ["keychain", "port-forwarding", "known-hosts", "members", "logs", "settings", "import-export"]) {
-    expect(view.container.querySelector(`[data-more-page="${page}"]`)).not.toBeNull();
+  const categories = view.container.querySelector("[data-mobile-vault-categories]")!;
+  expect(categories.querySelectorAll("button")).toHaveLength(2);
+  expect(categories.querySelector("[aria-expanded]")).toBeNull();
+  expect(view.container.querySelector("[data-more-page]")).toBeNull();
+  expect([...categories.querySelectorAll("[data-vault-category]")].map((el) => el.getAttribute("data-vault-category")))
+    .toEqual(["snippets", "sftp"]);
+  for (const tab of ["snippets", "sftp"]) {
+    fireEvent.click(categories.querySelector(`[data-vault-category="${tab}"]`)!);
+    expect(useMobileNavStore.getState().tab).toBe(tab);
+    expect(useMobileNavStore.getState().stack).toEqual([]);
   }
-  fireEvent.click(view.container.querySelector('[data-more-page="keychain"]')!);
-  expect(useMobileNavStore.getState().stack).toEqual([{ kind: "more-page", page: "keychain" }]);
-  act(() => useMobileNavStore.getState().pop());
-  fireEvent.click(view.container.querySelector('[data-vault-category="snippets"]')!);
-  expect(useMobileNavStore.getState().tab).toBe("snippets");
-  expect(screen.getByText("mobile.navigation.categories").getAttribute("aria-expanded")).toBe("false");
-  fireEvent.click(screen.getByText("mobile.navigation.categories"));
-  fireEvent.click(view.container.querySelector('[data-vault-category="sftp"]')!);
-  expect(useMobileNavStore.getState().tab).toBe("sftp");
 });
 
 

@@ -229,7 +229,7 @@ export default function MobileShell() {
             {!terminalVisible && tab !== "sftp" && !blockedTeamVault && (
               <div className="absolute inset-0 flex flex-col bg-(--t-bg-base)" style={{ overflow: "clip" }} data-mobile-tab-screen>
                 {tab === "hosts" && tabScreen && (connectionsTab ? <MobileConnectionsScreen /> : <MobileHostsScreen />)}
-                {tab === "snippets" && <button className="px-4 py-2 text-left text-sm" onClick={() => selectMobileTab("vaults")}>← {t("mobile.navigation.vaults")}</button>}
+                {tab === "snippets" && <MobilePanelHeader title={t("mobile.navigation.vaults")} backLabel={t("mobile.navigation.vaults")} onBack={() => selectMobileTab("vaults")} />}
                 {tab === "snippets" && tabScreen && <MobileSnippetsScreen />}
                 {tab === "more" && tabScreen && <MobileMoreScreen />}
               </div>

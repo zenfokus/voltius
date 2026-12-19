@@ -117,6 +117,10 @@ test("terminal overlay preserves the session layer, exits to Connections, and do
   const dock = view.container.querySelector<HTMLElement>("[data-mobile-session-dock]")!;
   expect(dock).not.toBeNull();
   expect(dock.className).toContain("rounded-full");
+  expect(dock.className).toContain("mobile-glass-capsule");
+  expect(dock.className).toContain("shrink-0");
+  expect(dock.nextElementSibling!.hasAttribute("data-mobile-tab-bar")).toBe(true);
+  expect(view.container.querySelector("[data-mobile-tab-content]")!.className).toContain("min-h-0");
   expect(dock.hasAttribute("data-snackbar-anchor")).toBe(true);
   fireEvent.click(view.container.querySelector("[data-mobile-session-dock]")!);
   await waitFor(() => expect(layer.getAttribute("data-visible")).toBe("true"));

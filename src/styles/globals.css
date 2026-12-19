@@ -1189,3 +1189,33 @@ html[data-android] [data-mobile-edit-form] [data-chip-input] input {
     border-color: GrayText;
   }
 }
+
+/* Shared floating chrome. Opaque baseline also covers WebViews without blur. */
+.mobile-glass-capsule {
+  border-radius: 9999px;
+  background: var(--m-surface-1);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 6px 24px -8px rgba(0, 0, 0, 0.28);
+}
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .mobile-glass-capsule {
+    background: color-mix(in srgb, var(--m-surface-1) 78%, transparent);
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+    backdrop-filter: blur(20px) saturate(1.4);
+  }
+}
+
+.mobile-tab-indicator {
+  transition: transform 180ms var(--vt-ease-standard),
+    opacity 180ms var(--vt-ease-standard);
+}
+
+.mobile-tab-bar button:focus-visible {
+  outline: 2px solid var(--t-accent);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-tab-indicator { transition: none; }
+}

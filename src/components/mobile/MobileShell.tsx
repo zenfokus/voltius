@@ -208,7 +208,7 @@ export default function MobileShell() {
       <MobileViewAsBar />
       <PreviewContentScope><MobileViewAsAreas /></PreviewContentScope>
       <div
-        className="flex-1 relative flex flex-col"
+        className="flex-1 min-h-0 relative flex flex-col"
         style={{ overflow: "clip" }}
         data-mobile-tab-content
       >
@@ -268,10 +268,10 @@ export default function MobileShell() {
           )}
         </PreviewContentScope>
       </div>
+      {draftDocked && <MobileViewAsDraftBar safeBottom={!tabBarVisible && !keyboardVisible} />}
       {docked && tabBarVisible && dockSession && !blockedTeamVault && (
         <PreviewContentScope><MobileSessionCard session={dockSession} dock /></PreviewContentScope>
       )}
-      {draftDocked && <MobileViewAsDraftBar safeBottom={!tabBarVisible && !keyboardVisible} />}
       {/* Hide the tab bar while a full-screen page is pushed — it would otherwise sit
           visible-but-covered under the overlay, and tapping a tab silently clears the stack.
           It slides away / back rather than vanishing (useSlideAway). */}

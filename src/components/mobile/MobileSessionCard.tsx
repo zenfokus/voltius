@@ -11,7 +11,7 @@ export default function MobileSessionCard({ session, dock = false }: { session: 
   return (
     <button data-mobile-live-session={session.id} data-mobile-session-dock={dock || undefined}
       data-snackbar-anchor={dock || undefined}
-      className={`flex items-center gap-3 text-left bg-(--m-surface-1) ${dock ? "shrink-0 mx-4 mb-1 px-4 py-2 min-h-12 rounded-full" : "w-full rounded-(--r-card) p-4 mb-2"}`}
+      className={`flex items-center gap-3 text-left ${dock ? "mobile-glass-capsule shrink-0 mx-3 px-4 py-2 min-h-12 rounded-full" : "bg-(--m-surface-1) w-full rounded-(--r-card) p-4 mb-2"}`}
       onClick={() => {
         useSessionStore.getState().setActive(session.id);
         useMobileNavStore.getState().setTab("terminal");

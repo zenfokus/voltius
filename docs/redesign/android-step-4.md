@@ -1,15 +1,12 @@
 # Android-Redesign · Etappe 4: Navigation
 
-Stand: Etappe 4/6 Navigation abgeschlossen · nächster Schritt: Etappe 5 Settings separat beauftragen · 2026-12-19
+Stand: Etappe 4/6 Navigation abgeschlossen · Nav-Polish abgeschlossen · nächster Schritt: Etappe 5 Settings separat beauftragen · 2026-12-19
 
 ## Alltag
 
-- Bottom-Nav: **Vaults · Connections · Settings**, ausschließlich Icons mit
-  übersetzten `aria-label`s. Seitenhintergrund ohne eigene Fläche, Schatten oder
-  obere Trennlinie; gleichmäßig verteilte Touch-Ziele mindestens 48 × 48 dp.
-  Aktives Icon kräftiger in `--t-text-bright`, inaktive Icons in `--t-text-dim`.
-  Tonale Pille 56 × 36 dp, Radius 18 px, `--m-surface-3`; keine Akzentfüllung.
-  Höhe 64 dp zuzüglich unterer Safe-Area; vorhandene Ein-/Ausblendanimation bleibt.
+- Bottom-Nav: **Vaults · Connections · Settings**, schwebende Glas-Kapsel
+  mit sichtbaren Labels, lokalen Icons und übersetzten zugänglichen Namen.
+  Darstellung und Abstände: [Nav-Polish](#nav-polish).
 - **Vaults** zeigt weiterhin Hosts inklusive Vault-Wahl, Suche, Ordnern,
   angepinnten und zuletzt verwendeten Hosts. **Vault-Kategorien** klappt eine
   Kategorienliste auf: Hosts, Snippets, SFTP und sämtliche bisherigen More-Ziele.
@@ -38,10 +35,10 @@ Stand: Etappe 4/6 Navigation abgeschlossen · nächster Schritt: Etappe 5 Settin
 
 ## Dateien
 
-- `src/components/mobile/BottomTabBar.tsx`: drei Icon-Ziele, tonaler Indikator,
+- `src/components/mobile/BottomTabBar.tsx`: drei Icon-/Label-Ziele, Glas-Indikator,
   Badge für Terminal-Sessions, Safe-Area und zugängliche Namen.
 - `src/components/mobile/MobileSegmentedButtons.tsx`: bisherige Akzentfarbe
-  lokal behalten, unabhängig vom neuen neutralen Bottom-Nav-Indikator.
+  lokal behalten, unabhängig von der Bottom-Nav-Gestaltung.
 - `src/components/mobile/mobileNavigation.ts`: reine mobile Darstellungszustände
   für Connections, Terminal-Rückkehr und Dock; Adapter zum bestehenden Nav-Store.
   Interne Ziele `hosts`, `terminal`, `snippets`, `sftp`, `more` bleiben für
@@ -67,11 +64,13 @@ Stand: Etappe 4/6 Navigation abgeschlossen · nächster Schritt: Etappe 5 Settin
 ## Verifikation
 
 - `npx --no-install vitest run src/components/mobile src/components/shared
-  --maxWorkers=2 --reporter=verbose`: **116 Dateien, 882 Tests grün**,
+  --maxWorkers=2`: **116 Dateien, 885 Tests grün**,
   einschließlich aller zwölf aufgelösten Mobile-Locales und Fallbacks.
 - `npx --no-install tsc --noEmit`: **grün** nach allen Code-/Teständerungen.
 - Zusätzliche JSON-/Navigationslabel-/Statusprüfung: **11 Locale-Dateien grün**.
 - `git diff --check`: **grün**; Diff auf vermeidbare Kopien geprüft.
+- Nav-Polish: sichtbare Labels, Auswahl-/Icon-Wechsel, Safe-Area-Abstände
+  sowie Glas-Dock direkt über der Nav im Shell-Integrationstest geprüft.
 - Bestehende Test-Hinweise zu nicht vorhandener Tauri-`invoke`-Bridge im
   DOM-Testlauf bleiben ohne fehlgeschlagene Tests. Zwei Worker wie in Etappe 3
   begrenzen die Parallelität für die vorhandenen Header-/SFTP-Tests.
@@ -87,3 +86,25 @@ Stand: Etappe 4/6 Navigation abgeschlossen · nächster Schritt: Etappe 5 Settin
 - Terminal-/SSH-Logik, Hardware-Keyboard-Erkennung, zentrale Stores und
   Desktop-Komponenten unverändert. Kein Push oder Rollout.
 - Bereits vorhandene unversionierte `paseo.json` nicht Teil des Commits.
+
+## Nav-Polish
+
+- Nav als vollständig gerundete Kapsel mit 12 px Seiten-/Bodenabstand;
+  Safe-Area unten zusätzlich, seitliche Safe-Area weiterhin über MobileShell.
+  Fläche aus `--m-surface-1` mit 78 % Deckkraft, `blur(20px)` und
+  `saturate(1.4)`, weißem 10-%-Innenrand und weichem Schatten.
+  Ohne Backdrop-Filter bleibt die Surface deckend, auch ohne WebKit-Präfix.
+- Lokale SVGs in `MobileTabIcon.tsx`: Tresor mit Rundschloss,
+  Terminal-Prompt, Zahnrad mit Slidern; 24 px, gerundete Linienenden.
+  Aktiv gefüllte Silhouette, Icon und 11-px-Label in `--t-accent`,
+  inaktiv `--t-text-dim`. Keine Icon-Abfrage, Abhängigkeit oder neue Strings.
+  Aktive Kapsel in `--m-surface-3`; Transform-/Opacity-Wechsel 180 ms,
+  bei `prefers-reduced-motion` ohne Übergang. Tastaturfokus mit Akzentring.
+- Sessions-Dock nutzt dieselbe Glasfläche und Seitenabstände, 12 px über
+  der Nav. Beide bleiben im Flex-Layout und reservieren ihre gesamte Höhe
+  einschließlich Außenabständen. Inhalt und bestehender FAB enden darüber;
+  `min-h-0` erlaubt dem Inhaltsbereich, entsprechend zu schrumpfen.
+  Snackbar-Erkennung berücksichtigt weiterhin Nav und Dock.
+- Terminal bleibt vollflächig ohne Nav; Terminal- und Hardware-Keyboard-Code
+  unverändert. Bestehende Navigation, Session-Layer und Dock-Lebenszyklus
+  durch Integrationstests abgedeckt. Kein Geräte-/Sichttest ausgeführt.

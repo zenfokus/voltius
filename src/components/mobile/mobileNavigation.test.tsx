@@ -124,21 +124,43 @@ test("tab selection respects the existing database close guard", () => {
 });
 
 
-test("icon navigation uses accessible names, neutral pills, and safe bottom spacing", () => {
+test("glass navigation keeps visible labels, accent selection, and reserved safe-area spacing", () => {
   const view = render(<BottomTabBar />);
-  expect(screen.queryByText("mobile.navigation.vaults")).toBeNull();
+  expect(screen.getByText("mobile.navigation.vaults")).toBeTruthy();
   expect(screen.getByRole("button", { name: "mobile.navigation.vaults" })).toBeTruthy();
   const nav = view.container.querySelector("nav")!;
-  expect(nav.style.background).toBe("");
-  expect(nav.style.borderTop).toBe("");
-  expect(nav.style.boxShadow).toBe("");
-  expect(nav.style.paddingBottom).toBe("var(--vt-safe-bottom)");
+  expect(nav.className).toContain("mobile-glass-capsule");
+  expect(nav.className).toContain("shrink-0");
+  expect(nav.style.position).toBe("");
+  expect(nav.style.height).toBe("64px");
+  expect(nav.style.marginBottom).toBe("calc(12px + var(--vt-safe-bottom))");
+  expect(nav.style.marginLeft).toBe("12px");
+  expect(nav.style.marginRight).toBe("12px");
   const active = view.container.querySelector<HTMLElement>('[data-mobile-tab="vaults"]')!;
-  expect(active.style.color).toBe("var(--t-text-bright)");
+  expect(active.style.color).toBe("var(--t-accent)");
   expect(active.className).toContain("min-h-12");
   expect(active.className).toContain("min-w-12");
   const pill = active.querySelector<HTMLElement>("[data-mobile-tab-indicator]")!;
   expect(pill.style.background).toBe("var(--m-surface-3)");
-  expect(pill.parentElement!.className).toContain("w-14 h-9 rounded-[18px]");
-  expect(view.container.innerHTML).not.toContain("var(--t-accent)");
+  expect(pill.style.opacity).toBe("1");
+  expect(active.querySelector("svg")?.getAttribute("data-mobile-tab-icon")).toBe("filled");
+  fireEvent.click(screen.getByRole("button", { name: "mobile.navigation.connections" }));
+  expect(active.style.color).toBe("var(--t-text-dim)");
+  expect(pill.style.opacity).toBe("0");
+  expect(active.querySelector("svg")?.getAttribute("data-mobile-tab-icon")).toBe("outline");
+  expect(view.container.querySelectorAll('[data-mobile-tab-icon="filled"]')).toHaveLength(1);
+});
+
+test.each(["vaults", "connections", "settings"] as const)("%s icon is bundled SVG with outline and filled variants", (tab) => {
+  const view = render(<BottomTabBar />);
+  const button = view.container.querySelector<HTMLElement>(`[data-mobile-tab="${tab}"]`)!;
+  fireEvent.click(button);
+  const svg = button.querySelector("svg")!;
+  expect(svg.getAttribute("width")).toBe("24");
+  expect(svg.getAttribute("height")).toBe("24");
+  expect(svg.getAttribute("stroke-linecap")).toBe("round");
+  expect(svg.getAttribute("aria-hidden")).toBe("true");
+  expect(svg.querySelector('[fill="currentColor"]')).not.toBeNull();
+  act(() => selectMobileTab(tab === "vaults" ? "settings" : "vaults"));
+  expect(svg.querySelector('[fill="currentColor"]')).toBeNull();
 });

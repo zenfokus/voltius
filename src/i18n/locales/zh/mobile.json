@@ -387,7 +387,15 @@
       "other": "其他",
       "font": "终端字体",
       "all": "所有设置",
-      "about": "关于 Introitus"
+      "about": "关于 Introitus",
+      "connectionsFiles": "连接与文件"
+    },
+    "settingsRows": {
+      "appearance": "外观设置",
+      "terminal": "终端设置",
+      "portForwarding": "端口转发设置",
+      "sftp": "SFTP 设置",
+      "hosts": "主机设置"
     }
   }
 }

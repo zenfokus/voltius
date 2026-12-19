@@ -396,7 +396,15 @@
       "other": "Ostatní",
       "font": "Písmo terminálu",
       "all": "Všechna nastavení",
-      "about": "O aplikaci Introitus"
+      "about": "O aplikaci Introitus",
+      "connectionsFiles": "Připojení a soubory"
+    },
+    "settingsRows": {
+      "appearance": "Nastavení vzhledu",
+      "terminal": "Nastavení terminálu",
+      "portForwarding": "Nastavení přesměrování portů",
+      "sftp": "Nastavení SFTP",
+      "hosts": "Nastavení hostitelů"
     }
   }
 }

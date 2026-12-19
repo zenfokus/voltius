@@ -1,11 +1,11 @@
 # Android-Redesign · Etappe 5: Settings
 
-Stand: Etappe 5/6 Settings und Nacharbeit Vault-Kategorien abgeschlossen · nächster Schritt: keiner im Auftrag; zwei lokale Commits, kein Push · 2026-12-19
+Stand: Etappe 5/6 Settings, Vault-Kategorien und Settings-Gruppen nachgearbeitet · nächster Schritt: keiner im Auftrag; lokal abgeschlossen, kein Push · 2026-12-19
 
 ## Alltag
 
-Dritter Tab **Settings**: fünf gruppierte Kartenlisten für Konto/Sync,
-Darstellung, Terminal, Sicherheit und Sonstiges. Kleine Überschriften in
+Dritter Tab **Settings**: sechs gruppierte Kartenlisten für Konto/Sync,
+Darstellung, Terminal, Verbindungen & Dateien, Sicherheit und Sonstiges. Kleine Überschriften in
 normaler Schreibweise und `--t-text-dim`; Karten mit `--m-surface-1`,
 Auswahlflächen mit `--m-surface-2`, gedrückte Zeilen mit `--m-surface-3`,
 Radius `--r-card`. Keine Statuskante. Inhalt scrollt oberhalb der vorhandenen
@@ -39,7 +39,7 @@ einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
 | More: Konto mit E-Mail und Plan, bei Anmeldung | Konto & Sync / dieselbe Konto-Unterseite, Plan weiterhin sichtbar |
 | More: Anmelden zum Synchronisieren, ohne Anmeldung | Konto & Sync / derselbe Anmeldedialog |
 | More: Keychain | Sicherheit / dieselbe Keychain-Unterseite |
-| More: Port Forwarding | Terminal / dieselbe Port-Forwarding-Unterseite |
+| More: Port Forwarding | Verbindungen & Dateien / dieselbe Port-Forwarding-Unterseite |
 | More: Known Hosts | Sicherheit / dieselbe Known-Hosts-Unterseite |
 | More: Mitglieder | Konto & Sync / dieselbe Mitglieder-Unterseite |
 | More: Logs | Sicherheit / dieselbe Logs-Unterseite |
@@ -53,9 +53,9 @@ einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
 | Settings: Plugins und dynamische Plugin-Unterseiten | Sonstiges / Plugins; dynamische Unterseiten zusätzlich über Alle Einstellungen |
 | Settings: Integrationen | Sonstiges / dieselbe Integrationen-Unterseite |
 | Settings: Terminal | Terminal / dieselbe Terminal-Unterseite; zusätzlich direkter Extra-Keys-Editor |
-| Settings: SFTP | Terminal / dieselbe SFTP-Settings-Seite |
-| Settings: Port Forwarding | Terminal / dieselbe Port-Forwarding-Settings-Seite |
-| Settings: Hosts | Terminal / dieselbe Hosts-Settings-Seite |
+| Settings: SFTP | Verbindungen & Dateien / dieselbe SFTP-Settings-Seite |
+| Settings: Port Forwarding | Verbindungen & Dateien / dieselbe Port-Forwarding-Settings-Seite |
+| Settings: Hosts | Verbindungen & Dateien / dieselbe Hosts-Settings-Seite |
 | Settings: Diagnostik | Sonstiges / dieselbe Diagnostik-Unterseite |
 | Settings: Über | Sonstiges / Über Introitus, dieselbe About-Unterseite |
 | Vault-Kategorien: Hosts, Snippets, SFTP und sämtliche More-Ziele | Nacharbeit: ausschließlich Snippets und SFTP als direkte Chips im Root ohne Suche; sämtliche Verwaltungsziele ausschließlich in Settings |
@@ -154,3 +154,54 @@ Keine neuen Strings; vorhandene Mobile-/Entity-Labels in allen Locales genutzt.
 - Logo ausschließlich für Komponentenlauf vorübergehend zurückbenannt und
   per EXIT-Trap wieder als `logo.svg.off` hergestellt; nicht im Commit.
 - Kein Geräte-/Sichttest, kein Push, kein Rollout; `paseo.json` ausgeschlossen.
+
+
+## Nacharbeit: eindeutige Settings-Zeilen und Verbindungsgruppe
+
+Emulatorbefund: Tunnel-Verwaltung und Einstellungsseite hießen beide
+**Port Forwarding**. Terminal enthielt zusätzlich Datei- und Verbindungsthemen;
+weitere Settings-Labels kollidierten mit Gruppen oder Funktionszielen.
+
+### Alltag und Ziele
+
+- **Terminal** enthält ausschließlich Extra-Keys, Snippet-Leiste und
+  **Terminal-Einstellungen**.
+- **Verbindungen & Dateien** enthält **Port Forwarding** (Tunnel-Verwaltung),
+  **Port-Forwarding-Einstellungen**, **SFTP-Einstellungen** und
+  **Host-Einstellungen**, in dieser Reihenfolge.
+- **Darstellungseinstellungen** unterscheidet die Unterseite von der Gruppe
+  Darstellung. SFTP- und Host-Einstellungen unterscheiden sich ebenso von
+  den Funktionszielen in der mobilen Navigation.
+- Bestehende `data-more-page`-Kennungen, SettingsSection-Werte,
+  Overlay-/Zurück-Navigation und More-Page-Ziele bleiben erhalten.
+- `mobile.settingsRows.*` enthält fünf explizite Einstellungslabels;
+  `mobile.settingsGroups.connectionsFiles` den neuen Gruppentitel.
+  Alle elf Mobile-Locale-Dateien enthalten übersetzte Werte;
+  pt-BR übernimmt sie weiterhin über den pt-Fallback.
+
+### Zusätzliche Regressionstests
+
+- Exakte Gruppenreihenfolge und Zuordnung aller Terminal-/Verbindungszeilen,
+  einschließlich Snippet-Schalter und eindeutigem zugänglichem Zeilennamen.
+- Tunnel-Verwaltung und Einstellungsseiten getrennt anklicken;
+  ursprüngliche Navigationsziele sämtlicher Settings-/More-Seiten prüfen.
+- Neue Keys und nicht leere Übersetzungen in jeder Mobile-Datei sowie in
+  allen zwölf aufgelösten Locales; Unterschiede zu bisherigen Nav-Labels,
+  Gruppenüberschriften und Tunnel-Verwaltung prüfen.
+
+### Verifikation der Settings-Nacharbeit
+
+- `npx --no-install vitest run src/components/mobile src/components/shared
+  src/i18n --maxWorkers=2`: **120 Dateien, 997 Tests bestanden**.
+- `npx --no-install tsc --noEmit`: **bestanden**.
+- Settings-Komponententest separat: **12 Tests bestanden**;
+  Navigations-/Settings-Strings separat: **47 Tests bestanden**.
+- `git diff --check`: **bestanden**.
+- Erster Lauf ohne Worker-Limit nach Timeout im bestehenden SFTP-Test
+  abgebrochen; Gesamtlauf mit zwei Workern wie zuvor erfolgreich.
+  SFTP-Datei zusätzlich separat: **6 Tests bestanden**.
+- Logo für erfolgreichen Komponentenlauf vorübergehend von `logo.svg.off`
+  nach `logo.svg` verschoben und per EXIT-Trap zurückgestellt.
+- Kein erneuter Emulator-/Sichttest, kein Push und kein Rollout.
+  `paseo.json` und Logo-Zustand ausgeschlossen; Commit ausschließlich lokal
+  auf `feat/android-redesign-etappe1`.

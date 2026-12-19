@@ -20,7 +20,34 @@ test.each(Object.entries(bundles))("%s supplies navigation and session status la
 
 test.each(Object.entries(bundles))("%s supplies all grouped settings labels", (_locale, bundle) => {
   const groups = (bundle.mobile as { settingsGroups: Record<string, string> }).settingsGroups;
-  expect(Object.keys(groups).sort()).toEqual(["about", "account", "all", "appearance", "font", "other", "security", "terminal"]);
+  expect(Object.keys(groups).sort()).toEqual(["about", "account", "all", "appearance", "connectionsFiles", "font", "other", "security", "terminal"]);
   for (const label of Object.values(groups)) expect(label.trim()).not.toBe("");
   expect(groups.about).toContain("Introitus");
 });
+
+
+test.each(Object.entries(bundles))("%s distinguishes settings labels from navigation targets", (_locale, bundle) => {
+  const mobile = bundle.mobile as {
+    settingsRows: Record<string, string>;
+    settingsGroups: Record<string, string>;
+    morePages: { portForwarding: string };
+  };
+  const nav = (bundle.settings as { nav: Record<string, { label: string }> }).nav;
+  expect(Object.keys(mobile.settingsRows).sort()).toEqual(["appearance", "hosts", "portForwarding", "sftp", "terminal"]);
+  for (const [id, label] of Object.entries(mobile.settingsRows)) {
+    expect(label.trim()).not.toBe("");
+    expect(label).not.toBe(nav[id].label);
+    expect(label).not.toBe(mobile.settingsGroups[id]);
+  }
+  expect(mobile.settingsRows.portForwarding).not.toBe(mobile.morePages.portForwarding);
+  expect(new Set(Object.values(mobile.settingsRows)).size).toBe(5);
+});
+
+test.each(Object.entries(import.meta.glob("../../../i18n/locales/*/mobile.json", { eager: true })))
+  ("%s defines new settings strings without relying on fallback", (_path, module) => {
+    const mobile = (module as { default: { mobile: { settingsGroups: Record<string, string>; settingsRows: Record<string, string> } } }).default.mobile;
+    expect(mobile.settingsGroups.connectionsFiles.trim()).not.toBe("");
+    for (const id of ["appearance", "terminal", "portForwarding", "sftp", "hosts"]) {
+      expect(mobile.settingsRows[id].trim()).not.toBe("");
+    }
+  });

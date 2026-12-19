@@ -392,7 +392,15 @@
       "other": "Outros",
       "font": "Tipo de letra do terminal",
       "all": "Todas as definições",
-      "about": "Sobre o Introitus"
+      "about": "Sobre o Introitus",
+      "connectionsFiles": "Ligações e ficheiros"
+    },
+    "settingsRows": {
+      "appearance": "Definições de aparência",
+      "terminal": "Definições do terminal",
+      "portForwarding": "Definições de reencaminhamento de portas",
+      "sftp": "Definições de SFTP",
+      "hosts": "Definições de hosts"
     }
   }
 }

@@ -388,7 +388,15 @@
       "other": "その他",
       "font": "ターミナルのフォント",
       "all": "すべての設定",
-      "about": "Introitus について"
+      "about": "Introitus について",
+      "connectionsFiles": "接続とファイル"
+    },
+    "settingsRows": {
+      "appearance": "外観の設定",
+      "terminal": "ターミナルの設定",
+      "portForwarding": "ポート転送の設定",
+      "sftp": "SFTPの設定",
+      "hosts": "ホストの設定"
     }
   }
 }

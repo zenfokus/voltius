@@ -384,7 +384,15 @@
       "other": "其他",
       "font": "終端機字型",
       "all": "所有設定",
-      "about": "關於 Introitus"
+      "about": "關於 Introitus",
+      "connectionsFiles": "連線與檔案"
+    },
+    "settingsRows": {
+      "appearance": "外觀設定",
+      "terminal": "終端機設定",
+      "portForwarding": "連接埠轉送設定",
+      "sftp": "SFTP 設定",
+      "hosts": "主機設定"
     }
   }
 }

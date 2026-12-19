@@ -75,7 +75,7 @@ test("all existing mobile settings sections keep their original destinations", (
   const open = vi.spyOn(useUIStore.getState(), "openSettings");
   const { container } = render(<MobileMoreScreen />);
   expect([...container.querySelectorAll("[data-settings-group]")].map((el) => el.getAttribute("data-settings-group")))
-    .toEqual(["account", "appearance", "terminal", "security", "other"]);
+    .toEqual(["account", "appearance", "terminal", "connections-files", "security", "other"]);
   for (const { id } of mobileSettingsNav(getSettingsNav())) {
     fireEvent.click(container.querySelector(`[data-more-page="settings-${id}"]`)!);
     expect(open).toHaveBeenLastCalledWith(id);
@@ -149,4 +149,33 @@ test("headings and font summary resolve labels and effective font overrides", ()
       expect(heading.className).not.toMatch(/uppercase|text-\(--t-accent/);
     }
   } finally { useUIStore.setState({ terminalFontSize: initial }); }
+});
+
+
+test("terminal controls and connection settings occupy separate groups", () => {
+  const { container } = render(<MobileMoreScreen />);
+  const terminal = screen.getByRole("region", { name: i18n.t("mobile.settingsGroups.terminal") });
+  const connections = screen.getByRole("region", { name: i18n.t("mobile.settingsGroups.connectionsFiles") });
+  expect([...terminal.querySelectorAll("[data-more-page]")].map((row) => row.getAttribute("data-more-page")))
+    .toEqual(["extra-keys", "settings-terminal"]);
+  expect(terminal.contains(screen.getByRole("switch", { name: i18n.t("mobile.terminalTopBar.snippetBar") }))).toBe(true);
+  expect([...connections.querySelectorAll("[data-more-page]")].map((row) => row.getAttribute("data-more-page")))
+    .toEqual(["port-forwarding", "settings-portForwarding", "settings-sftp", "settings-hosts"]);
+  expect(container.querySelectorAll("[data-settings-group]")).toHaveLength(6);
+});
+
+test("settings rows have distinct accessible labels from management pages and headings", () => {
+  render(<MobileMoreScreen />);
+  const open = vi.spyOn(useUIStore.getState(), "openSettings");
+  const tunnels = screen.getByRole("button", { name: i18n.t("mobile.morePages.portForwarding") });
+  expect(tunnels.getAttribute("data-more-page")).toBe("port-forwarding");
+  fireEvent.click(tunnels);
+  expect(useMobileNavStore.getState().stack.slice(-1)[0]).toEqual({ kind: "more-page", page: "port-forwarding" });
+  for (const id of ["appearance", "terminal", "portForwarding", "sftp", "hosts"]) {
+    const row = screen.getByRole("button", { name: i18n.t(`mobile.settingsRows.${id}`) });
+    expect(row.getAttribute("data-more-page")).toBe(`settings-${id}`);
+    expect(row.textContent).not.toBe(i18n.t(`settings.nav.${id}.label`));
+    fireEvent.click(row);
+    expect(open).toHaveBeenLastCalledWith(id);
+  }
 });

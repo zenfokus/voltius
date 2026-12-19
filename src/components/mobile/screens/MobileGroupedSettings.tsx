@@ -20,6 +20,14 @@ import { useTerminalFontSize } from "@/components/settings/sections/TerminalFont
 import type { MorePage } from "@/stores/mobileNavCore";
 import { PORT_FORWARDING_ICON } from "@/lib/conceptIcons";
 
+const settingsRowLabels: Partial<Record<SettingsSection, string>> = {
+  appearance: "mobile.settingsRows.appearance",
+  terminal: "mobile.settingsRows.terminal",
+  portForwarding: "mobile.settingsRows.portForwarding",
+  sftp: "mobile.settingsRows.sftp",
+  hosts: "mobile.settingsRows.hosts",
+};
+
 const rowClass = "w-full min-h-14 flex items-center gap-3 px-4 py-3 text-left text-sm text-(--t-text-primary) active:bg-(--m-surface-3) focus-visible:outline-2 focus-visible:outline-(--t-accent) aria-disabled:opacity-50";
 
 function Group({ id, title, children }: { id: string; title: string; children: ReactNode }) {
@@ -70,7 +78,7 @@ export default function MobileGroupedSettings() {
   const nav = getSettingsNav();
   const settingRow = (id: SettingsSection) => {
     const item = nav.find((n) => n.id === id)!;
-    return <Row key={id} page={`settings-${id}`} label={item.label} detail={id === "account" ? item.sub : undefined} icon={item.icon} onClick={() => openSettings(id)} />;
+    return <Row key={id} page={`settings-${id}`} label={settingsRowLabels[id] ? t(settingsRowLabels[id]) : item.label} detail={id === "account" ? item.sub : undefined} icon={item.icon} onClick={() => openSettings(id)} />;
   };
   const moreRow = (page: MorePage, key: string, icon: string) => <Row key={page} page={page} label={t(`mobile.morePages.${key}`)} icon={icon} onClick={() => push({ kind: "more-page", page })} />;
   return <div className="flex-1 min-h-0 flex flex-col bg-(--t-bg-base)" data-mobile-grouped-settings>
@@ -111,6 +119,8 @@ export default function MobileGroupedSettings() {
           <Toggle checked={snippetBar} onChange={setSnippetBar} aria-label={t("mobile.terminalTopBar.snippetBar")} />
         </div>
         {settingRow("terminal")}
+      </Group>
+      <Group id="connections-files" title={t("mobile.settingsGroups.connectionsFiles")}>
         {moreRow("port-forwarding", "portForwarding", PORT_FORWARDING_ICON)}
         {settingRow("portForwarding")}
         {settingRow("sftp")}

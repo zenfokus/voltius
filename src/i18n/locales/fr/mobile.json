@@ -392,7 +392,15 @@
       "other": "Autres",
       "font": "Police du terminal",
       "all": "Tous les paramètres",
-      "about": "À propos d’Introitus"
+      "about": "À propos d’Introitus",
+      "connectionsFiles": "Connexions et fichiers"
+    },
+    "settingsRows": {
+      "appearance": "Paramètres d’apparence",
+      "terminal": "Paramètres du terminal",
+      "portForwarding": "Paramètres de redirection de ports",
+      "sftp": "Paramètres SFTP",
+      "hosts": "Paramètres des hôtes"
     }
   }
 }

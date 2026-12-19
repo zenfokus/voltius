@@ -388,7 +388,15 @@
       "other": "Sonstiges",
       "font": "Terminal-Schrift",
       "all": "Alle Einstellungen",
-      "about": "Über Introitus"
+      "about": "Über Introitus",
+      "connectionsFiles": "Verbindungen & Dateien"
+    },
+    "settingsRows": {
+      "appearance": "Darstellungseinstellungen",
+      "terminal": "Terminal-Einstellungen",
+      "portForwarding": "Port-Forwarding-Einstellungen",
+      "sftp": "SFTP-Einstellungen",
+      "hosts": "Host-Einstellungen"
     }
   }
 }

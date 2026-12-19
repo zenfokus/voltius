@@ -39,14 +39,14 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 
-test("root sections use effective pins, cap recents by last use, and keep all hosts alphabetical", () => {
+test("root sections use effective pins, cap recents by last use, and list each host once", () => {
   const recent = Array.from({ length: 7 }, (_, i) => host(`recent-${i}`, { last_used_at: `2026-12-${10 + i}T12:00:00.000Z` }));
   useConnectionStore.setState({ connections: [host("z-pin", { pinned: true }), ...recent, host("a-unused"), host("other-vault", { vault_id: "elsewhere" })] });
   const { container } = render(<MobileHostsScreen />);
   const section = (key: string) => container.querySelector(`[data-mobile-host-section="${key}"]`)!;
   expect(ids(section("pinned"))).toEqual(["z-pin"]);
   expect(ids(section("recent"))).toEqual(["recent-6", "recent-5", "recent-4", "recent-3", "recent-2"]);
-  expect(ids(section("all"))).toEqual(["a-unused", ...recent.map((c) => c.id), "z-pin"]);
+  expect(ids(section("all"))).toEqual(["a-unused", "recent-0", "recent-1"]);
   fireEvent.click(within(section("recent") as HTMLElement).getByText("recent-6"));
   expect(connect).toHaveBeenCalledWith("recent-6");
 });

@@ -159,10 +159,14 @@ export default function MobileHostsScreen() {
       />
     </GhostOr>
   );
+  // Each host appears once: pinned first, then recent (minus pinned), then the rest.
+  const pinnedHosts = visible.filter((c) => isPinnedFn(c, "connection"));
+  const recentHosts = recentlyUsed(visible.filter((c) => !isPinnedFn(c, "connection")), RECENT_HOSTS_CAP);
+  const shownAbove = new Set([...pinnedHosts, ...recentHosts].map((c) => c.id));
   const sections = [
-    { key: "pinned", label: t("mobile.hostsScreen.pinned"), hosts: visible.filter((c) => isPinnedFn(c, "connection")) },
-    { key: "recent", label: t("mobile.hostsScreen.recentlyConnected"), hosts: recentlyUsed(visible, RECENT_HOSTS_CAP) },
-    { key: "all", label: t("home.allHosts.title"), hosts: visible },
+    { key: "pinned", label: t("mobile.hostsScreen.pinned"), hosts: pinnedHosts },
+    { key: "recent", label: t("mobile.hostsScreen.recentlyConnected"), hosts: recentHosts },
+    { key: "all", label: t("home.allHosts.title"), hosts: visible.filter((c) => !shownAbove.has(c.id)) },
   ];
 
 

@@ -881,6 +881,30 @@ html[data-android] {
   touch-action: manipulation; /* no double-tap zoom; JS gestures set their own touch-action */
 }
 
+/* Mobile design tokens (Android redesign, docs/redesign/). Components use these instead of
+   inline pixel values; they sit beside the shared --t-* theme tokens, not instead of them. */
+html[data-android] {
+  --m-touch: 48px;
+  --m-key-h: 42px;
+  --m-bar-h: 44px;
+  --m-gutter: 16px;
+  --m-gap: 8px;
+  --r-key: 8px;
+  --r-tile: 10px;
+  --r-card: 12px;
+  --r-sheet: 24px;
+  /* Tonal surfaces instead of borders: lifted from the theme base, so they follow every theme. */
+  --m-surface-1: color-mix(in srgb, var(--t-bg-base) 94%, var(--t-bg-elevated) 6%);
+  --m-surface-2: color-mix(in srgb, var(--t-bg-base) 88%, var(--t-bg-elevated) 12%);
+  --m-surface-3: color-mix(in srgb, var(--t-bg-base) 82%, var(--t-bg-elevated) 18%);
+  --m-key-bg: var(--m-surface-3);
+  --m-key-armed: color-mix(in srgb, var(--t-accent) 14%, var(--m-surface-3));
+  /* Online/offline/reconnect edge on host cards. */
+  --m-status-on: var(--t-status-connected, #22c55e);
+  --m-status-warn: var(--t-status-warning, #f59e0b);
+  --m-status-off: color-mix(in srgb, var(--t-text-dim) 55%, transparent);
+}
+
 html[data-android],
 html[data-android] body {
   overscroll-behavior: none; /* no page-level bounce; inner scrollers keep their own */

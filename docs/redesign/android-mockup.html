@@ -299,7 +299,7 @@ td:first-child{color:var(--t-bright);font-weight:600}
     <div class="nav">
       <div class="on"><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
       <div><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
-      <div><span class="pill"><i class="av2">J</i></span>Profil</div>
+      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
     </div>
   </div>
 </div>
@@ -446,7 +446,7 @@ connection lost</pre></div>
     <div class="nav">
       <div class="on"><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
       <div><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
-      <div><span class="pill"><i class="av2">J</i></span>Profil</div>
+      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
     </div>
   </div>
 </div>
@@ -475,7 +475,7 @@ connection lost</pre></div>
     <div class="nav">
       <div><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
       <div class="on"><span class="pill"><svg class="i"><use href="#conn"/></svg><i class="badge">2</i></span>Connections</div>
-      <div><span class="pill"><i class="av2">J</i></span>Profil</div>
+      <div><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
     </div>
   </div>
 </div>
@@ -508,7 +508,7 @@ connection lost</pre></div>
 <div class="phone">
   <div class="status"><i></i><span>9:30</span><span>▂▄▆ 82%</span></div>
   <div class="screen">
-    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Profil</div></div>
+    <div class="bar"><div class="vault" style="font-size:22px;letter-spacing:-.02em">Settings</div></div>
     <div class="scroll">
       <div class="acct"><div class="av">JD</div><div style="flex:1"><b>jane@company.dev</b><span>● Vaults synchronisiert vor 1 min</span></div><svg class="i s" style="color:var(--t-dim)"><use href="#right"/></svg></div>
       <div class="label">Darstellung</div>
@@ -521,11 +521,11 @@ connection lost</pre></div>
         <div class="nav">
       <div><span class="pill"><svg class="i"><use href="#vaulti"/></svg></span>Vaults</div>
       <div><span class="pill"><svg class="i"><use href="#conn"/></svg></span>Connections</div>
-      <div class="on"><span class="pill"><i class="av2">J</i></span>Profil</div>
+      <div class="on"><span class="pill"><svg class="i"><use href="#gear"/></svg></span>Settings</div>
     </div>
   </div>
 </div>
-<figcaption><b>8 · Profil</b>Wie Termius „Profile“: Native Seiten statt Desktop-Modal: Account/Sync-Karte, Theme-Swatches direkt sichtbar, Terminal-Optionen (Extra-Keys, Snippet-Leiste) auffindbar.</figcaption>
+<figcaption><b>8 · Settings</b>Native Seiten statt Desktop-Modal: Account/Sync-Karte, Theme-Swatches direkt sichtbar, Terminal-Optionen (Extra-Keys, Snippet-Leiste) auffindbar.</figcaption>
 </figure>
 
 </div>
@@ -533,7 +533,7 @@ connection lost</pre></div>
 <h2 class="sec">Spezifikation</h2>
 <div class="spec">
   <div class="card"><h3>Entscheidungen aus der Synthese</h3><ul>
-    <li><b>3 Tabs</b> (Vaults · Connections · Profil, schwebende Pill-Nav), Opus + Gemini + Termius einig. Snippets/SFTP/Keychain wandern in Vaults-Chips, Connections und Settings.</li>
+    <li><b>3 Tabs</b> (Vaults · Connections · Settings, schwebende Pill-Nav), Opus + Gemini + Termius einig. Snippets/SFTP/Keychain wandern in Vaults-Chips, Connections und Settings.</li>
     <li><b>Terminal = Overlay</b> über der Nav, nicht Tab. Sessions bleiben gemountet; Dock-Pill zeigt laufende Sessions (<code>MobileSessionDock</code>).</li>
     <li><b>Aktiver Chip</b> tonale Fläche; hartes <code>#fff</code> auf Accent entfällt (Kontrast ~2:1).</li>
     <li><b>Extra-Keys</b> ohne Rahmen, 40–42 dp, fixe Modifier-Gruppe, Joystick-Pfeile, 3 Latch-Zustände.</li>
@@ -548,7 +548,7 @@ connection lost</pre></div>
     <tr><td>2 Listen</td><td>Kategorienliste, Host-Karten, Quick-Connect, Recent</td><td>M</td></tr>
     <tr><td>3 Terminal</td><td>Session-Switcher, Snippet-Leiste, Joystick</td><td>M</td></tr>
     <tr><td>4 Navigation</td><td>3 Tabs, Terminal-Overlay, Dock, Connections-Tab</td><td>L</td></tr>
-    <tr><td>5 Profil</td><td>Native Seiten statt Modal</td><td>L</td></tr>
+    <tr><td>5 Settings</td><td>Native Seiten statt Modal</td><td>L</td></tr>
     <tr><td>6 AI-Command</td><td>Eigenes Vorhaben (Provider/Backend offen)</td><td>L</td></tr>
   </table></div>
   <div class="card"><h3>Offene Punkte</h3><ul>

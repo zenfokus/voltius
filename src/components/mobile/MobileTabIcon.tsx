@@ -13,8 +13,8 @@ export default function MobileTabIcon({ tab, active }: {
         <rect x="3" y="3.5" width="18" height="15" rx="3" fill={active ? "currentColor" : "none"} />
         <path d="M7 18.5V21M17 18.5V21" />
         <g stroke={detail}>
-          <circle cx="12" cy="11" r="3.5" />
-          <path d="M12 8.5v1M12 12.5v1M9.5 11h1M13.5 11h1" />
+          <circle cx="11" cy="11" r="3" />
+          <path d="M17 9.5v3" />
         </g>
       </>}
       {tab === "connections" && <>

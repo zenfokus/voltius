@@ -24,7 +24,9 @@
     "terminalTopBar": {
       "exitAriaLabel": "退出终端",
       "newSessionAriaLabel": "新建会话",
-      "panelsAriaLabel": "面板"
+      "panelsAriaLabel": "面板",
+      "sessions": "会话（{{count}}）",
+      "snippetBar": "代码片段栏"
     },
     "keysDrawer": {
       "editKeys": "编辑按键",

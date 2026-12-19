@@ -24,7 +24,9 @@
     "terminalTopBar": {
       "exitAriaLabel": "Terminal verlassen",
       "newSessionAriaLabel": "Neue Sitzung",
-      "panelsAriaLabel": "Panels"
+      "panelsAriaLabel": "Panels",
+      "sessions": "Sitzungen ({{count}})",
+      "snippetBar": "Snippet-Leiste"
     },
     "keysDrawer": {
       "editKeys": "Tasten bearbeiten",

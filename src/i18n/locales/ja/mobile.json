@@ -24,7 +24,9 @@
     "terminalTopBar": {
       "exitAriaLabel": "ターミナルを終了",
       "newSessionAriaLabel": "新しいセッション",
-      "panelsAriaLabel": "パネル"
+      "panelsAriaLabel": "パネル",
+      "sessions": "セッション（{{count}}）",
+      "snippetBar": "スニペットバー"
     },
     "keysDrawer": {
       "editKeys": "キーを編集",

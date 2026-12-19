@@ -24,7 +24,9 @@
     "terminalTopBar": {
       "exitAriaLabel": "Quitter le terminal",
       "newSessionAriaLabel": "Nouvelle session",
-      "panelsAriaLabel": "Panneaux"
+      "panelsAriaLabel": "Panneaux",
+      "sessions": "Sessions ({{count}})",
+      "snippetBar": "Barre d’extraits"
     },
     "keysDrawer": {
       "editKeys": "Modifier les touches",

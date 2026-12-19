@@ -24,7 +24,9 @@
     "terminalTopBar": {
       "exitAriaLabel": "Выйти из терминала",
       "newSessionAriaLabel": "Новая сессия",
-      "panelsAriaLabel": "Панели"
+      "panelsAriaLabel": "Панели",
+      "sessions": "Сеансы ({{count}})",
+      "snippetBar": "Панель сниппетов"
     },
     "keysDrawer": {
       "editKeys": "Изменить клавиши",

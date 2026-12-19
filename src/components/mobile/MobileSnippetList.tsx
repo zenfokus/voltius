@@ -1,13 +1,12 @@
 import { useMemo, useState } from "react";
 import { Icon } from "@iconify/react";
 import { useTranslation } from "react-i18next";
-import { useSnippetStore } from "@/stores/snippetStore";
 import { useSnippetFolderStore } from "@/stores/snippetFolderStore";
 import { useAllSnippetFolders } from "@/hooks/useAllSnippetFolders";
-import { useRunnableSnippets } from "@/hooks/useAllSnippets";
+import { useMobileSnippets } from "./useMobileSnippets";
 import { useMobileFolderScope } from "@/components/mobile/folders/useMobileFolderScope";
 import { useMobileNavStore } from "@/stores/mobileNavStore";
-import { runSnippetIntoSessions } from "@/services/snippetRun";
+import { runMobileSnippet } from "./mobileSnippetRun";
 import { scopeItems } from "@/components/mobile/folders/mobileFolderCore";
 import { folderItemCounter } from "@/utils/folderTree";
 import MobileFolderBreadcrumb from "@/components/mobile/folders/MobileFolderBreadcrumb";
@@ -21,7 +20,6 @@ import FolderActionsSheet from "@/components/mobile/sheets/FolderActionsSheet";
 import type { Snippet, Folder } from "@/types";
 import { snippetMatcher } from "@/services/snippetSteps";
 import { SnippetPreview } from "@/components/snippets/HighlightedScript";
-import { compareStrings } from "@/utils/localeFormat";
 import { refuseWhilePreviewing, snippetTarget } from "@/services/previewGuard";
 
 export function useMobileSnippetScope() {
@@ -49,7 +47,6 @@ function SnippetList({
   currentSessionId, addFolderOpen = false, onCloseAddFolder, scope,
 }: ListProps & { scope: MobileSnippetScope }) {
   const { t } = useTranslation();
-  const snippets = useRunnableSnippets();
   const { inScope, nav, axisRef, openPath, folders: snFolders, folderIds: snFolderIds, targetVaultId, canEditFolder } = scope;
   const openSheet = useMobileNavStore((s) => s.openSheet);
   const setTab = useMobileNavStore((s) => s.setTab);
@@ -62,10 +59,7 @@ function SnippetList({
 
   const foldersEnabled = !currentSessionId;
 
-  const inVault = useMemo(
-    () => snippets.filter((s) => !s.deleted_at && inScope(s)),
-    [snippets, inScope],
-  );
+  const inVault = useMobileSnippets(inScope);
   const folderCount = useMemo(() => folderItemCounter(inVault, snFolders), [inVault, snFolders]);
 
   const subFolders = useMemo(
@@ -75,18 +69,14 @@ function SnippetList({
 
   const visible = useMemo(() => {
     const scoped = foldersEnabled ? scopeItems(inVault, nav.activeFolderId, snFolderIds) : inVault;
-    return scoped.filter(snippetMatcher(search))
-      .sort((a, b) => compareStrings(a.name, b.name));
+    return scoped.filter(snippetMatcher(search));
   }, [foldersEnabled, inVault, nav.activeFolderId, snFolderIds, search]);
 
   const createFolder = (edit: FolderEdit) =>
     void saveFolder({ ...edit, object_type: "snippet", parent_folder_id: nav.activeFolderId ?? undefined, vault_id: targetVaultId });
 
   function runCurrent(sn: Snippet, execute: boolean) {
-    if (!currentSessionId || refuseWhilePreviewing(snippetTarget(sn.id))) return;
-    void runSnippetIntoSessions(sn, [currentSessionId], execute, {
-      onNeedVars: (pi) => useSnippetStore.getState().setGlobalPendingInject(pi),
-    });
+    if (!currentSessionId || !runMobileSnippet(sn, currentSessionId, execute)) return;
     setTab("terminal");
     closeSheet();
   }

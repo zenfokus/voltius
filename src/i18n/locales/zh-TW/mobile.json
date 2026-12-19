@@ -24,7 +24,9 @@
     "terminalTopBar": {
       "exitAriaLabel": "離開終端機",
       "newSessionAriaLabel": "新增工作階段",
-      "panelsAriaLabel": "面板"
+      "panelsAriaLabel": "面板",
+      "sessions": "工作階段（{{count}}）",
+      "snippetBar": "程式碼片段列"
     },
     "keysDrawer": {
       "editKeys": "編輯按鍵",

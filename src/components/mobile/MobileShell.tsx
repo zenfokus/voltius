@@ -13,6 +13,7 @@ import MobileMoreScreen from "./screens/MobileMoreScreen";
 import HostActionsSheet from "./sheets/HostActionsSheet";
 import MobileSessionLayer from "./MobileSessionLayer";
 import MobileTerminalScreen from "./screens/MobileTerminalScreen";
+import MobileSnippetBar from "./MobileSnippetBar";
 import MobileExtraKeysRow from "./MobileExtraKeysRow";
 import MobileKeysDrawer from "./MobileKeysDrawer";
 import { DrawerToggle } from "./mobileKeys";
@@ -228,6 +229,7 @@ export default function MobileShell() {
           {/* Extra-keys row: always present while the terminal is foreground with a session — usable
               even when the keyboard is closed (keys write to the PTY without needing input focus).
               When the keyboard opens, the shell shrinks to usableHeight so the row sits above it. */}
+          {terminalVisible && hasSessions && !hwKeyboard && <MobileSnippetBar keyboardOpen={keyboardVisible} />}
           {terminalVisible && hasSessions && keysDrawerOpen && <MobileKeysDrawer keyboardOpen={keyboardVisible} />}
           {terminalVisible && hasSessions && (hwKeyboard
             ? <div className="shrink-0" style={{ height: "var(--vt-safe-bottom)", background: "var(--t-bg-chrome)" }} />

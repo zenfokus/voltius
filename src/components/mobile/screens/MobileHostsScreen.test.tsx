@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
-import { act, cleanup, fireEvent, render, within, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, within } from "@testing-library/react";
 import MobileHostsScreen from "./MobileHostsScreen";
 import { useConnectionStore } from "@/stores/connectionStore";
 import { useFolderStore } from "@/stores/folderStore";
@@ -39,39 +39,14 @@ beforeEach(() => {
 });
 afterEach(cleanup);
 
-test("root sections use effective pins, cap recents by last use, and list each host once", () => {
-  const recent = Array.from({ length: 7 }, (_, i) => host(`recent-${i}`, { last_used_at: `2026-12-${10 + i}T12:00:00.000Z` }));
-  useConnectionStore.setState({ connections: [host("z-pin", { pinned: true }), ...recent, host("a-unused"), host("other-vault", { vault_id: "elsewhere" })] });
+test("host management stays flat, alphabetical, and vault scoped", () => {
+  useConnectionStore.setState({ connections: [host("z-pin", { pinned: true }), host("a-recent", { last_used_at: "2026-12-19" }), host("other", { vault_id: "elsewhere" })] });
   const { container } = render(<MobileHostsScreen />);
-  expect(container.querySelector("[data-mobile-hosts-scroll]")!.classList.contains("mobile-nav-scroll")).toBe(true);
-  const section = (key: string) => container.querySelector(`[data-mobile-host-section="${key}"]`)!;
-  expect(ids(section("pinned"))).toEqual(["z-pin"]);
-  expect(ids(section("recent"))).toEqual(["recent-6", "recent-5", "recent-4", "recent-3", "recent-2"]);
-  expect(ids(section("all"))).toEqual(["a-unused", "recent-0", "recent-1"]);
-  fireEvent.click(within(section("recent") as HTMLElement).getByText("recent-6"));
-  expect(connect).toHaveBeenCalledWith("recent-6");
-});
-
-test("empty pinned/recent sections are omitted; search stays flat", () => {
-  useConnectionStore.setState({ connections: [host("a"), host("z", { pinned: true })] });
-  const { container } = render(<MobileHostsScreen />);
-  expect(container.querySelector('[data-mobile-host-section="recent"]')).toBeNull();
-  act(() => useConnectionStore.setState({ connections: [host("a"), host("z")] }));
-  expect(container.querySelector('[data-mobile-host-section="pinned"]')).toBeNull();
-  act(() => useMobileNavStore.getState().setHostSearch("example"));
+  expect(ids(container)).toEqual(["a-recent", "z-pin"]);
   expect(container.querySelector("[data-mobile-host-section]")).toBeNull();
-  expect(ids(container)).toEqual(["a", "z"]);
-});
-
-test("team pin overrides are reactive", () => {
-  useTeamStore.setState({ teams: [{ id: "team" }] as never });
-  useVaultStore.setState({ vaults: [{ id: "team", name: "Team", teamId: "team" }], selectedVaultIds: ["team"] });
-  useConnectionStore.setState({ teamConnections: { team: [host("team-pin", { vault_id: "team", pinned: true }), host("personal-pin", { vault_id: "team" })] } });
-  useTeamObjectPrefsStore.setState({ prefs: { team: { "team-pin": { pinned: false }, "personal-pin": { pinned: true } } } as never });
-  const { container } = render(<MobileHostsScreen />);
-  expect(ids(container.querySelector('[data-mobile-host-section="pinned"]')!)).toEqual(["personal-pin"]);
-  act(() => useTeamObjectPrefsStore.setState({ prefs: {} }));
-  expect(ids(container.querySelector('[data-mobile-host-section="pinned"]')!)).toEqual(["team-pin"]);
+  expect(container.querySelector("[data-mobile-vault-categories]")).toBeNull();
+  fireEvent.click(within(container).getByText("a-recent"));
+  expect(connect).toHaveBeenCalledWith("a-recent");
 });
 
 test("root folder chips retain long-press and accessible actions; folder lists stay flat", async () => {
@@ -95,23 +70,13 @@ test("root folder chips retain long-press and accessible actions; folder lists s
   expect(container.querySelector("[data-mobile-folder]")?.textContent).toContain("Nested");
 });
 
-
-test("former tab chips appear only at root without search, and return after navigating home", async () => {
-  useFolderStore.setState({ folders: [folder("ChipRoot"), folder("ChipNested", "ChipRoot")] });
-  const { container } = render(<MobileHostsScreen />);
-  const chips = () => container.querySelector("[data-mobile-vault-categories]");
-  expect(chips()).not.toBeNull();
-  expect(container.querySelector("[data-more-page]")).toBeNull();
-  act(() => useMobileNavStore.getState().setHostSearch("server"));
-  expect(chips()).toBeNull();
-  act(() => useMobileNavStore.getState().setHostSearch(""));
-  expect(chips()).not.toBeNull();
-  fireEvent.click(within(container.querySelector('[data-mobile-folder-chip="ChipRoot"]') as HTMLElement).getByText("ChipRoot"));
-  await waitFor(() => expect(chips()).toBeNull());
-  act(() => useMobileNavStore.getState().setHostSearch("nested"));
-  expect(chips()).toBeNull();
-  act(() => useMobileNavStore.getState().setHostSearch(""));
-  expect(chips()).toBeNull();
-  fireEvent.click(within(container.querySelector("[data-folder-breadcrumb]") as HTMLElement).getByText("mobile.folders.home"));
-  await waitFor(() => expect(chips()).not.toBeNull());
+test("Groups opens the existing folder navigation with large rows", async () => {
+  useFolderStore.setState({ folders: [folder("GroupsRoot")] });
+  useConnectionStore.setState({ connections: [host("root"), host("filed", { folder_id: "GroupsRoot" })] });
+  const { container } = render(<MobileHostsScreen groups />);
+  expect(container.querySelector("[data-mobile-folder-chip]")).toBeNull();
+  expect(ids(container)).toEqual([]);
+  fireEvent.click(within(container.querySelector('[data-mobile-folder]') as HTMLElement).getByText("GroupsRoot"));
+  await act(async () => {});
+  expect(ids(container)).toEqual(["filed"]);
 });

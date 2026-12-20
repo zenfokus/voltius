@@ -7,14 +7,14 @@ import { useVaultStore } from "@/stores/vaultStore";
 import { leaveMobileTerminal, observeMobileNavigation, selectMobileTab, useMobileNavigation } from "./mobileNavigation";
 import BottomTabBar from "./BottomTabBar";
 import MobileConnectionsScreen from "./screens/MobileConnectionsScreen";
-import MobileVaultCategories from "./MobileVaultCategories";
+import MobileVaultsScreen from "./screens/MobileVaultsScreen";
 
 vi.mock("@iconify/react", () => ({ Icon: () => null }));
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({ t: (key: string) => key }),
   initReactI18next: { type: "3rdParty", init: () => {} },
 }));
-vi.mock("./MobileHeader", () => ({ default: () => null }));
+vi.mock("./MobileHeader", () => ({ default: () => null, HeaderActions: () => null }));
 vi.mock("./useOpenHost", () => ({ useOpenHost: () => openHost }));
 const openHost = vi.fn();
 let stop: () => void;
@@ -78,7 +78,7 @@ test("live cards follow status changes, filter pane sessions, and activate the t
   expect(useMobileNavigation.getState().connections).toBe(true);
 });
 
-test("recent terminals use shared ordering, selected vault scope, and host opening", () => {
+test("recent hosts use shared ordering, selected vault scope, and host opening", () => {
   useConnectionStore.setState({ connections: [
     { id: "old", name: "old", last_used_at: "2026-01-01" },
     { id: "new", name: "new", last_used_at: "2026-12-01" },
@@ -86,23 +86,21 @@ test("recent terminals use shared ordering, selected vault scope, and host openi
     { id: "ftp", name: "ftp", connection_type: "ftp", last_used_at: "2026-12-19" },
   ] as never });
   const view = render(<MobileConnectionsScreen />);
-  expect([...view.container.querySelectorAll("[data-mobile-recent-connection]")].map((e) => e.getAttribute("data-mobile-recent-connection"))).toEqual(["new", "old"]);
+  expect([...view.container.querySelectorAll("[data-mobile-recent-connection]")].map((e) => e.getAttribute("data-mobile-recent-connection"))).toEqual(["ftp", "new", "old"]);
   fireEvent.click(screen.getByText("new"));
   expect(openHost).toHaveBeenCalledWith("new");
 });
 
-test("Vault categories offer only Snippets and SFTP in one tap", () => {
-  const view = render(<MobileVaultCategories />);
-  const categories = view.container.querySelector("[data-mobile-vault-categories]")!;
-  expect(categories.querySelectorAll("button")).toHaveLength(2);
-  expect(categories.querySelector("[aria-expanded]")).toBeNull();
-  expect(view.container.querySelector("[data-more-page]")).toBeNull();
-  expect([...categories.querySelectorAll("[data-vault-category]")].map((el) => el.getAttribute("data-vault-category")))
-    .toEqual(["snippets", "sftp"]);
-  for (const tab of ["snippets", "sftp"]) {
-    fireEvent.click(categories.querySelector(`[data-vault-category="${tab}"]`)!);
-    expect(useMobileNavStore.getState().tab).toBe(tab);
-    expect(useMobileNavStore.getState().stack).toEqual([]);
+test("Vault categories open existing pages through the navigation stack", () => {
+  const view = render(<MobileVaultsScreen />);
+  expect(view.container.textContent).toContain("Introitus");
+  const categories = view.container.querySelector("[data-mobile-vault-list]")!;
+  const pages = ["groups", "hosts", "snippets", "keychain", "port-forwarding", "known-hosts", "logs"];
+  expect(categories.querySelectorAll("button")).toHaveLength(7);
+  for (const page of pages) {
+    fireEvent.click(categories.querySelector(`[data-vault-category="${page}"]`)!);
+    expect(useMobileNavStore.getState().stack.slice(-1)[0]).toEqual({ kind: ["hosts", "groups", "snippets"].includes(page) ? "vault-page" : "more-page", page });
+    useMobileNavStore.getState().pop();
   }
 });
 
@@ -166,4 +164,46 @@ test.each(["vaults", "connections", "settings"] as const)("%s icon is bundled SV
   expect(svg.querySelector('[fill="currentColor"]')).not.toBeNull();
   act(() => selectMobileTab(tab === "vaults" ? "settings" : "vaults"));
   expect(svg.querySelector('[fill="currentColor"]')).toBeNull();
+});
+
+test("Connections deduplicate live/pinned/recent hosts and cap recents", () => {
+  useSessionStore.setState({ sessions: [ssh] });
+  useConnectionStore.setState({ connections: [
+    { id: "c1", name: "live", pinned: true },
+    { id: "pin", name: "pin", pinned: true, last_used_at: "2026-12-19" },
+    ...Array.from({ length: 7 }, (_, i) => ({ id: `recent-${i}`, name: `recent-${i}`, last_used_at: `2026-12-${10 + i}` })),
+  ] as never });
+  const { container } = render(<MobileConnectionsScreen />);
+  expect([...container.querySelectorAll('[data-mobile-host-section="pinned"] [data-mobile-host]')].map((e) => e.getAttribute("data-mobile-host"))).toEqual(["pin"]);
+  expect([...container.querySelectorAll("[data-mobile-recent-connection]")].map((e) => e.getAttribute("data-mobile-recent-connection"))).toEqual(["recent-6", "recent-5", "recent-4", "recent-3", "recent-2"]);
+  expect(container.querySelectorAll('[data-mobile-host="c1"]')).toHaveLength(0);
+  fireEvent.click(screen.getByText("pin"));
+  expect(openHost).toHaveBeenCalledWith("pin");
+});
+
+test("single vault is static; multiple vaults expose the switch sheet and category search", () => {
+  useVaultStore.setState({ vaults: [{ id: "personal", name: "Personal" }] });
+  const { container } = render(<MobileVaultsScreen />);
+  expect(container.querySelector("[data-single-vault]")?.tagName).toBe("DIV");
+  expect(container.querySelector("button[data-mobile-vault-card]")).toBeNull();
+  act(() => useVaultStore.setState({ vaults: [{ id: "personal", name: "Personal" }, { id: "second", name: "Second" }] }));
+  fireEvent.click(container.querySelector("button[data-mobile-vault-card]")!);
+  expect(useMobileNavStore.getState().sheet).toEqual({ kind: "vault-switcher" });
+  fireEvent.change(screen.getByPlaceholderText("mobile.vaults.search"), { target: { value: "groups" } });
+  expect(container.querySelectorAll("[data-vault-category]")).toHaveLength(1);
+});
+
+test("Vault search finds scoped hosts by name, address and tags and opens them", () => {
+  useConnectionStore.setState({ connections: [
+    { id: "named", name: "needle", host: "one" },
+    { id: "address", name: "Address", host: "needle.example" },
+    { id: "tagged", name: "Tagged", host: "three", tags: ["needle"] },
+    { id: "other", name: "needle outside", host: "four", vault_id: "other" },
+  ] as never });
+  const { container } = render(<MobileVaultsScreen />);
+  expect(container.querySelectorAll("[data-mobile-host]")).toHaveLength(0);
+  fireEvent.change(screen.getByPlaceholderText("mobile.vaults.search"), { target: { value: "needle" } });
+  expect([...container.querySelectorAll("[data-mobile-host]")].map((e) => e.getAttribute("data-mobile-host"))).toEqual(["named", "address", "tagged"]);
+  fireEvent.click(screen.getByText("Tagged"));
+  expect(openHost).toHaveBeenCalledWith("tagged");
 });

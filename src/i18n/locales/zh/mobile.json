@@ -396,6 +396,14 @@
       "portForwarding": "端口转发设置",
       "sftp": "SFTP 设置",
       "hosts": "主机设置"
+    },
+    "vaults": {
+      "groups": "分组",
+      "keys": "密钥",
+      "private": "私人",
+      "team": "团队",
+      "readOnly": "只读",
+      "search": "在保险库中搜索"
     }
   }
 }

@@ -397,6 +397,14 @@
       "portForwarding": "Port-Forwarding-Einstellungen",
       "sftp": "SFTP-Einstellungen",
       "hosts": "Host-Einstellungen"
+    },
+    "vaults": {
+      "groups": "Gruppen",
+      "keys": "Schlüssel",
+      "private": "Privat",
+      "team": "Team",
+      "readOnly": "Nur lesen",
+      "search": "Im Vault suchen"
     }
   }
 }

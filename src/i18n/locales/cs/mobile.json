@@ -405,6 +405,14 @@
       "portForwarding": "Nastavení přesměrování portů",
       "sftp": "Nastavení SFTP",
       "hosts": "Nastavení hostitelů"
+    },
+    "vaults": {
+      "groups": "Skupiny",
+      "keys": "Klíče",
+      "private": "Soukromý",
+      "team": "Tým",
+      "readOnly": "Pouze čtení",
+      "search": "Hledat v trezoru"
     }
   }
 }

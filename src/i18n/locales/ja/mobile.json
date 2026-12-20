@@ -397,6 +397,14 @@
       "portForwarding": "ポート転送の設定",
       "sftp": "SFTPの設定",
       "hosts": "ホストの設定"
+    },
+    "vaults": {
+      "groups": "グループ",
+      "keys": "鍵",
+      "private": "個人",
+      "team": "チーム",
+      "readOnly": "読み取り専用",
+      "search": "保管庫内を検索"
     }
   }
 }

@@ -51,3 +51,9 @@ test.each(Object.entries(import.meta.glob("../../../i18n/locales/*/mobile.json",
       expect(mobile.settingsRows[id].trim()).not.toBe("");
     }
   });
+
+test.each(Object.entries(import.meta.glob("../../../i18n/locales/*/mobile.json", { eager: true })))
+  ("%s defines Vaults strings without fallback", (_path, module) => {
+    const labels = (module as { default: { mobile: { vaults: Record<string, string> } } }).default.mobile.vaults;
+    for (const key of ["groups", "keys", "private", "team", "readOnly", "search"]) expect(labels[key].trim()).not.toBe("");
+  });

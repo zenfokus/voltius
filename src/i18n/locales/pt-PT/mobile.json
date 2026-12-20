@@ -401,6 +401,14 @@
       "portForwarding": "Definições de reencaminhamento de portas",
       "sftp": "Definições de SFTP",
       "hosts": "Definições de hosts"
+    },
+    "vaults": {
+      "groups": "Grupos",
+      "keys": "Chaves",
+      "private": "Privado",
+      "team": "Equipa",
+      "readOnly": "Só de leitura",
+      "search": "Pesquisar no cofre"
     }
   }
 }

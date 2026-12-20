@@ -401,6 +401,14 @@
       "portForwarding": "Paramètres de redirection de ports",
       "sftp": "Paramètres SFTP",
       "hosts": "Paramètres des hôtes"
+    },
+    "vaults": {
+      "groups": "Groupes",
+      "keys": "Clés",
+      "private": "Privé",
+      "team": "Équipe",
+      "readOnly": "Lecture seule",
+      "search": "Rechercher dans le coffre"
     }
   }
 }

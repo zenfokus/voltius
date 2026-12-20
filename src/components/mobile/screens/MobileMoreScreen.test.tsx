@@ -89,7 +89,7 @@ test("all existing mobile settings sections keep their original destinations", (
 
 test("all More pages preserve their push destinations in grouped settings", () => {
   const { container } = render(<MobileMoreScreen />);
-  for (const page of ["keychain", "port-forwarding", "known-hosts", "members", "logs"]) {
+  for (const page of ["members"]) {
     fireEvent.click(container.querySelector(`[data-more-page="${page}"]`)!);
     expect(useMobileNavStore.getState().stack.slice(-1)[0]).toEqual({ kind: "more-page", page });
   }
@@ -160,17 +160,13 @@ test("terminal controls and connection settings occupy separate groups", () => {
     .toEqual(["extra-keys", "settings-terminal"]);
   expect(terminal.contains(screen.getByRole("switch", { name: i18n.t("mobile.terminalTopBar.snippetBar") }))).toBe(true);
   expect([...connections.querySelectorAll("[data-more-page]")].map((row) => row.getAttribute("data-more-page")))
-    .toEqual(["port-forwarding", "settings-portForwarding", "settings-sftp", "settings-hosts"]);
+    .toEqual(["settings-portForwarding", "sftp", "settings-sftp", "settings-hosts"]);
   expect(container.querySelectorAll("[data-settings-group]")).toHaveLength(6);
 });
 
 test("settings rows have distinct accessible labels from management pages and headings", () => {
   render(<MobileMoreScreen />);
   const open = vi.spyOn(useUIStore.getState(), "openSettings");
-  const tunnels = screen.getByRole("button", { name: i18n.t("mobile.morePages.portForwarding") });
-  expect(tunnels.getAttribute("data-more-page")).toBe("port-forwarding");
-  fireEvent.click(tunnels);
-  expect(useMobileNavStore.getState().stack.slice(-1)[0]).toEqual({ kind: "more-page", page: "port-forwarding" });
   for (const id of ["appearance", "terminal", "portForwarding", "sftp", "hosts"]) {
     const row = screen.getByRole("button", { name: i18n.t(`mobile.settingsRows.${id}`) });
     expect(row.getAttribute("data-more-page")).toBe(`settings-${id}`);
@@ -178,4 +174,13 @@ test("settings rows have distinct accessible labels from management pages and he
     fireEvent.click(row);
     expect(open).toHaveBeenLastCalledWith(id);
   }
+});
+
+test("vault management entries leave Settings and SFTP remains directly reachable", () => {
+  const { container } = render(<MobileMoreScreen />);
+  for (const page of ["keychain", "port-forwarding", "known-hosts", "logs"]) expect(container.querySelector(`[data-more-page="${page}"]`)).toBeNull();
+  fireEvent.click(container.querySelector('[data-more-page="vaults"]')!);
+  expect(useMobileNavStore.getState().sheet).toEqual({ kind: "vault-switcher" });
+  fireEvent.click(container.querySelector('[data-more-page="sftp"]')!);
+  expect(useMobileNavStore.getState().tab).toBe("sftp");
 });

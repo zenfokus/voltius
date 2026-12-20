@@ -397,6 +397,14 @@
       "portForwarding": "Port yönlendirme ayarları",
       "sftp": "SFTP ayarları",
       "hosts": "Ana makine ayarları"
+    },
+    "vaults": {
+      "groups": "Gruplar",
+      "keys": "Anahtarlar",
+      "private": "Özel",
+      "team": "Takım",
+      "readOnly": "Salt okunur",
+      "search": "Kasada ara"
     }
   }
 }

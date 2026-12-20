@@ -18,7 +18,6 @@ import { usePreviewReadOnly } from "@/hooks/useGreyedUnless";
 import { useMobileTerminalPreferences } from "../mobileTerminalPreferences";
 import { useTerminalFontSize } from "@/components/settings/sections/TerminalFontSizeSection";
 import type { MorePage } from "@/stores/mobileNavCore";
-import { PORT_FORWARDING_ICON } from "@/lib/conceptIcons";
 
 const settingsRowLabels: Partial<Record<SettingsSection, string>> = {
   appearance: "mobile.settingsRows.appearance",
@@ -93,6 +92,7 @@ export default function MobileGroupedSettings() {
           {signedIn && <p data-more-plan className="px-4 pb-3 text-xs text-(--t-text-dim)">{plan.line}</p>}
         </div>
         {settingRow("sync")}
+        <Row page="vaults" label={t("common.entity.vaults")} icon="lucide:vault" onClick={() => useMobileNavStore.getState().openSheet({ kind: "vault-switcher" })} />
         {vault && <Row page="vault-settings" label={t("mobile.vaultSettings.title")} detail={vault.name} icon="lucide:vault" onClick={() => push({ kind: "vault-settings", vaultId: vaultId! })} />}
         {moreRow("members", "members", "lucide:users-round")}
       </Group>
@@ -121,16 +121,13 @@ export default function MobileGroupedSettings() {
         {settingRow("terminal")}
       </Group>
       <Group id="connections-files" title={t("mobile.settingsGroups.connectionsFiles")}>
-        {moreRow("port-forwarding", "portForwarding", PORT_FORWARDING_ICON)}
         {settingRow("portForwarding")}
+        <Row page="sftp" label={t("mobile.tabBar.sftp")} icon="lucide:folder-open" onClick={() => useMobileNavStore.getState().setTab("sftp")} />
         {settingRow("sftp")}
         {settingRow("hosts")}
       </Group>
       <Group id="security" title={t("mobile.settingsGroups.security")}>
         {settingRow("account")}
-        {moreRow("keychain", "keychain", "lucide:key-round")}
-        {moreRow("known-hosts", "knownHosts", "lucide:fingerprint-pattern")}
-        {moreRow("logs", "logs", "lucide:scroll-text")}
       </Group>
       <Group id="other" title={t("mobile.settingsGroups.other")}>
         {settingRow("plugins")}

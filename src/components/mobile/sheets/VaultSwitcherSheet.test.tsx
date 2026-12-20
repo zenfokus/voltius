@@ -14,7 +14,8 @@ vi.mock("@/stores/vaultStore", () => ({
     selectedVaultIds: ["personal"], selectVaultOnly: vi.fn(), addVault: vi.fn(),
   }),
 }));
-vi.mock("@/stores/teamStore", () => ({ useTeamStore: (sel: (s: object) => unknown) => sel({ teams: [{ id: "t9", name: "Shared", owner_id: "x", role_ids: [] }] }) }));
+vi.mock("@/stores/teamStore", () => ({ useTeamStore: (sel: (s: object) => unknown) => sel({ teams: [{ id: "t9", name: "Shared", owner_id: "x", role_ids: ["reader"] }], rolesByTeam: { t9: [{ id: "reader", name: "Auditor", permissions: 0 }] } }) }));
+vi.mock("@/hooks/usePermission", () => ({ usePermissions: () => () => false }));
 vi.mock("@/hooks/useAccessibleVaultIds", () => ({ useOrphanVaultIds: () => ["ghost"] }));
 vi.mock("@/hooks/accessibleVaults", () => ({ unknownVaultLabel: (id: string) => `? ${id}` }));
 vi.mock("@/services/openVault", () => ({ openVault: h.openVault }));
@@ -60,4 +61,13 @@ test("a tap still switches vault", () => {
   expect(h.openVault).toHaveBeenCalledWith("v2", undefined);
   fireEvent.click(container.querySelector('[data-vault-entry="ghost"]')!);
   expect(h.openVault).toHaveBeenCalledWith("ghost", undefined);
+});
+
+test("large rows expose private/team, read-only state and active selection", () => {
+  const { container } = render(<VaultSwitcherSheet />);
+  expect(container.querySelector('[data-vault-switch-row][data-active] [data-vault-entry]')?.getAttribute("data-vault-entry")).toBe("personal");
+  expect(container.querySelector('[data-vault-entry="personal"]')?.textContent).toContain("mobile.vaults.private");
+  expect(container.querySelector('[data-vault-entry="t9"]')?.textContent).toContain("mobile.vaults.team");
+  expect(container.querySelector('[data-vault-entry="t9"]')?.textContent).toContain("Auditor");
+  expect(container.querySelector('[data-vault-entry="t9"]')?.textContent).toContain("mobile.vaults.readOnly");
 });

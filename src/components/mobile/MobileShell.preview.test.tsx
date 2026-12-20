@@ -10,7 +10,7 @@ vi.mock("@/services/teamVaultSync", () => ({ fetchTeamData: vi.fn(async () => {}
 
 vi.mock("./MobileSessionLayer", () => ({ default: ({ visible }: { visible: boolean }) => <div data-testid="session-layer" data-visible={visible} /> }));
 vi.mock("@/hooks/usePfToastBridge", () => ({ usePfToastBridge: () => {} }));
-vi.mock("./screens/MobileHostsScreen", () => ({ default: () => <Probe id="hosts" /> }));
+vi.mock("./screens/MobileVaultsScreen", () => ({ default: () => <Probe id="hosts" /> }));
 vi.mock("./screens/MobileSnippetsScreen", () => ({ default: () => <Probe id="snippets" /> }));
 vi.mock("./screens/MobileKeychainScreen", () => ({ default: () => <Probe id="keychain" /> }));
 vi.mock("./sheets/HostActionsSheet", () => ({ default: () => <Probe id="host-actions" /> }));

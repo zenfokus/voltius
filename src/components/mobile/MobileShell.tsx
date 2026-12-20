@@ -9,6 +9,7 @@ import VaultSwitcherSheet from "./sheets/VaultSwitcherSheet";
 import SyncSheet from "./sheets/SyncSheet";
 import MobileViewAsSheets from "./viewAs/MobileViewAsSheets";
 import NotificationsSheet from "./sheets/NotificationsSheet";
+import MobileVaultsScreen from "./screens/MobileVaultsScreen";
 import MobileHostsScreen from "./screens/MobileHostsScreen";
 import MobileHostEditScreen from "./screens/MobileHostEditScreen";
 import MobileSnippetsScreen from "./screens/MobileSnippetsScreen";
@@ -170,6 +171,13 @@ export default function MobileShell() {
     const panel = resolvePanelScreen(screen);
     return (
       <>
+        {screen.kind === "vault-page" && (
+          <div className="absolute inset-0 z-30 flex flex-col bg-(--t-bg-base)">
+            {screen.page === "snippets"
+              ? <><MobilePanelHeader title={t("common.entity.snippets")} /><MobileSnippetsScreen /></>
+              : <MobileHostsScreen groups={screen.page === "groups"} />}
+          </div>
+        )}
         {screen.kind === "host-edit" && <MobileHostEditScreen hostId={screen.hostId} placement={screen.placement} />}
         {screen.kind === "snippet-edit" && <MobileSnippetEditScreen snippetId={screen.snippetId} placement={screen.placement} draft={screen.draft} />}
         {screen.kind === "key-edit" && <MobileKeyEditScreen keyId={screen.keyId} mode={screen.mode} />}
@@ -232,7 +240,7 @@ export default function MobileShell() {
                 unmounting them would drop a live terminal or an SFTP connection. */}
             {!terminalVisible && tab !== "sftp" && !blockedTeamVault && (
               <div className="absolute inset-0 flex flex-col bg-(--t-bg-base)" style={{ overflow: "clip" }} data-mobile-tab-screen>
-                {tab === "hosts" && tabScreen && (connectionsTab ? <MobileConnectionsScreen /> : <MobileHostsScreen />)}
+                {tab === "hosts" && tabScreen && (connectionsTab ? <MobileConnectionsScreen /> : <MobileVaultsScreen />)}
                 {tab === "snippets" && <MobilePanelHeader title={t("mobile.navigation.vaults")} backLabel={t("mobile.navigation.vaults")} onBack={() => selectMobileTab("vaults")} />}
                 {tab === "snippets" && tabScreen && <MobileSnippetsScreen />}
                 {tab === "more" && tabScreen && <MobileMoreScreen />}

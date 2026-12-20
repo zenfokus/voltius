@@ -393,6 +393,14 @@
       "portForwarding": "連接埠轉送設定",
       "sftp": "SFTP 設定",
       "hosts": "主機設定"
+    },
+    "vaults": {
+      "groups": "群組",
+      "keys": "金鑰",
+      "private": "私人",
+      "team": "團隊",
+      "readOnly": "唯讀",
+      "search": "搜尋保管庫"
     }
   }
 }

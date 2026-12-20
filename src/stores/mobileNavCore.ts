@@ -10,6 +10,7 @@ export type MorePage = "keychain" | "port-forwarding" | "known-hosts" | "members
 export type VaultSettingsPage = "share" | "members" | "roles" | "security";
 
 export type MobileScreen =
+  | { kind: "vault-page"; page: "hosts" | "groups" | "snippets" }
   | { kind: "host-edit"; hostId?: string; placement?: NewObjectPlacement }
   | { kind: "account" }
   | { kind: "snippet-edit"; snippetId?: string; placement?: NewObjectPlacement; draft?: SnippetDraft }

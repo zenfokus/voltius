@@ -39,3 +39,9 @@ export function leaveMobileTerminal() {
     useMobileNavigation.setState({ connections: returnConnections, docked: hasSessions() });
   }
 }
+
+/** Category pages retain their Vaults root when dismissed. */
+export function openVaultCategory(page: "hosts" | "groups" | "snippets" | "keychain" | "port-forwarding" | "known-hosts" | "logs") {
+  useMobileNavStore.getState().push(page === "hosts" || page === "groups" || page === "snippets"
+    ? { kind: "vault-page", page } : { kind: "more-page", page });
+}

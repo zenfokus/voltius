@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { useSessionStore } from "@/stores/sessionStore";
 import { animate, SESSION_MOTION } from "@/lib/motion";
 import MobileSessionView from "./MobileSessionView";
@@ -7,6 +7,18 @@ import { useMobileSessions } from "./useMobileSessions";
 
 /** Always mounted in MobileShell; `visible` only toggles visibility so xterm state survives. */
 export default function MobileSessionLayer({ visible }: { visible: boolean }) {
+  const rootRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!visible || !document.documentElement.hasAttribute("data-android")) return;
+    const root = rootRef.current;
+    return () => {
+      const selection = window.getSelection();
+      // Do not clear selection made in another screen when the hidden layer unmounts.
+      if (root && selection && (root.contains(selection.anchorNode) || root.contains(selection.focusNode))) {
+        selection.removeAllRanges();
+      }
+    };
+  }, [visible]);
   const activeSessionId = useSessionStore((s) => s.activeSessionId);
   const sessions = useMobileSessions();
   const wrappers = useRef(new Map<string, HTMLDivElement>());
@@ -48,6 +60,7 @@ export default function MobileSessionLayer({ visible }: { visible: boolean }) {
 
   return (
     <div
+      ref={rootRef}
       data-mobile-session-layer
       className={`absolute inset-0 ${visible ? "" : "invisible pointer-events-none"}`}
       style={{ overflow: "clip", overscrollBehavior: "contain" }}

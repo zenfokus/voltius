@@ -69,8 +69,10 @@ test("live cards follow status changes, filter pane sessions, and activate the t
   const view = render(<MobileConnectionsScreen />);
   expect(view.container.querySelector(".overflow-y-auto")!.classList.contains("mobile-nav-scroll")).toBe(true);
   expect(view.container.querySelectorAll("[data-mobile-live-session]")).toHaveLength(2);
+  expect(view.container.querySelector('[data-mobile-live-session="s1"] [data-row-status]')?.getAttribute("data-row-status")).toBe("on");
   act(() => useSessionStore.setState({ sessions: [{ ...ssh, status: "disconnected" }] }));
   expect(screen.getByText("mobile.navigation.status.disconnected")).toBeTruthy();
+  expect(view.container.querySelector('[data-mobile-live-session="s1"] [data-row-status]')?.getAttribute("data-row-status")).toBe("off");
   fireEvent.click(screen.getByText("server"));
   expect(useSessionStore.getState().activeSessionId).toBe("s1");
   expect(useMobileNavStore.getState().tab).toBe("terminal");
@@ -176,7 +178,8 @@ test("Connections deduplicate live/pinned/recent hosts and cap recents", () => {
   const { container } = render(<MobileConnectionsScreen />);
   expect([...container.querySelectorAll('[data-mobile-host-section="pinned"] [data-mobile-host]')].map((e) => e.getAttribute("data-mobile-host"))).toEqual(["pin"]);
   expect([...container.querySelectorAll("[data-mobile-recent-connection]")].map((e) => e.getAttribute("data-mobile-recent-connection"))).toEqual(["recent-6", "recent-5", "recent-4", "recent-3", "recent-2"]);
-  expect(container.querySelectorAll('[data-mobile-host="c1"]')).toHaveLength(0);
+  expect(container.querySelectorAll('[data-mobile-host="c1"]')).toHaveLength(1);
+  expect(container.querySelectorAll('[data-mobile-host-section="pinned"] [data-mobile-host="c1"], [data-mobile-host-section="recent"] [data-mobile-host="c1"]')).toHaveLength(0);
   fireEvent.click(screen.getByText("pin"));
   expect(openHost).toHaveBeenCalledWith("pin");
 });
@@ -206,4 +209,37 @@ test("Vault search finds scoped hosts by name, address and tags and opens them",
   expect([...container.querySelectorAll("[data-mobile-host]")].map((e) => e.getAttribute("data-mobile-host"))).toEqual(["named", "address", "tagged"]);
   fireEvent.click(screen.getByText("Tagged"));
   expect(openHost).toHaveBeenCalledWith("tagged");
+});
+
+test("Connections host cards show avatars, endpoint and explicit live/off edges", () => {
+  useSessionStore.setState({ sessions: [{ ...ssh, connectedUsername: "deploy" }] });
+  useConnectionStore.setState({ connections: [
+    { id: "c1", name: "server", host: "10.0.0.1", username: "root", port: 22 },
+    { id: "pin", name: "NAS", host: "nas.lan", username: "admin", port: 22, pinned: true },
+    { id: "recent", name: "Staging", host: "staging.lan", username: "ci", port: 22, last_used_at: "2026-12-20" },
+  ] as never });
+  const { container } = render(<MobileConnectionsScreen />);
+  expect(screen.getByText("deploy@10.0.0.1")).toBeTruthy();
+  expect(screen.getByText("admin@nas.lan")).toBeTruthy();
+  expect(screen.getByText("ci@staging.lan")).toBeTruthy();
+  for (const [id, status] of [["c1", "on"], ["pin", "off"], ["recent", "off"]]) {
+    const row = container.querySelector(`[data-mobile-host="${id}"]`)!;
+    expect(row.querySelector("[data-row-status]")?.getAttribute("data-row-status")).toBe(status);
+    expect(row.querySelector(".select-none")).toBeTruthy();
+  }
+});
+
+test("empty Connections explains live/recent sections and omits pinned", () => {
+  const { container } = render(<MobileConnectionsScreen />);
+  expect(screen.getByText("mobile.terminalScreen.noActiveSessions")).toBeTruthy();
+  expect(screen.getByText("mobile.navigation.noRecentConnections")).toBeTruthy();
+  expect(container.querySelector('[data-mobile-host-section="pinned"]')).toBeNull();
+});
+
+test("Settings icon is three horizontal sliders with round knobs", () => {
+  const { container } = render(<BottomTabBar />);
+  const svg = container.querySelector('[data-mobile-tab="settings"] svg')!;
+  expect(svg.getAttribute("viewBox")).toBe("0 0 24 24");
+  expect(svg.getAttribute("stroke-width")).toBe("1.7");
+  expect([...svg.querySelectorAll("circle")].map((c) => [c.getAttribute("cx"), c.getAttribute("cy"), c.getAttribute("r")])).toEqual([["9", "6", "2"], ["15", "12", "2"], ["9", "18", "2"]]);
 });

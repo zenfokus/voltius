@@ -104,14 +104,14 @@ test("draft bar floats above navigation only while the sheet is closed", () => {
 });
 
 
-test("terminal overlay preserves the session layer, exits to Connections, and docks only after exit", async () => {
+test("terminal overlay preserves the session layer, exits to Connections, and docks only in Vaults/Settings", async () => {
   stopPreview();
   useSessionStore.setState({ sessions: [{ id: "live", connectionId: "host", connectionName: "live-host", type: "ssh", status: "connected" }], activeSessionId: "live" });
   const view = render(<MobileShell />);
   expect(view.container.querySelector("[data-mobile-session-dock]")).toBeNull();
   const layer = screen.getByTestId("session-layer");
   act(() => selectMobileTab("connections"));
-  fireEvent.click(view.container.querySelector('[data-mobile-live-session="live"]')!);
+  fireEvent.click(view.container.querySelector('[data-mobile-live-session="live"] button')!);
   await waitFor(() => expect(layer.getAttribute("data-visible")).toBe("true"));
   await waitFor(() => expect(view.container.querySelector("[data-mobile-tab-bar]")).toBeNull());
   expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-nav-visible")).toBe(false);
@@ -119,6 +119,10 @@ test("terminal overlay preserves the session layer, exits to Connections, and do
   fireEvent.click(view.container.querySelector("[data-mobile-terminal-exit]")!);
   await waitFor(() => expect(view.container.querySelector("[data-mobile-connections]")).not.toBeNull());
   expect(screen.getByTestId("session-layer")).toBe(layer);
+  expect(view.container.querySelector("[data-mobile-session-dock]")).toBeNull();
+  expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-dock-visible")).toBe(false);
+  act(() => selectMobileTab("vaults"));
+  await waitFor(() => expect(screen.getByTestId("hosts")).toBeTruthy());
   const dock = view.container.querySelector<HTMLElement>("[data-mobile-session-dock]")!;
   expect(dock).not.toBeNull();
   expect(view.container.querySelector("[data-mobile-shell]")!.hasAttribute("data-mobile-nav-visible")).toBe(true);
@@ -130,7 +134,13 @@ test("terminal overlay preserves the session layer, exits to Connections, and do
   expect(dock.nextElementSibling!.hasAttribute("data-mobile-tab-bar")).toBe(true);
   expect(view.container.querySelector("[data-mobile-tab-content]")!.className).toContain("min-h-0");
   expect(dock.hasAttribute("data-snackbar-anchor")).toBe(true);
-  fireEvent.click(view.container.querySelector("[data-mobile-session-dock]")!);
+  act(() => selectMobileTab("settings"));
+  await waitFor(() => expect(view.container.querySelector("[data-mobile-grouped-settings]")).not.toBeNull());
+  expect(view.container.querySelector("[data-mobile-session-dock]")).not.toBeNull();
+  act(() => selectMobileTab("connections"));
+  await waitFor(() => expect(view.container.querySelector("[data-mobile-connections]")).not.toBeNull());
+  expect(view.container.querySelector("[data-mobile-session-dock]")).toBeNull();
+  fireEvent.click(view.container.querySelector('[data-mobile-live-session="live"] button')!);
   await waitFor(() => expect(layer.getAttribute("data-visible")).toBe("true"));
   act(() => { expect(window.__voltiusBack?.()).toBe(true); });
   await waitFor(() => expect(view.container.querySelector("[data-mobile-connections]")).not.toBeNull());

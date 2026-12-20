@@ -19,16 +19,16 @@ export default function MobileConnectionsScreen() {
   const available = connections.filter((c) => inScope(c) && !liveHostIds.has(c.id));
   const pinned = available.filter((c) => isPinned(c, "connection"));
   const recent = recentlyUsed(available.filter((c) => !isPinned(c, "connection")), RECENT_HOSTS_CAP);
-  const renderHost = (c: (typeof connections)[number]) => <MobileVaultHostRow key={c.id} connection={c} />;
+  const renderHost = (c: (typeof connections)[number]) => <MobileVaultHostRow key={c.id} connection={c} status="off" />;
   return (
     <div className="flex-1 flex flex-col overflow-hidden" data-mobile-connections>
       <MobileHeader title={t("mobile.navigation.connections")} />
       <div className="mobile-nav-scroll flex-1 overflow-y-auto">
         <MobileSectionHeading label={t("mobile.navigation.liveSessions")} />
-        <div className="px-4">
+        <section data-mobile-host-section="live">
           {sessions.map((session) => <MobileSessionCard key={session.id} session={session} />)}
-          {!sessions.length && <p className="text-sm text-(--t-text-dim)">{t("mobile.terminalScreen.noActiveSessions")}</p>}
-        </div>
+          {!sessions.length && <p className="px-4 text-sm text-(--t-text-dim)">{t("mobile.terminalScreen.noActiveSessions")}</p>}
+        </section>
         {pinned.length > 0 && <section data-mobile-host-section="pinned">
           <MobileSectionHeading label={t("mobile.hostsScreen.pinned")} />
           {pinned.map(renderHost)}

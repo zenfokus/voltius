@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Icon } from "@iconify/react";
 import { useTranslation } from "react-i18next";
 import { useHostPingStore } from "@/stores/hostPingStore";
@@ -10,6 +11,12 @@ import { databaseSubtitle, isDatabaseProtocol } from "@/utils/connectionType";
 import type { Connection } from "@/types";
 import MobileListRow from "./MobileListRow";
 
+/** Rendering data only; session cards need no persisted credentials or metadata. */
+export type HostCardConnection = Pick<Connection,
+  "id" | "name" | "host" | "port" | "username" | "connection_type" |
+  "serial_port" | "icon" | "distro" | "database" | "ping_disabled"
+>;
+
 /** The card edge replaces the corner dot: green reachable, grey unreachable, nothing while unknown. */
 function hostEdgeStatus(ping: string | undefined): "on" | "off" | undefined {
   return ping === "up" ? "on" : ping === "down" ? "off" : undefined;
@@ -21,12 +28,17 @@ export default function MobileHostRow({
   pingEnabled,
   onConnect,
   onActions,
+  status,
+  trailing,
 }: {
-  c: Connection;
+  c: HostCardConnection;
   pinned: boolean;
   pingEnabled: boolean;
   onConnect: (id: string) => void;
-  onActions: (id: string) => void;
+  onActions?: (id: string) => void;
+  /** Explicit connection state overrides reachability for session/shortcut cards. */
+  status?: "on" | "off";
+  trailing?: ReactNode;
 }) {
   const { t } = useTranslation();
   const pingStatus = useHostPingStore((s) => s.statuses[c.id]);
@@ -38,7 +50,7 @@ export default function MobileHostRow({
   const named = !!c.name?.trim();
   const name = connectionDisplayName(c);
   // Unnamed hosts already show "user@host" as their display name — don't repeat it.
-  const subtitle = isDatabaseProtocol(c) ? databaseSubtitle(c) : named ? `${c.username ? `${c.username}@` : ""}${c.host}${c.port !== 22 ? `:${c.port}` : ""}` : "";
+  const subtitle = !c.host ? "" : isDatabaseProtocol(c) ? databaseSubtitle(c) : named ? `${c.username ? `${c.username}@` : ""}${c.host}${c.port !== 22 ? `:${c.port}` : ""}` : "";
   const latency = showPingDot && pingStatus === "up" && pingLatency !== undefined ? `${pingLatency} ms` : null;
 
   return (
@@ -47,11 +59,11 @@ export default function MobileHostRow({
       id={c.id}
       name={name}
       onTap={() => onConnect(c.id)}
-      onLong={() => onActions(c.id)}
+      onLong={onActions ? () => onActions(c.id) : undefined}
       actionsLabel={t("common.action.moreOptions")}
-      onActions={() => onActions(c.id)}
+      onActions={onActions ? () => onActions(c.id) : undefined}
       variant="card"
-      status={showPingDot ? hostEdgeStatus(pingStatus) : undefined}
+      status={status ?? (showPingDot ? hostEdgeStatus(pingStatus) : undefined)}
       leading={<ConnectionAvatar connection={c} size={40} radius={10} />}
       title={
         <>
@@ -62,7 +74,7 @@ export default function MobileHostRow({
         </>
       }
       subtitle={<PreviewSubtitle type="connection" id={c.id}>{subtitle}</PreviewSubtitle>}
-      trailing={latency && <span data-mobile-host-latency className="shrink-0 tabular-nums text-xs font-medium text-(--t-text-dim)">{latency}</span>}
+      trailing={trailing ?? (latency && <span data-mobile-host-latency className="shrink-0 tabular-nums text-xs font-medium text-(--t-text-dim)">{latency}</span>)}
     />
   );
 }

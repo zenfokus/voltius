@@ -143,7 +143,7 @@ export default function MobileShell() {
   useBackInterceptor(navTab === "terminal" && !top && !sheet, leaveMobileTerminal);
   useBackInterceptor(connectionsTab && !top && !sheet, () => selectMobileTab("vaults"));
   const dockSession = sessions.find((session) => session.id === activeSessionId) ?? sessions[0];
-  const dockVisible = docked && tabBarVisible && !!dockSession && !blockedTeamVault;
+  const dockVisible = docked && !connectionsTab && tabBarVisible && !!dockSession && !blockedTeamVault;
   const terminalVisible = tab === "terminal" && tabScreen;
   // SFTP tab is always-mounted (below) so its connections/cwd survive tab switches; this only gates visibility.
   const sftpVisible = !terminalVisible && tab === "sftp" && tabScreen;

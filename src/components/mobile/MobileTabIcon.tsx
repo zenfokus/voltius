@@ -6,7 +6,7 @@ export default function MobileTabIcon({ tab, active }: {
   const detail = active ? "var(--m-surface-3)" : "currentColor";
   return (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-      stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"
+      stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"
       strokeLinejoin="round" aria-hidden="true" focusable="false"
       data-mobile-tab-icon={active ? "filled" : "outline"}>
       {tab === "vaults" && <>
@@ -22,11 +22,10 @@ export default function MobileTabIcon({ tab, active }: {
         <path d="m7 9 3 3-3 3m6 0h4" stroke={detail} />
       </>}
       {tab === "settings" && <>
-        <path d="m10 3-.5 2-2 .9-1.9-.5-2 3.2L5 10v3l-1.4 1.4 2 3.2 1.9-.5 2 .9.5 2h4l.5-2 2-.9 1.9.5 2-3.2L19 13v-3l1.4-1.4-2-3.2-1.9.5-2-.9L14 3Z"
-          fill={active ? "currentColor" : "none"} />
-        <g stroke={detail}>
-          <path d="M8 10h8M8 14h8M10 8.5v3M14 12.5v3" />
-        </g>
+        <path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10" />
+        {[{ cx: 9, cy: 6 }, { cx: 15, cy: 12 }, { cx: 9, cy: 18 }].map((point) => (
+          <circle key={point.cy} {...point} r="2" fill={active ? "currentColor" : "none"} />
+        ))}
       </>}
     </svg>
   );

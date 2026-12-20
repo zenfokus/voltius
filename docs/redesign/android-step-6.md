@@ -1,6 +1,6 @@
 # Android-Redesign · Etappe 6: Vaults und Connections
 
-Stand: Etappe 6/6 Vaults und Connections · nächster Schritt: Android-Build und Geräteprüfung durch Nutzer · 2026-12-20
+Stand: Etappe 6/6 Vaults und Connections, Dock-/Karten-/Auswahl-Nachbesserung · nächster Schritt: Android-Build und Geräteprüfung durch Nutzer · 2026-12-20
 
 ## Alltag
 
@@ -72,3 +72,30 @@ alle sieben Kategorien und Zurück, Ordnernavigation, Suche, SFTP über Settings
 Connections mit Sitzung/Pins/mehr als fünf Recents und überlappenden Hosts.
 Insbesondere Schriftumbruch, Touch-Ziele und Abstand zur schwebenden Navigation
 prüfen. Sichtbare App-Bezeichnung: Introitus.
+
+## Nachbesserung: Connections, Settings-Icon und Terminalauswahl
+
+- Connections verwendet für Live-Sitzungen dieselbe `MobileHostRow` wie Hosts,
+  Angepinnt und Zuletzt: Avatar, Sitzungs-/Hostname und bekannter Endpunkt.
+  Verbundene Sitzungen erhalten eine grüne Kante; andere Zustände und
+  Schnellstartkarten eine graue, unabhängig vom Reachability-Ping.
+  Sitzungen ohne gespeicherten Host bleiben mit Name und Status erreichbar;
+  unbekannte Endpunkte werden nicht erfunden. Tipp aktiviert die bestehende
+  Sitzung; Kurzstartkarten behalten Verbinden und Hostaktionen.
+- Dock ausschließlich außerhalb von Connections; Vaults und Settings behalten
+  das Dock nach Verlassen des Terminals. Dock-Ausblendung entfernt auch dessen
+  Scroll-Abstand über den vorhandenen `data-mobile-dock-visible`-Mechanismus.
+- Live und Zuletzt behalten übersetzte Leerhinweise; Angepinnt nur bei Inhalt.
+- Settings-Icon: drei horizontale Schieberegler mit runden Knöpfen, 24er
+  ViewBox, Strichstärke 1.7 und runde Linienenden; dasselbe Motiv im Mockup.
+- Beim Verbergen/Schließen des Terminal-Layers auf Android wird eine dort
+  verankerte DOM-Auswahl mit `removeAllRanges()` gelöscht. Auswahl in anderen
+  Screens und auf anderen Plattformen bleibt erhalten; Terminals bleiben
+  gemountet. Kein globaler Blur-Handler, keine Änderung an Clipboard/Xterm.
+- Gezielter Prüflauf: fünf Dateien / 45 Tests bestanden; Typprüfung bestanden.
+  Gesamter Mobile-Regressionslauf: 79 Dateien / 642 Tests bestanden
+  (`npx --no-install vitest run src/components/mobile --maxWorkers=2`).
+  Navigation nach abschließender Bereinigung separat: 20 Tests bestanden.
+  `npx --no-install tsc --noEmit`, Diff- und Duplikatprüfung bestanden.
+- Android-Build und Prüfung der nativen Copy/Share-Leiste am Gerät ausstehend,
+  einschließlich Terminal verlassen, Dock-Rückkehr und Auswahl in anderen Tabs.

@@ -114,7 +114,7 @@
       "upgradeTeamsPlain": "Přejít na Teams",
       "manageBilling": "Spravovat fakturaci",
       "viewAllPlans": "Zobrazit všechny tarify",
-      "signInToSync": "Přihlásit se do Introitus",
+      "signInToSync": "Přihlásit se do Terminion",
       "signOutConfirm": "Odhlásit se? Váš šifrovaný trezor bude z tohoto zařízení odstraněn a po opětovném přihlášení znovu synchronizován.",
       "signOut": "Odhlásit se"
     },
@@ -396,7 +396,7 @@
       "other": "Ostatní",
       "font": "Písmo terminálu",
       "all": "Všechna nastavení",
-      "about": "O aplikaci Introitus",
+      "about": "O aplikaci Terminion",
       "connectionsFiles": "Připojení a soubory"
     },
     "settingsRows": {

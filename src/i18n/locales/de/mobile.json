@@ -114,7 +114,7 @@
       "upgradeTeamsPlain": "Auf Teams upgraden",
       "manageBilling": "Abrechnung verwalten",
       "viewAllPlans": "Alle Tarife ansehen",
-      "signInToSync": "Bei Introitus anmelden",
+      "signInToSync": "Bei Terminion anmelden",
       "signOutConfirm": "Abmelden? Dein verschlüsselter Tresor wird von diesem Gerät entfernt und wieder synchronisiert, wenn du dich erneut anmeldest.",
       "signOut": "Abmelden"
     },
@@ -388,7 +388,7 @@
       "other": "Sonstiges",
       "font": "Terminal-Schrift",
       "all": "Alle Einstellungen",
-      "about": "Über Introitus",
+      "about": "Über Terminion",
       "connectionsFiles": "Verbindungen & Dateien"
     },
     "settingsRows": {

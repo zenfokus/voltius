@@ -22,7 +22,7 @@ test.each(Object.entries(bundles))("%s supplies all grouped settings labels", (_
   const groups = (bundle.mobile as { settingsGroups: Record<string, string> }).settingsGroups;
   expect(Object.keys(groups).sort()).toEqual(["about", "account", "all", "appearance", "connectionsFiles", "font", "other", "security", "terminal"]);
   for (const label of Object.values(groups)) expect(label.trim()).not.toBe("");
-  expect(groups.about).toContain("Introitus");
+  expect(groups.about).toContain("Terminion");
 });
 
 

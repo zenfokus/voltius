@@ -7,7 +7,7 @@
       "sqlitePath": "Database file",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "Browse…",
-      "urlInvalid": "Not a connection URL Introitus can read. Use postgres://, mysql://, mariadb://, sqlserver:// or sqlite:.",
+      "urlInvalid": "Not a connection URL Terminion can read. Use postgres://, mysql://, mariadb://, sqlserver:// or sqlite:.",
       "urlNamedInstance": "SQL Server named instances listen on a dynamic port: add the instance's port to the URL.",
       "pgpassImport": "Import from .pgpass",
       "pgpassDesktopOnly": "Reading .pgpass works in the desktop app only.",
@@ -38,11 +38,11 @@
       "caInvalid": "Not a PEM certificate: it must start with -----BEGIN CERTIFICATE-----.",
       "caNeedsVerify": "Only used when the certificate is verified.",
       "clientCertificate": "Client certificate",
-      "clientHint": "For servers that ask Introitus to prove who it is. The certificate is saved with the host; the private key is saved in the vault like a password.",
+      "clientHint": "For servers that ask Terminion to prove who it is. The certificate is saved with the host; the private key is saved in the vault like a password.",
       "clientCertField": "Certificate",
       "clientKey": "Private key",
       "clientKeyInvalid": "Not an unencrypted PEM private key: it must start with -----BEGIN PRIVATE KEY----- (or RSA / EC PRIVATE KEY).",
-      "clientCertUnsupported": "{{engine}} doesn't take client certificates in Introitus.",
+      "clientCertUnsupported": "{{engine}} doesn't take client certificates in Terminion.",
       "clientCertNeedsTls": "Only used when TLS is on.",
       "sectionSafety": "Safety",
       "environmentLabel": "Environment",
@@ -53,7 +53,7 @@
         "production": "Production"
       },
       "readOnly": "Read-only",
-      "readOnlyHint": "Blocks changes made from Introitus. Only a read-only database account guarantees it.",
+      "readOnlyHint": "Blocks changes made from Terminion. Only a read-only database account guarantees it.",
       "test": "Test",
       "testTitle": "Open a connection with these settings, then close it",
       "testSucceeded": "Connected to {{name}}.",
@@ -886,7 +886,7 @@
         },
         "own": {
           "monitor": "Monitor",
-          "workspace": "Introitus",
+          "workspace": "Terminion",
           "workspaceTip": "This window's connection to {{database}}"
         },
         "column": {
@@ -1238,7 +1238,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite can't make this change in place: the table needs rebuilding by hand, so no SQL is written for it",
-        "sqliteRebuildLoses": "Rebuilding this SQLite table would lose {{features}}, which Introitus can't carry over yet. Make this change in SQL instead.",
+        "sqliteRebuildLoses": "Rebuilding this SQLite table would lose {{features}}, which Terminion can't carry over yet. Make this change in SQL instead.",
         "generatedColumn": "Generated and identity column changes aren't scripted: make them by hand",
         "unnamedConstraint": "An unnamed constraint can't be dropped by name: no SQL is written for it",
         "indexNotRebuilt": "Index {{name}} uses {{method}} and isn't rebuilt by the SQL",
@@ -1407,7 +1407,7 @@
         "transaction": "Commit or roll back the open transaction first.",
         "identitySqlite": "SQLite numbers a column itself only when it is an INTEGER PRIMARY KEY",
         "identityMssql": "SQL Server can't add or remove identity on an existing column",
-        "notEditable": "Introitus can't edit this yet; it stays as it is.",
+        "notEditable": "Terminion can't edit this yet; it stays as it is.",
         "commentSqlite": "SQLite has no comments",
         "onePrimaryKey": "The table already has a primary key",
         "pickTableFirst": "Pick the referenced table first",

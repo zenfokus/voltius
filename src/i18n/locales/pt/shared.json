@@ -35,11 +35,11 @@
           "phone": "Celular",
           "new": "novo",
           "encrypted": "criptografado",
-          "caption": "Sincronização em tempo real pelo Introitus Cloud · criptografia de ponta a ponta, sem configuração"
+          "caption": "Sincronização em tempo real pelo Terminion Cloud · criptografia de ponta a ponta, sem configuração"
         }
       },
       "teams": {
-        "title": "Traga sua equipe para o Introitus",
+        "title": "Traga sua equipe para o Terminion",
         "titleTeam": "Com o Teams você compartilha isso com seus colegas",
         "body": "Compartilhe hosts, chaves e terminais ao vivo com seus colegas. Criptografia de ponta a ponta, sincronizado em tempo real. Grátis por 14 dias.",
         "benefits": {
@@ -278,16 +278,16 @@
     },
     "deleteAccount": {
       "action": "Excluir conta",
-      "actionSub": "Exclui permanentemente sua conta Introitus na nuvem e os dados dela",
-      "title": "Excluir sua conta Introitus?",
-      "message": "Isso exclui permanentemente sua conta na nuvem, seu cofre criptografado e todos os dados de sincronização do servidor Introitus. Você também sai de todas as equipes das quais é membro. Isso não pode ser desfeito.",
+      "actionSub": "Exclui permanentemente sua conta Terminion na nuvem e os dados dela",
+      "title": "Excluir sua conta Terminion?",
+      "message": "Isso exclui permanentemente sua conta na nuvem, seu cofre criptografado e todos os dados de sincronização do servidor Terminion. Você também sai de todas as equipes das quais é membro. Isso não pode ser desfeito.",
       "deviceNote": "Em seguida, este dispositivo é desconectado e a cópia local dos seus hosts, chaves e snippets é apagada, como ao sair. As cópias nos seus outros dispositivos não são removidas remotamente.",
       "subscriptionNote": "Sua assinatura é cancelada junto com a conta: ela não será renovada e você não será cobrado novamente.",
       "typeToConfirm": "Digite {{target}} para confirmar",
       "confirm": "Excluir conta",
       "deleting": "Excluindo…",
       "deletedTitle": "Conta excluída",
-      "deleted": "Sua conta Introitus foi excluída.",
+      "deleted": "Sua conta Terminion foi excluída.",
       "failed": "Não foi possível excluir sua conta (erro {{status}}). Tente novamente mais tarde ou entre em contato com o suporte.",
       "ownsTeamWithMembers": "Você é o único proprietário de uma equipe que ainda tem outros membros ({{teams}}). Torne outro membro proprietário, remova os membros ou exclua a equipe e tente novamente.",
       "subscriptionCancelFailed": "Não foi possível cancelar sua assinatura, então sua conta não foi excluída. Tente novamente em alguns minutos ou entre em contato com o suporte."
@@ -300,13 +300,13 @@
     },
     "vaultHistory": {
       "title": "Histórico do cofre",
-      "subtitle": "Versões criptografadas no Introitus Cloud · últimos 30 dias",
+      "subtitle": "Versões criptografadas no Terminion Cloud · últimos 30 dias",
       "settingsSub": "Recupere hosts, chaves e snippets excluídos ou alterados nos últimos 30 dias",
       "close": "Fechar",
       "today": "Hoje",
       "yesterday": "Ontem",
       "older": "Mais antigos",
-      "mobileSubtitle": "Introitus Cloud · 30 dias",
+      "mobileSubtitle": "Terminion Cloud · 30 dias",
       "whenTitle": "{{day}}, {{time}}",
       "spanToToday": "{{day}} às {{time}} → hoje",
       "spanToNow": "{{day}} às {{time}} → agora",
@@ -328,7 +328,7 @@
       "confirmBody": "Todos os seus dispositivos serão atualizados. Você pode desfazer pelo histórico.",
       "cancel": "Cancelar",
       "restore": "Restaurar",
-      "empty": "Ainda não há versões. O Introitus Cloud guarda uma sempre que este cofre é sincronizado.",
+      "empty": "Ainda não há versões. O Terminion Cloud guarda uma sempre que este cofre é sincronizado.",
       "unreadable": "Esta versão foi criptografada com uma chave que este dispositivo não tem mais, por isso não pode ser exibida.",
       "noChanges": "Nada mudou desde esta versão.",
       "loadFailed": "Não foi possível carregar o histórico do cofre: {{error}}",

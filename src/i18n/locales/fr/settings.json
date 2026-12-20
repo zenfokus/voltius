@@ -341,13 +341,13 @@
           "desc": "Ouvre votre coffre au lancement sans le demander. Tant que l'option est activée, le mot de passe est enregistré dans le trousseau système de cet appareil, où, sous Linux et Windows, d'autres programmes exécutés sous votre compte peuvent le lire. Désactivez-la pour le saisir à chaque lancement.",
           "enableTitle": "Mémoriser votre mot de passe principal",
           "enableBody": "Saisissez votre mot de passe principal pour l'enregistrer dans le trousseau système de cet appareil.",
-          "systemAuthNeedsIt": "Nécessite « Mémoriser le mot de passe principal » sur cet appareil. Sinon, Introitus demande votre mot de passe principal au lancement et après le verrouillage du coffre ; seul l'écran de verrouillage s'ouvre avec l'authentification système.",
+          "systemAuthNeedsIt": "Nécessite « Mémoriser le mot de passe principal » sur cet appareil. Sinon, Terminion demande votre mot de passe principal au lancement et après le verrouillage du coffre ; seul l'écran de verrouillage s'ouvre avec l'authentification système.",
           "removeFailed": "Impossible de retirer le mot de passe principal du trousseau système.",
           "storeFailed": "Impossible d'enregistrer le mot de passe principal dans le trousseau système."
         },
         "title": "Sécurité de session",
         "autoLockLabel": "Verrouillage automatique après inactivité",
-        "autoLockDesc": "Verrouille Introitus après cette durée d'inactivité, ou dès que vous quittez l'application.",
+        "autoLockDesc": "Verrouille Terminion après cette durée d'inactivité, ou dès que vous quittez l'application.",
         "timeout": {
           "never": "Jamais",
           "5min": "5 minutes",
@@ -361,18 +361,18 @@
           "immediately": "Immédiatement"
         },
         "needsSystemAuth": "Activez l'authentification système pour verrouiller un compte sans mot de passe principal.",
-        "immediateVaultWarning": "Avec « Verrouiller le coffre », quitter Introitus même un instant ferme vos sessions ouvertes. « Verrouiller l'écran » les garde actives.",
+        "immediateVaultWarning": "Avec « Verrouiller le coffre », quitter Terminion même un instant ferme vos sessions ouvertes. « Verrouiller l'écran » les garde actives.",
         "policy": {
           "timeout": "Imposé par {{teams}} : au plus {{duration}}.",
-          "timeoutImmediately": "Imposé par {{teams}} : verrouillage dès que vous quittez Introitus.",
+          "timeoutImmediately": "Imposé par {{teams}} : verrouillage dès que vous quittez Terminion.",
           "vault": "Imposé par {{teams}} : « Verrouiller le coffre » obligatoire."
         },
         "lockAction": {
           "label": "Au verrouillage",
           "vault": "Verrouiller le coffre (fermer les sessions)",
           "screen": "Verrouiller l'écran (garder les sessions)",
-          "vaultDesc": "Retire la clé du coffre de la mémoire. Les sessions ouvertes se ferment et Introitus se recharge.",
-          "screenDesc": "Masque Introitus pendant que les sessions, redirections de ports et transferts continuent."
+          "vaultDesc": "Retire la clé du coffre de la mémoire. Les sessions ouvertes se ferment et Terminion se recharge.",
+          "screenDesc": "Masque Terminion pendant que les sessions, redirections de ports et transferts continuent."
         },
         "systemAuth": {
           "toggle": "Déverrouiller avec l'authentification système",
@@ -387,7 +387,7 @@
           "keyProtection": {
             "hardware": "Liée au TPM de cet appareil.",
             "software": "Liée à Windows Hello. Cet appareil n'a pas de TPM utilisable : Windows garde donc la clé en logiciel.",
-            "unknown": "Liée à Windows Hello. Introitus n'a pas pu vérifier si le TPM détient la clé."
+            "unknown": "Liée à Windows Hello. Terminion n'a pas pu vérifier si le TPM détient la clé."
           },
           "bindNow": "Lier maintenant",
           "tpmRequired": "Votre équipe exige une clé Windows Hello protégée par le TPM ; la clé de cet appareil est conservée dans le logiciel.",
@@ -462,7 +462,7 @@
         "errorSamePassword": "Le nouveau mot de passe doit être différent de l'actuel",
         "successMsg": "Mot de passe modifié avec succès.",
         "successNote": "Vous êtes toujours connecté. Les entrées de votre coffre-fort sont inchangées.",
-        "deviceUnlockDropped": "{{method}} ne peut plus déverrouiller Introitus sur cet appareil : le nouveau mot de passe n'a pas pu y être enregistré. Déverrouillez une fois avec votre mot de passe maître pour le réactiver.",
+        "deviceUnlockDropped": "{{method}} ne peut plus déverrouiller Terminion sur cet appareil : le nouveau mot de passe n'a pas pu y être enregistré. Déverrouillez une fois avec votre mot de passe maître pour le réactiver.",
         "done": "Terminé",
         "changing": "Modification…",
         "changeBtn": "Changer le mot de passe"
@@ -511,7 +511,7 @@
         "subOff": "Demander un code ou une clé d'accès lors de la connexion sur un nouvel appareil",
         "subOn": "Activée. La connexion sur un nouvel appareil demande une seconde étape",
         "intro": "Après votre mot de passe principal, la connexion sur un nouvel appareil demandera une seconde étape. Choisissez-en une ; vous pourrez ajouter l'autre plus tard.",
-        "introDevices": "L'activation déconnecte vos autres appareils. Il leur faut une version récente de Introitus pour se reconnecter.",
+        "introDevices": "L'activation déconnecte vos autres appareils. Il leur faut une version récente de Terminion pour se reconnecter.",
         "continue": "Continuer",
         "scan": "Scannez ce code avec votre application d'authentification, ou saisissez-y la clé ci-dessous.",
         "qrLabel": "Code QR pour votre application d'authentification",
@@ -539,7 +539,7 @@
         "passkey": "Clé d'accès",
         "passkeys": "Clés d'accès",
         "passkeySub": "Empreinte, visage ou clé de sécurité, via votre navigateur",
-        "passkeyIntro": "Introitus ouvre votre navigateur pour créer la clé d'accès, puis vous ramène ici.",
+        "passkeyIntro": "Terminion ouvre votre navigateur pour créer la clé d'accès, puis vous ramène ici.",
         "passkeyName": "Nom, par exemple Portable",
         "passkeyCreate": "Continuer dans le navigateur",
         "passkeyAdd": "Ajouter une clé d'accès",
@@ -559,7 +559,7 @@
       },
       "lockVault": {
         "label": "Verrouiller maintenant",
-        "sub": "Verrouille Introitus avec l'action choisie ci-dessus"
+        "sub": "Verrouille Terminion avec l'action choisie ci-dessus"
       },
       "signOut": {
         "label": "Se déconnecter du compte cloud",
@@ -632,7 +632,7 @@
           "mdm": "Configuration gérée (MDM)",
           "auditLogs": "Journaux d'audit locaux",
           "cloudSync": "Synchronisation cloud, même si vos appareils ne sont jamais en ligne en même temps",
-          "cloudBackup": "Sauvegarde chiffrée sur Introitus Cloud",
+          "cloudBackup": "Sauvegarde chiffrée sur Terminion Cloud",
           "crossDeviceSessions": "Sessions partagées entre vos appareils",
           "unlimitedVaults": "Coffres-forts privés illimités",
           "terminalSharing_one": "Partage de terminal : 1 session, 1 invité",
@@ -669,10 +669,10 @@
       }
     },
     "diagnostics": {
-      "intro": "Un problème avec Introitus ? Créez un rapport et envoyez-le au développeur — cela aide à traquer les bugs difficiles à reproduire.",
+      "intro": "Un problème avec Terminion ? Créez un rapport et envoyez-le au développeur — cela aide à traquer les bugs difficiles à reproduire.",
       "troubleshootingTitle": "Dépannage",
       "verboseLabel": "Journalisation détaillée (cette session)",
-      "verboseSub": "Enregistre des détails supplémentaires pour aider à diagnostiquer les problèmes. Revient à la normale au redémarrage de Introitus.",
+      "verboseSub": "Enregistre des détails supplémentaires pour aider à diagnostiquer les problèmes. Revient à la normale au redémarrage de Terminion.",
       "verboseHint": "La journalisation détaillée est activée. Pour capturer le problème :\n1. Reproduisez le problème maintenant\n2. Revenez ici et créez un rapport de bug",
       "reportTitle": "Rapport de bug",
       "createButton": "Créer un rapport de bug",
@@ -680,7 +680,7 @@
       "createdButton": "Rapport enregistré",
       "reportSub": "Inclut les journaux de l'application et les infos système. N'inclut jamais vos mots de passe, clés ou le contenu du terminal.",
       "whatsIncluded": "Que contient le rapport ?",
-      "includedBody": "Inclus :\n• Journaux de l'application (ce que faisait Introitus, avec les valeurs sensibles retirées)\n• Version de l'application, système d'exploitation et extensions actives\nNON inclus :\n• Mots de passe, contenu du coffre-fort ou clés privées\n• Sortie du terminal ou tout ce que vous avez tapé\nLe rapport est enregistré sur votre ordinateur. Rien n'est envoyé automatiquement — vous choisissez où le partager.",
+      "includedBody": "Inclus :\n• Journaux de l'application (ce que faisait Terminion, avec les valeurs sensibles retirées)\n• Version de l'application, système d'exploitation et extensions actives\nNON inclus :\n• Mots de passe, contenu du coffre-fort ou clés privées\n• Sortie du terminal ou tout ce que vous avez tapé\nLe rapport est enregistré sur votre ordinateur. Rien n'est envoyé automatiquement — vous choisissez où le partager.",
       "toastSaved": "Rapport enregistré — {{name}}",
       "toastError": "Impossible de créer le rapport : {{reason}}",
       "toastGenericError": "Une erreur s'est produite."
@@ -688,8 +688,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "Bureau uniquement : les clients MCP joignent Introitus par un socket local sur votre ordinateur.",
-        "sub": "Permet aux clients MCP locaux (comme Claude Code) d'exécuter des commandes, de lire, écrire et supprimer des fichiers sur tous les hôtes de votre coffre ainsi que sur cet ordinateur, de créer, modifier ou supprimer des connexions, clés et identités enregistrées, d'exécuter vos snippets enregistrés sur ces hôtes, d'autoriser des clés d'hôte SSH, de lire les commandes que vous avez saisies, de voir, annuler ou relancer vos transferts de fichiers, de voir lesquels de vos hôtes enregistrés sont joignables, de réorganiser vos onglets de terminal et vos panneaux divisés, de gérer les membres et les invitations de votre équipe, de partager vos sessions de terminal avec votre équipe ou d'en céder le contrôle, de lire et modifier tous les réglages de l'application, et de lire votre abonnement, via un socket privé. L'approbation a lieu dans ce client, pas dans Introitus. Désactivé par défaut. Il peut aussi installer, mettre à jour et supprimer des plugins, et exporter ou importer vos objets enregistrés.",
+        "desktopOnly": "Bureau uniquement : les clients MCP joignent Terminion par un socket local sur votre ordinateur.",
+        "sub": "Permet aux clients MCP locaux (comme Claude Code) d'exécuter des commandes, de lire, écrire et supprimer des fichiers sur tous les hôtes de votre coffre ainsi que sur cet ordinateur, de créer, modifier ou supprimer des connexions, clés et identités enregistrées, d'exécuter vos snippets enregistrés sur ces hôtes, d'autoriser des clés d'hôte SSH, de lire les commandes que vous avez saisies, de voir, annuler ou relancer vos transferts de fichiers, de voir lesquels de vos hôtes enregistrés sont joignables, de réorganiser vos onglets de terminal et vos panneaux divisés, de gérer les membres et les invitations de votre équipe, de partager vos sessions de terminal avec votre équipe ou d'en céder le contrôle, de lire et modifier tous les réglages de l'application, et de lire votre abonnement, via un socket privé. L'approbation a lieu dans ce client, pas dans Terminion. Désactivé par défaut. Il peut aussi installer, mettre à jour et supprimer des plugins, et exporter ou importer vos objets enregistrés.",
         "running": "Actif",
         "quickSetup": {
           "title": "Configuration rapide",
@@ -709,7 +709,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "Exécutez ceci une fois pour enregistrer Introitus auprès de Claude Code. Le serveur doit être activé ci-dessus pour qu'un client puisse se connecter.",
+            "claudeCode": "Exécutez ceci une fois pour enregistrer Terminion auprès de Claude Code. Le serveur doit être activé ci-dessus pour qu'un client puisse se connecter.",
             "mcpServers": "Ajoutez ce bloc à claude_desktop_config.json (Claude Desktop) ou .cursor/mcp.json (Cursor, Cline, Windsurf). Le serveur doit être activé ci-dessus pour qu'un client puisse se connecter.",
             "vscode": "Ajoutez ce bloc à .vscode/mcp.json. VS Code utilise « servers », pas « mcpServers » — coller un bloc au format Cursor ici ne charge rien, silencieusement.",
             "opencode": "Ajoutez ce bloc à opencode.json (projet) ou ~/.config/opencode/opencode.json (global)."
@@ -752,8 +752,8 @@
           "apply": "Appliquer",
           "later": "Plus tard",
           "applyFailed": "Impossible de reprendre {{count}} entrées. Elles restent dans la liste.",
-          "removed": "Supprimée de {{manager}}. La délier ? La copie dans Introitus reste.",
-          "conflict": "Modifié aussi dans Introitus",
+          "removed": "Supprimée de {{manager}}. La délier ? La copie dans Terminion reste.",
+          "conflict": "Modifié aussi dans Terminion",
           "fields": {
             "username": "Nom d'utilisateur",
             "password": "Mot de passe",
@@ -772,7 +772,7 @@
         "pluginInstallReview": "Désactive l'écran de consentement affiché avant l'installation d'un plugin. Un plugin qui demande une permission sensible l'affiche quand même.",
         "sessionTimeout": "Désactive ou allonge le verrouillage automatique.",
         "lockAction": "Passe à un verrouillage d'écran qui garde la clé du coffre en mémoire.",
-        "systemAuthUnlock": "Permet à la connexion de l'appareil de déverrouiller Introitus, la clé du coffre restant dans le trousseau système pendant le verrouillage."
+        "systemAuthUnlock": "Permet à la connexion de l'appareil de déverrouiller Terminion, la clé du coffre restant dans le trousseau système pendant le verrouillage."
       }
     },
     "about": {
@@ -792,7 +792,7 @@
       },
       "autoDownload": {
         "title": "Téléchargement automatique des mises à jour",
-        "desc": "Télécharger les nouvelles versions en arrière-plan. Introitus les recherche dans tous les cas."
+        "desc": "Télécharger les nouvelles versions en arrière-plan. Terminion les recherche dans tous les cas."
       },
       "whatsNew": {
         "title": "Afficher les nouveautés après les mises à jour",
@@ -809,7 +809,7 @@
       "reportBug": "Signaler un bug"
     },
     "sync": {
-      "voltiusCloud": "Introitus Cloud",
+      "voltiusCloud": "Terminion Cloud",
       "local": {
         "pairSub": "Synchronisez avec un autre appareil de votre réseau, sans compte.",
         "title": "Synchronisation locale",
@@ -838,7 +838,7 @@
       },
       "notConnected": {
         "title": "Non connecté",
-        "sub": "Introitus Cloud garde vos appareils synchronisés même lorsqu'ils ne sont pas en ligne en même temps, avec une sauvegarde chiffrée. Avec un compte gratuit, vos appareils s'associent automatiquement.",
+        "sub": "Terminion Cloud garde vos appareils synchronisés même lorsqu'ils ne sont pas en ligne en même temps, avec une sauvegarde chiffrée. Avec un compte gratuit, vos appareils s'associent automatiquement.",
         "signIn": "Se connecter"
       },
       "providersTitle": "Plugins de synchronisation",
@@ -916,9 +916,9 @@
           "unreadable": "Sa copie est endommagée et illisible"
         },
         "hint": {
-          "unavailable": "En général temporaire. Introitus réessaie à la prochaine synchronisation.",
-          "undecryptable": "Cet appareil utilise peut-être encore une ancienne clé de coffre. Ouvrez Introitus dessus pour qu'il envoie une nouvelle copie, ou retirez-le ici si vous ne l'utilisez plus.",
-          "unreadable": "Ouvrez Introitus sur cet appareil pour qu'il envoie une nouvelle copie, ou retirez-le ici si vous ne l'utilisez plus."
+          "unavailable": "En général temporaire. Terminion réessaie à la prochaine synchronisation.",
+          "undecryptable": "Cet appareil utilise peut-être encore une ancienne clé de coffre. Ouvrez Terminion dessus pour qu'il envoie une nouvelle copie, ou retirez-le ici si vous ne l'utilisez plus.",
+          "unreadable": "Ouvrez Terminion sur cet appareil pour qu'il envoie une nouvelle copie, ou retirez-le ici si vous ne l'utilisez plus."
         },
         "changed": "Modifié {{time}}",
         "lastSynced": "Lu {{time}}",
@@ -1105,11 +1105,11 @@
       },
       "deepLinkInstall": {
         "title": "Installer ce plugin ?",
-        "body": "Ce lien installe un plugin. Un plugin exécute du code dans Introitus avec les permissions listées ci-dessous.",
+        "body": "Ce lien installe un plugin. Un plugin exécute du code dans Terminion avec les permissions listées ci-dessous.",
         "summary": "{{name}} {{version}} par {{author}}",
         "source": "Depuis le catalogue {{source}}.",
         "action": "Installer",
-        "failed": "Ce lien ne désigne aucun plugin que Introitus puisse installer"
+        "failed": "Ce lien ne désigne aucun plugin que Terminion puisse installer"
       },
       "permissionModal": {
         "installTitle": "Installer {{name}} ?",
@@ -1143,7 +1143,7 @@
           "hostExec": { "label": "Exécuter n'importe quelle commande sur vos hôtes", "description": "Exécuter n'importe quelle commande, en votre nom, sur tout hôte ouvert et sur cet ordinateur, et lire sa sortie. C'est un accès shell complet : il peut lire des secrets, modifier la configuration et détruire définitivement des données." },
           "audit": { "label": "Enregistrer des événements d'audit", "description": "Ajouter à votre journal d'audit des entrées décrivant ses actions. Pour un hôte d'un coffre d'équipe, ces entrées sont également envoyées au serveur de cette équipe." },
           "auditRead": { "label": "Lire le journal d'activité", "description": "Lire le journal d'activité de cet appareil, y compris les hôtes contactés, les fichiers touchés et les actions des autres plugins. Lorsqu'une équipe est nommée, cela lit aussi le journal côté serveur de cette équipe — l'activité de chacun de ses membres." },
-          "mcpContribute": { "label": "Exposer des outils aux agents IA externes", "description": "Permet à ce plugin d'ajouter ses propres commandes au serveur MCP de Introitus, afin que tout agent IA externe connecté puisse les exécuter — avec les autorisations de ce plugin." },
+          "mcpContribute": { "label": "Exposer des outils aux agents IA externes", "description": "Permet à ce plugin d'ajouter ses propres commandes au serveur MCP de Terminion, afin que tout agent IA externe connecté puisse les exécuter — avec les autorisations de ce plugin." },
           "vaultsRead": { "label": "Voir vos coffres", "description": "Voir les noms de vos coffres, y compris les coffres d'équipe, et leur organisation." },
           "vaultsWrite": { "label": "Créer et supprimer des coffres", "description": "Créer, renommer et supprimer vos coffres. Supprimer un coffre peut supprimer tout ce qu'il contient." },
           "foldersRead": { "label": "Voir vos dossiers", "description": "Voir les dossiers dans lesquels vous classez hôtes, clés, redirections de ports et snippets." },
@@ -1180,7 +1180,7 @@
           "settingsRead": { "label": "Lire les réglages", "description": "Voir chaque réglage de l'application et sa valeur actuelle." },
           "settingsWrite": { "label": "Modifier les réglages", "description": "Modifier n'importe quel réglage, y compris ceux qui désactivent une protection." },
           "accountRead": { "label": "Lire votre abonnement", "description": "Voir votre formule, votre essai, vos sièges et votre facturation." },
-          "pluginsManage": { "label": "Gérer les plugins", "description": "Installer, mettre à jour, supprimer, activer et désactiver des plugins, et ajouter des sources de marketplace. Un plugin installé exécute du code dans Introitus avec les permissions qu'il déclare." },
+          "pluginsManage": { "label": "Gérer les plugins", "description": "Installer, mettre à jour, supprimer, activer et désactiver des plugins, et ajouter des sources de marketplace. Un plugin installé exécute du code dans Terminion avec les permissions qu'il déclare." },
           "importExportRead": { "label": "Exporter vos données", "description": "Exporter connexions, identités, clés SSH, snippets et règles de redirection de ports. Un export contenant des mots de passe ou des clés privées ne sort que chiffré." },
           "importExportWrite": { "label": "Importer des données", "description": "Importer connexions, identités, clés SSH, snippets et règles de redirection de ports dans un coffre. Rien d'existant n'est écrasé." },
           "databaseRead": { "label": "Voir vos bases de données ouvertes", "description": "Lister les onglets de base de données ouverts et lire leurs schémas : tables, vues et types de colonnes. Ne lit jamais les données des tables." },
@@ -1203,7 +1203,7 @@
     "devices": {
       "fileAccess": {
         "title": "Accès aux fichiers",
-        "enable": { "title": "Laisser mes appareils ouvrir des fichiers sur cet ordinateur", "desc": "Vos autres appareils Introitus peuvent parcourir les dossiers ci-dessous depuis SFTP. Désactivé par défaut." },
+        "enable": { "title": "Laisser mes appareils ouvrir des fichiers sur cet ordinateur", "desc": "Vos autres appareils Terminion peuvent parcourir les dossiers ci-dessous depuis SFTP. Désactivé par défaut." },
         "folders": "Dossiers partagés",
         "addFolder": "Ajouter un dossier",
         "noFolders": "Ajoutez un dossier pour le partager avec vos appareils.",
@@ -1277,9 +1277,9 @@
     "hosts": {
       "sshLinks": {
         "title": "Liens ssh://",
-        "toggle": "Ouvrir les liens ssh:// avec Introitus",
-        "desc": "Les liens comme ssh://user@host:22 ouvrent la connexion rapide préremplie ; vous appuyez toujours sur Connecter. Désactiver retire Introitus comme gestionnaire pour votre compte utilisateur.",
-        "overridden": "Windows envoie les liens ssh:// à une autre application choisie dans Paramètres › Applications › Applications par défaut. Réinitialisez ce choix pour que Introitus les ouvre.",
+        "toggle": "Ouvrir les liens ssh:// avec Terminion",
+        "desc": "Les liens comme ssh://user@host:22 ouvrent la connexion rapide préremplie ; vous appuyez toujours sur Connecter. Désactiver retire Terminion comme gestionnaire pour votre compte utilisateur.",
+        "overridden": "Windows envoie les liens ssh:// à une autre application choisie dans Paramètres › Applications › Applications par défaut. Réinitialisez ce choix pour que Terminion les ouvre.",
         "unsupported": {
           "store": "La version Microsoft Store ne peut pas prendre les liens ssh:// : Windows tient les applications du Store à l'écart de ce réglage. L'installateur de voltius.app le peut.",
           "platform": "Non disponible sur macOS."
@@ -1350,14 +1350,14 @@
       },
       "persistentSessions": {
         "title": "Sessions persistantes",
-        "desc": "Maintient votre shell et vos processus actifs lors des déconnexions en enveloppant le shell distant dans tmux (repli sur screen). Nécessite tmux ou screen sur l'hôte. Peut être remplacé par hôte, sous Avancé dans les paramètres de la connexion. Si l'hôte n'a pas tmux, Introitus peut installer le sien (sans root) depuis les paramètres de l'hôte."
+        "desc": "Maintient votre shell et vos processus actifs lors des déconnexions en enveloppant le shell distant dans tmux (repli sur screen). Nécessite tmux ou screen sur l'hôte. Peut être remplacé par hôte, sous Avancé dans les paramètres de la connexion. Si l'hôte n'a pas tmux, Terminion peut installer le sien (sans root) depuis les paramètres de l'hôte."
       },
       "tmuxAutoUpdate": {
-        "title": "Mettre à jour automatiquement le tmux de Introitus",
-        "desc": "Sur les hôtes où Introitus a installé tmux, installe les nouvelles versions à la connexion. Les sessions en cours gardent leur version jusqu'à leur fin. Chaque téléchargement est vérifié avec la somme de contrôle fournie avec cette version de Introitus. Désactivez pour ne mettre à jour que depuis les paramètres de l'hôte."
+        "title": "Mettre à jour automatiquement le tmux de Terminion",
+        "desc": "Sur les hôtes où Terminion a installé tmux, installe les nouvelles versions à la connexion. Les sessions en cours gardent leur version jusqu'à leur fin. Chaque téléchargement est vérifié avec la somme de contrôle fournie avec cette version de Terminion. Désactivez pour ne mettre à jour que depuis les paramètres de l'hôte."
       },
       "voltiusTmux": {
-        "title": "tmux installé par Introitus",
+        "title": "tmux installé par Terminion",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "{{pin}} disponible",
         "stillUsed_one": "{{old}} encore utilisé par {{count}} session, supprimé à sa fin",
@@ -1390,7 +1390,7 @@
       "sshConfig": {
         "switch": {
           "title": "Synchroniser en continu depuis ~/.ssh/config",
-          "desc": "Les hôtes de votre config sont créés et tenus à jour dans Introitus, sur tous vos ordinateurs. Utile quand un outil génère la config (gcloud, MDM…)."
+          "desc": "Les hôtes de votre config sont créés et tenus à jour dans Terminion, sur tous vos ordinateurs. Utile quand un outil génère la config (gcloud, MDM…)."
         },
         "vault": {
           "title": "Coffre",
@@ -1406,9 +1406,9 @@
         },
         "off": {
           "title": "Désactiver la synchronisation continue ?",
-          "message_one": "L'hôte géré reste dans Introitus et devient un hôte normal : il ne suivra plus ~/.ssh/config, sur aucun de vos ordinateurs.",
-          "message_many": "Les {{count}} hôtes gérés restent dans Introitus et deviennent des hôtes normaux : ils ne suivront plus ~/.ssh/config, sur aucun de vos ordinateurs.",
-          "message_other": "Les {{count}} hôtes gérés restent dans Introitus et deviennent des hôtes normaux : ils ne suivront plus ~/.ssh/config, sur aucun de vos ordinateurs.",
+          "message_one": "L'hôte géré reste dans Terminion et devient un hôte normal : il ne suivra plus ~/.ssh/config, sur aucun de vos ordinateurs.",
+          "message_many": "Les {{count}} hôtes gérés restent dans Terminion et deviennent des hôtes normaux : ils ne suivront plus ~/.ssh/config, sur aucun de vos ordinateurs.",
+          "message_other": "Les {{count}} hôtes gérés restent dans Terminion et deviennent des hôtes normaux : ils ne suivront plus ~/.ssh/config, sur aucun de vos ordinateurs.",
           "confirm": "Désactiver"
         },
         "dialog": {
@@ -1526,7 +1526,7 @@
         "label": "Sessions persistantes"
       },
       "tmuxAutoUpdate": {
-        "label": "Mettre à jour automatiquement le tmux de Introitus"
+        "label": "Mettre à jour automatiquement le tmux de Terminion"
       },
       "detachedSessionTtl": {
         "label": "Fermer les sessions détachées inactives"

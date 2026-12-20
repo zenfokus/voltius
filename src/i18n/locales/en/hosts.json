@@ -50,7 +50,7 @@
       "inUseByOverflow_one": "In use by {{name}} + {{count}} other",
       "inUseByOverflow_other": "In use by {{name}} + {{count}} others",
       "filesSuffix": "files",
-      "knockProtected": "Knock-protected. Probed only after Introitus knocks.",
+      "knockProtected": "Knock-protected. Probed only after Terminion knocks.",
       "knockWindowOpen": "Knock window open",
       "knockProtectedShort": "knock-protected"
     },

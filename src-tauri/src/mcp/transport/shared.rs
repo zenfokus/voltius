@@ -91,7 +91,7 @@ fn locked_refusal(method: &str, locked: bool, id: &Value) -> Option<Value> {
         protocol::error(
             Some(id.clone()),
             -32001,
-            "locked: Introitus is locked; unlock the app to continue",
+            "locked: Terminion is locked; unlock the app to continue",
         )
     })
 }

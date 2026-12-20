@@ -117,7 +117,7 @@
       "groupNotImported": "Não importado",
       "viaJump": "via {{hosts}}",
       "teamKeysWarning": "Estas chaves privadas serão compartilhadas com todos os membros de {{team}}.",
-      "newerBackup": "Este backup foi criado por uma versão mais recente do Introitus. O que esta versão não reconhece fica de fora. Atualize o Introitus para importar tudo.",
+      "newerBackup": "Este backup foi criado por uma versão mais recente do Terminion. O que esta versão não reconhece fica de fora. Atualize o Terminion para importar tudo.",
       "notice": {
         "pattern": "Padrão: aplicado a hosts correspondentes, não importado por conta própria",
         "match": "Bloco de correspondência: não suportado, ignorado",
@@ -136,7 +136,7 @@
     "userData": {
       "import": {
         "openFileLabel": "Abrir Arquivo…",
-        "placeholder": "Cole um JSON de configurações do usuário Introitus aqui, ou solte um arquivo…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Cole um JSON de configurações do usuário Terminion aqui, ou solte um arquivo…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "Encontrada {{count}} seção de configurações",
         "foundSections_other": "Encontradas {{count}} seções de configurações",
         "foundSections_many": "Encontradas {{count}} seções de configurações",
@@ -185,7 +185,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Cole o JSON do Introitus aqui, ou solte um arquivo .json…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Cole o JSON do Terminion aqui, ou solte um arquivo .json…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "Planilha",
@@ -242,7 +242,7 @@
     },
     "passwordManagers": {
       "chip": "Gerenciador de senhas",
-      "hint": "O Introitus lê as entradas uma vez pela CLI do gerenciador e guarda uma cópia no seu cofre. Nunca fica conectado.",
+      "hint": "O Terminion lê as entradas uma vez pela CLI do gerenciador e guarda uma cópia no seu cofre. Nunca fica conectado.",
       "loading": "Lendo entradas…",
       "missing": "{{cli}} não está instalado ou não está no PATH.",
       "signedOut": "Entre uma vez em um terminal e tente de novo:",
@@ -255,9 +255,9 @@
       "noEntries": "Nenhuma entrada correspondente.",
       "alreadyImported": "já importado",
       "importSelected": "Importar selecionados ({{count}})",
-      "imported": "{{count}} objetos importados. O Introitus avisará sobre mudanças posteriores no {{manager}}.",
+      "imported": "{{count}} objetos importados. O Terminion avisará sobre mudanças posteriores no {{manager}}.",
       "pickManager": "Escolha um gerenciador de senhas para ler as entradas.",
-      "totpSkipped": "Segredos TOTP deixados de fora: {{count}}. O Introitus só aceita um segredo Base32 ou um link otpauth://totp.",
+      "totpSkipped": "Segredos TOTP deixados de fora: {{count}}. O Terminion só aceita um segredo Base32 ou um link otpauth://totp.",
       "desktopOnly": "Importar de um gerenciador de senhas exige o app para desktop: ele lê as entradas pela CLI do gerenciador (op, bw ou pass-cli), que celulares não têm.",
       "lockedPass": "O Proton Pass está bloqueado ou inacessível. Execute pass-cli session unlock (ou pass-cli info) em um terminal e tente novamente."
     }

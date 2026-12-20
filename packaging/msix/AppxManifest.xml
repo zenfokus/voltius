@@ -23,7 +23,7 @@
     ProcessorArchitecture="{{ARCH}}" />
 
   <Properties>
-    <DisplayName>Introitus</DisplayName>
+    <DisplayName>Terminion</DisplayName>
     <PublisherDisplayName>{{PUBLISHER_DISPLAY_NAME}}</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -40,7 +40,7 @@
   <Applications>
     <Application Id="Voltius" Executable="voltius.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="Introitus"
+        DisplayName="Terminion"
         Description="Local-first SSH, SFTP and serial client"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
@@ -61,7 +61,7 @@
              HKCR, so the association has to be declared here instead. -->
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="voltius">
-            <uap:DisplayName>Introitus</uap:DisplayName>
+            <uap:DisplayName>Terminion</uap:DisplayName>
           </uap:Protocol>
         </uap:Extension>
       </Extensions>

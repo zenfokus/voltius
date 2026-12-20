@@ -114,7 +114,7 @@
       "upgradeTeamsPlain": "Teams'e geç",
       "manageBilling": "Faturalandırmayı yönet",
       "viewAllPlans": "Tüm planları gör",
-      "signInToSync": "Introitus'ta oturum açın",
+      "signInToSync": "Terminion'ta oturum açın",
       "signOutConfirm": "Oturum kapatılsın mı? Şifreli kasanız bu cihazdan kaldırılır ve yeniden oturum açtığınızda tekrar eşitlenir.",
       "signOut": "Oturumu kapat"
     },
@@ -388,7 +388,7 @@
       "other": "Diğer",
       "font": "Terminal yazı tipi",
       "all": "Tüm ayarlar",
-      "about": "Introitus hakkında",
+      "about": "Terminion hakkında",
       "connectionsFiles": "Bağlantılar ve dosyalar"
     },
     "settingsRows": {

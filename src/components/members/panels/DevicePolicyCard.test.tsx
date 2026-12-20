@@ -199,7 +199,7 @@ test("only one older-versions footnote in the Security panel", async () => {
   serve(STORED);
   render(<SecurityPolicyPanel teamId="t" />);
   await screen.findByRole("button", { name: "Export" });
-  expect(screen.getAllByText(/Older Introitus versions/)).toHaveLength(1);
+  expect(screen.getAllByText(/Older Terminion versions/)).toHaveLength(1);
 });
 
 test("below Business a stored device policy keeps the panel instead of the upsell", async () => {

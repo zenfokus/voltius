@@ -17,7 +17,7 @@
     "bind-address-unavailable": "Este computador não tem o endereço {{address}}",
     "remote-forward-denied": "O servidor recusou o encaminhamento remoto — a porta pode já estar em uso lá, ou o encaminhamento não é permitido",
     "ssh-legacy-algorithms-required": "O servidor só oferece algoritmos antigos, desativados por predefinição ({{offered}}). Ative \"Algoritmos Legados\" neste anfitrião para ligar.",
-    "ssh-no-common-algorithm": "O servidor só oferece algoritmos que o Introitus não suporta: {{offered}}.",
+    "ssh-no-common-algorithm": "O servidor só oferece algoritmos que o Terminion não suporta: {{offered}}.",
     "ssh-key-rejected": "Autenticação por chave pública rejeitada",
     "ssh-key-certificate-mismatch": "Autenticação por chave pública rejeitada — o certificado da chave pertence a outra chave ou não pode ser lido",
     "ssh-key-certificate-expired": "Autenticação por chave pública rejeitada — o certificado da chave expirou em {{expired}}",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "Nenhum método de autenticação utilizável — o servidor aceita apenas: {{methods}}",
     "ssh-netbird-sso-required": "Este par requer autenticação NetBird SSH.",
     "ssh-netbird-settings-invalid": "As definições NetBird deste anfitrião estão incompletas. Introduza um emissor HTTPS, um ID de cliente público e uma impressão digital SHA256 da chave de anfitrião nas definições NetBird SSH.",
-    "ssh-netbird-endpoint-origin": "O endpoint de dispositivo ou de token do fornecedor de identidade não está na origem HTTPS do emissor, pelo que o Introitus não inicia sessão através dele. Não é possível utilizar fornecedores como o Google.",
+    "ssh-netbird-endpoint-origin": "O endpoint de dispositivo ou de token do fornecedor de identidade não está na origem HTTPS do emissor, pelo que o Terminion não inicia sessão através dele. Não é possível utilizar fornecedores como o Google.",
     "ssh-netbird-provider-unreachable": "Não foi possível contactar o fornecedor de identidade. Verifique a ligação e o URL do emissor.",
     "ssh-netbird-provider-error": "O fornecedor de identidade enviou uma resposta inesperada. Tente novamente mais tarde.",
     "ssh-netbird-device-flow-declined": "O fornecedor de identidade recusou o início de sessão por dispositivo para este ID de cliente. Peça ao administrador para permitir o device authorization grant.",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} fechou a ligação. Se for um Gateway RD, introduza-o no campo Gateway RD do anfitrião e use como anfitrião o computador por trás dele.",
     "pair": {
       "ended": {
-        "accountDevice": "O outro dispositivo tem sessão iniciada numa conta Introitus. Inicie sessão aqui com a mesma conta.",
+        "accountDevice": "O outro dispositivo tem sessão iniciada numa conta Terminion. Inicie sessão aqui com a mesma conta.",
         "bothGrouped": "Os dois dispositivos já estão emparelhados com outros dispositivos. Saia do grupo num deles e emparelhe de novo.",
         "alreadyPaired": "Estes dispositivos já estão emparelhados.",
         "timedOut": "O emparelhamento expirou.",

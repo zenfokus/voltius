@@ -11,7 +11,7 @@ Auswahlflächen mit `--m-surface-2`, gedrückte Zeilen mit `--m-surface-3`,
 Radius `--r-card`. Keine Statuskante. Inhalt scrollt oberhalb der vorhandenen
 Bottom-Nav und des Sessions-Docks.
 
-Direkte Theme-Wahl: Introitus, Introitus Light und AMOLED Black mit Farbfeld,
+Direkte Theme-Wahl: Terminion, Terminion Light und AMOLED Black mit Farbfeld,
 Beschriftung und `aria-pressed`. Auswahl setzt vorhandene Theme-Automation
 auf manuell; weitere Themes, eigene Themes, Marketplace und Automation bleiben
 unter Darstellung erreichbar. Schriftzeile zeigt aktive Schriftfamilie und
@@ -23,7 +23,7 @@ Terminal-Menü; keine neue Store- oder Sync-Kennung.
 **Alle Einstellungen** öffnet die vollständige bestehende mobile Settings-Liste
 mit Suche, geänderten Einstellungen, Zurücksetzen und Plugin-Unterseiten.
 Unterseiten verwenden unverändert bestehende Overlay-/Zurück-Navigation.
-**Über Introitus** öffnet die bestehende About-Seite.
+**Über Terminion** öffnet die bestehende About-Seite.
 
 ## Inventar vorher / nachher
 
@@ -57,7 +57,7 @@ einschließlich bedingter Konto-, Sicherheits-, Sync- und Plugin-Funktionen.
 | Settings: Port Forwarding | Verbindungen & Dateien / dieselbe Port-Forwarding-Settings-Seite |
 | Settings: Hosts | Verbindungen & Dateien / dieselbe Hosts-Settings-Seite |
 | Settings: Diagnostik | Sonstiges / dieselbe Diagnostik-Unterseite |
-| Settings: Über | Sonstiges / Über Introitus, dieselbe About-Unterseite |
+| Settings: Über | Sonstiges / Über Terminion, dieselbe About-Unterseite |
 | Vault-Kategorien: Hosts, Snippets, SFTP und sämtliche More-Ziele | Nacharbeit: ausschließlich Snippets und SFTP als direkte Chips im Root ohne Suche; sämtliche Verwaltungsziele ausschließlich in Settings |
 | Settings: Geräte, Tastaturkürzel | Bereits vorher mobil ausgeblendet; unverändert |
 | Settings: Tab-Gruppierung, Drag-selects-text | Bereits vorher mobil ausgeblendete Toggles; unverändert |

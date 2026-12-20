@@ -14,7 +14,7 @@ const TLS_ANONYMOUS: [u32; 3] = [257, 258, 259];
 const X509_NONE: u32 = 260;
 const X509_VNC: u32 = 261;
 const X509_PLAIN: u32 = 262;
-const DOWNGRADED: &str = "This host's certificate is trusted, but the server now offers no encrypted sign-in, so Introitus stopped in case someone is removing the encryption. To connect without encryption, remove the host's certificate from Known hosts.";
+const DOWNGRADED: &str = "This host's certificate is trusted, but the server now offers no encrypted sign-in, so Terminion stopped in case someone is removing the encryption. To connect without encryption, remove the host's certificate from Known hosts.";
 
 pub(super) async fn handshake(
     mut io: Io,
@@ -109,7 +109,7 @@ async fn vencrypt<S: AsyncRead + AsyncWrite + Unpin>(
     let version = [io.read_u8().await?, io.read_u8().await?];
     if version < [0, 2] {
         return Err(DesktopError::Unsupported(format!(
-            "The server speaks VeNCrypt {}.{}, which Introitus does not support",
+            "The server speaks VeNCrypt {}.{}, which Terminion does not support",
             version[0], version[1]
         )));
     }
@@ -165,7 +165,7 @@ fn pick(offered: &[u32], ranked: &[(u32, bool)]) -> Result<u32, DesktopError> {
         )
     } else {
         format!(
-            "The server only allows security types Introitus does not support yet ({list}). Enable VNC password authentication on the server."
+            "The server only allows security types Terminion does not support yet ({list}). Enable VNC password authentication on the server."
         )
     }))
 }
@@ -270,7 +270,7 @@ fn minor_version(banner: &[u8; 12]) -> Result<u16, DesktopError> {
             _ => 3,
         }),
         Some((major, minor)) => Err(DesktopError::Unsupported(format!(
-            "The server speaks RFB {major}.{minor}, which Introitus does not support"
+            "The server speaks RFB {major}.{minor}, which Terminion does not support"
         ))),
     }
 }

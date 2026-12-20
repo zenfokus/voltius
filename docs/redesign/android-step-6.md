@@ -4,7 +4,7 @@ Stand: Etappe 6/6 Vaults und Connections, Dock-/Karten-/Auswahl-Nachbesserung ·
 
 ## Alltag
 
-**Vaults** zeigt Introitus, Vault-Karte, Suche und sieben Kategorien.
+**Vaults** zeigt Terminion, Vault-Karte, Suche und sieben Kategorien.
 Die Karte enthält Avatar, Namen, Privat/Team, Rollen, Nur-lesen-Hinweis und
 bestehenden effektiven Sync-Status. Bei nur einem Vault bleibt sie eine
 statische Titelzeile; auch bestehende Header bieten dann keinen Wechsel an.
@@ -71,7 +71,7 @@ Vaults mit einem/mehreren Vaults, Team-Rollen und Nur-lesen, Wechsel samt Sync,
 alle sieben Kategorien und Zurück, Ordnernavigation, Suche, SFTP über Settings,
 Connections mit Sitzung/Pins/mehr als fünf Recents und überlappenden Hosts.
 Insbesondere Schriftumbruch, Touch-Ziele und Abstand zur schwebenden Navigation
-prüfen. Sichtbare App-Bezeichnung: Introitus.
+prüfen. Sichtbare App-Bezeichnung: Terminion.
 
 ## Nachbesserung: Connections, Settings-Icon und Terminalauswahl
 

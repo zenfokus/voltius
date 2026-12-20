@@ -230,12 +230,12 @@
       "selectAll": "Tümünü seç",
       "selectNone": "Temizle",
       "error": {
-        "unsupportedCatalog": "Bu kod parçacığı kataloğu, Introitus'un bu sürümünün tanımadığı bir biçimde. Uygulamayı güncellemeyi deneyin."
+        "unsupportedCatalog": "Bu kod parçacığı kataloğu, Terminion'un bu sürümünün tanımadığı bir biçimde. Uygulamayı güncellemeyi deneyin."
       }
     },
     "deepLinkInstall": {
       "title": "Bu kod parçacıkları yüklensin mi?",
-      "body": "Bu bağlantı, Introitus topluluk kataloğundan kod parçacıkları yükler. Kod parçacıkları, kullandığınızda sunucularınızda çalışan kabuk komutlarıdır.",
+      "body": "Bu bağlantı, Terminion topluluk kataloğundan kod parçacıkları yükler. Kod parçacıkları, kullandığınızda sunucularınızda çalışan kabuk komutlarıdır.",
       "summary": "{{name}} ({{author}}) — {{count}} kod parçacığı",
       "unknownAuthor": "adı belirtilmemiş yazar",
       "destination": "{{vault}} kasasına eklenecekler.",
@@ -286,7 +286,7 @@
         "noPassword": "{{targets}}: Kayıtlı sudo parolası yok.",
         "atPrompt": "{{targets}}: Çalışan bir komut yok, yani parola isteyen bir şey yok."
       },
-      "unknown": "{{targets}}: Kabuk entegrasyonu kapalı, Introitus sudo'nun parola isteyip istemediğini anlayamıyor. Yalnızca istiyorsa gönderin.",
+      "unknown": "{{targets}}: Kabuk entegrasyonu kapalı, Terminion sudo'nun parola isteyip istemediğini anlayamıyor. Yalnızca istiyorsa gönderin.",
       "sendAnyway": "Yine de gönder",
       "mixed": "\"{{name}}\" çalıştırılmadı: {{variable}} yalnızca snippet'in tamamı olarak, bir terminalden çalıştırıldığında işe yarar."
     }

@@ -70,7 +70,7 @@ export async function saveTextFile(filename: string, content: string): Promise<b
   if (getPlatformSync() === "ios") {
     try {
       await writeText(content)(await join(await documentDir(), filename));
-      notify("success", i18n.t("common.toast.fileSaved", { path: `Files › Introitus › ${filename}` }));
+      notify("success", i18n.t("common.toast.fileSaved", { path: `Files › Terminion › ${filename}` }));
       return true;
     } catch (e) {
       return reportFailure(e);

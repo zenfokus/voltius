@@ -116,7 +116,7 @@
     "convert": {
       "title": "要與其他人共用「{{vault}}」嗎？",
       "body": "這會將您的私人保險庫轉換為團隊保險庫。保險庫中既有的所有內容都會一併移入，您新增的成員也能看到這些內容。",
-      "offlineWarning": "僅在 Introitus 能連線至同步伺服器時開啟，無法離線存取。",
+      "offlineWarning": "僅在 Terminion 能連線至同步伺服器時開啟，無法離線存取。",
       "keyCustody": "每位您新增的成員都會取得一份金鑰副本。日後將其移除時無法收回該副本。",
       "change": "您日後仍可將其轉回私人保險庫，這會移除所有人的存取權，但無法移除對方已擁有的副本。",
       "cancel": "取消",
@@ -251,7 +251,7 @@
       "copyInviteLink": "複製邀請連結",
       "revoke": "撤銷邀請",
       "remove": "從保險庫移除",
-      "inviteLinkCopied": "已複製邀請連結，對方開啟後將在 Introitus 中檢視邀請。"
+      "inviteLinkCopied": "已複製邀請連結，對方開啟後將在 Terminion 中檢視邀請。"
     },
     "cta": {
       "signInTitle": "登入以使用團隊功能",
@@ -322,7 +322,7 @@
     },
     "enrollment": {
       "title": "裝置註冊",
-      "explainer": "用於以 Ansible 或 MDM 部署 Introitus 的全公司通用權杖。使用此權杖的人員將會申請加入 {{team}}。",
+      "explainer": "用於以 Ansible 或 MDM 部署 Terminion 的全公司通用權杖。使用此權杖的人員將會申請加入 {{team}}。",
       "domainsLabel": "允許的電子郵件網域",
       "domainPlaceholder": "新增網域",
       "removeDomain": "移除 {{domain}}",
@@ -389,7 +389,7 @@
         "forbidden": "您沒有管理裝置註冊的權限。"
       },
       "copyLink": "複製連結",
-      "copyLinkTitle": "複製可於 Introitus 開啟此註冊流程的連結"
+      "copyLinkTitle": "複製可於 Terminion 開啟此註冊流程的連結"
     },
     "offboarding": {
       "removeTitle_other": "要從此團隊移除 {{names}} 嗎？",
@@ -420,7 +420,7 @@
       "maxLabel": "最長鎖定間隔",
       "forceVault": "強制使用「鎖定保險庫」",
       "forceVaultDesc": "成員無法選擇「鎖定螢幕」，確保鎖定時一律會從記憶體中清除保險庫金鑰。",
-      "immediateVaultWarning": "同時啟用「立即」與「鎖定保險庫」時，只要成員離開 Introitus（即使是短暫離開），所有開啟的工作階段都會關閉。",
+      "immediateVaultWarning": "同時啟用「立即」與「鎖定保險庫」時，只要成員離開 Terminion（即使是短暫離開），所有開啟的工作階段都會關閉。",
       "appliesToAll": "適用於所有成員（包含您自己）。",
       "requireTpm": "要求 Windows Hello 使用 TPM",
       "requireTpmDesc": "Windows 上的成員只有在 Windows Hello 的金鑰由裝置的 TPM 持有時，才能使用 Windows Hello 解鎖保險庫。其他平台不受影響。",
@@ -501,7 +501,7 @@
     },
     "devicePolicy": {
       "title": "裝置原則",
-      "empty": "鎖定所有成員 Introitus 上的設定。採用與 policy.json 相同的格式。",
+      "empty": "鎖定所有成員 Terminion 上的設定。採用與 policy.json 相同的格式。",
       "locked_other": "已鎖定 {{count}} 項",
       "limited_other": "已限制 {{count}} 項",
       "updatedBy": "由 {{name}} 於 {{time}} 更新",
@@ -512,7 +512,7 @@
       "export": "匯出",
       "clear": "清除",
       "lapsed": "匯入原則需要 Business 方案。",
-      "olderVersions": "舊版 Introitus 僅會套用應用程式鎖定設定。",
+      "olderVersions": "舊版 Terminion 僅會套用應用程式鎖定設定。",
       "loadFailed": "無法載入裝置原則。",
       "rangeMin": "下限 {{value}}",
       "rangeMax": "上限 {{value}}",
@@ -520,12 +520,12 @@
       "previewTitle": "匯入團隊原則",
       "fixErrors_other": "請修正檔案中的 {{count}} 個錯誤後再重新匯入。警告不會阻擋儲存。",
       "warningsOnly": "警告不會阻擋儲存。",
-      "replaces": "儲存後將會取代所有成員 Introitus 上的團隊原則。",
+      "replaces": "儲存後將會取代所有成員 Terminion 上的團隊原則。",
       "save": "儲存原則",
       "saving": "正在儲存團隊原則……",
       "saved": "已儲存團隊原則",
       "clearTitle": "要清除團隊原則嗎？",
-      "clearMessage": "所有成員的 Introitus 都將還原為各自原本設定，並一併移除上方的應用程式鎖定限制。",
+      "clearMessage": "所有成員的 Terminion 都將還原為各自原本設定，並一併移除上方的應用程式鎖定限制。",
       "clearConfirm": "清除原則",
       "clearing": "正在清除團隊原則……",
       "cleared": "已清除團隊原則",
@@ -535,9 +535,9 @@
         "unknownKey": "此版本無法辨識，較新版本的應用程式可能會使用它",
         "type": "的值不符合此設定的格式",
         "range": "的範圍不符合此設定的要求",
-        "newerVersion": "此檔案需要較新版本的 Introitus",
+        "newerVersion": "此檔案需要較新版本的 Terminion",
         "file": "此檔案不是有效的 policy.json",
-        "plainTimeout": "僅適用於較新版本的 Introitus。舊版本需要設定上限：{{example}}"
+        "plainTimeout": "僅適用於較新版本的 Terminion。舊版本需要設定上限：{{example}}"
       }
     },
     "joinRequests": {

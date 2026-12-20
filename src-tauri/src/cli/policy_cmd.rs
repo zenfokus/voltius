@@ -374,10 +374,10 @@ pub(super) fn machine_path(machine: Option<&Path>) -> Result<&Path, CliError> {
 fn not_honoured_message(layer: Layer, key: &str) -> Option<String> {
     match layer {
         Layer::Policy if !policy::is_enforced(key) => Some(format!(
-            "{key} is saved but this version of Introitus does not enforce it yet"
+            "{key} is saved but this version of Terminion does not enforce it yet"
         )),
         Layer::Defaults if !policy::is_default_applied(key) => Some(format!(
-            "{key} is saved as a default but this version of Introitus does not apply defaults for it yet"
+            "{key} is saved as a default but this version of Terminion does not apply defaults for it yet"
         )),
         _ => None,
     }
@@ -819,7 +819,7 @@ fn show(path: &Path, user_dir: Option<&Path>, out: &mut Output) -> Result<(), Cl
         )),
         (Some(_), Some(t)) => out.line(format!("\n{dim}app values as of {t}{dim:#}")),
         (Some(_), None) => out.line(format!(
-            "\n{dim}Introitus has not run yet for this user{dim:#}"
+            "\n{dim}Terminion has not run yet for this user{dim:#}"
         )),
     }
     let warn = anstyle::AnsiColor::Yellow.on_default();
@@ -1874,7 +1874,7 @@ mod tests {
         assert!(text.contains(file.to_str().unwrap()), "{text}");
     }
 
-    const NOT_APPLIED: &str = "sshConfig.import is saved as a default but this version of Introitus does not apply defaults for it yet";
+    const NOT_APPLIED: &str = "sshConfig.import is saved as a default but this version of Terminion does not apply defaults for it yet";
 
     #[test]
     fn set_defaults_for_unapplied_key_warns() {

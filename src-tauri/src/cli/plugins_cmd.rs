@@ -403,7 +403,7 @@ fn plugin_rows(doc: &PolicyDoc, dir: &Path, out: &mut Output) -> Vec<Row> {
                 r.locked = p.locked.is_some();
             }
         }
-        None => out.warn("Introitus has not run yet for this user; installed plugins are unknown"),
+        None => out.warn("Terminion has not run yet for this user; installed plugins are unknown"),
     }
     let (pending, warning) = pending::load(dir);
     if let Some(w) = warning {
@@ -878,7 +878,7 @@ mod tests {
         r.result.unwrap();
         assert!(
             r.out.contains(
-                "Queued: install plugin-docker. Applies when Introitus next opens or regains focus."
+                "Queued: install plugin-docker. Applies when Terminion next opens or regains focus."
             ),
             "{}",
             r.out

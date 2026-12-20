@@ -30,7 +30,7 @@ const { view, defaultProviders, useSyncProvidersMock, resetProvidersMock } = vi.
     syncNow: null, action: null, pauseToggle: null, ...over,
   });
   const defaultProviders = () => [
-    view({ id: "voltius", label: "Introitus Sync" }),
+    view({ id: "voltius", label: "Terminion Sync" }),
     view({ id: "plugin-cloudflare-sync", label: "Cloudflare Sync", availability: "disabled", action: { kind: "enable" } }),
     view({ id: "plugin-gist-sync", label: "GitHub Gist Sync", action: { kind: "configure", pageId: "plugin-gist-sync:gist-sync-settings" } }),
   ];
@@ -168,7 +168,7 @@ describe("SyncSection Voltius group", () => {
 
   test("a signed-in free user's upgrade button routes through the shared provider action", () => {
     useSyncProvidersMock.mockImplementation(() => ({
-      providers: [view({ id: "voltius", label: "Introitus Sync", availability: "needs_upgrade", action: { kind: "upgrade" } })],
+      providers: [view({ id: "voltius", label: "Terminion Sync", availability: "needs_upgrade", action: { kind: "upgrade" } })],
       effective: { configured: false, status: "idle", lastSync: null, error: null, errorSource: null },
     }));
     const { getByText } = render(<SyncSection />);
@@ -178,7 +178,7 @@ describe("SyncSection Voltius group", () => {
 
   test("with no upgrade on offer the requires-Pro row has no upgrade button", () => {
     useSyncProvidersMock.mockImplementation(() => ({
-      providers: [view({ id: "voltius", label: "Introitus Sync", availability: "needs_upgrade", action: null })],
+      providers: [view({ id: "voltius", label: "Terminion Sync", availability: "needs_upgrade", action: null })],
       effective: { configured: false, status: "idle", lastSync: null, error: null, errorSource: null },
     }));
     const { getByText, queryByText } = render(<SyncSection />);
@@ -188,7 +188,7 @@ describe("SyncSection Voltius group", () => {
 
   test("a signed-out user's sign-in button routes through the shared provider action", () => {
     useSyncProvidersMock.mockImplementation(() => ({
-      providers: [view({ id: "voltius", label: "Introitus Sync", availability: "locked", action: { kind: "signIn" } })],
+      providers: [view({ id: "voltius", label: "Terminion Sync", availability: "locked", action: { kind: "signIn" } })],
       effective: { configured: false, status: "idle", lastSync: null, error: null, errorSource: null },
     }));
     const { getByText } = render(<SyncSection />);
@@ -203,7 +203,7 @@ describe("SyncSection pause", () => {
 
   const pauseToggle = (c: HTMLElement) => toggleFor(c, "pause");
   const voltius = (availability: string) => () => ({
-    providers: [view({ id: "voltius", label: "Introitus Sync", availability })],
+    providers: [view({ id: "voltius", label: "Terminion Sync", availability })],
     effective: { configured: false, paused: false, status: "idle", lastSync: null, error: null, errorSource: null },
   });
 
@@ -224,7 +224,7 @@ describe("SyncSection pause", () => {
 
   test("an unreachable server is named with its reason", () => {
     useSyncProvidersMock.mockImplementation(() => ({
-      providers: [view({ id: "voltius", label: "Introitus Sync", state: { status: "offline", lastSync: null, error: "connection refused", blobSizeBytes: null, configured: true } })],
+      providers: [view({ id: "voltius", label: "Terminion Sync", state: { status: "offline", lastSync: null, error: "connection refused", blobSizeBytes: null, configured: true } })],
       effective: { configured: true, paused: false, status: "offline", lastSync: null, error: null, errorSource: null },
     }));
     expect(render(<SyncSection />).getByText('settings.sync.active.offlineDetail:{"error":"connection refused"}')).toBeTruthy();
@@ -295,7 +295,7 @@ describe("SyncSection plugin providers", () => {
 
   test("the Sync plugins group appears when only installable providers exist", () => {
     useSyncProvidersMock.mockImplementation(() => ({
-      providers: [view({ id: "voltius", label: "Introitus Sync" })],
+      providers: [view({ id: "voltius", label: "Terminion Sync" })],
       effective: { configured: true, status: "success", lastSync: null, error: null, errorSource: null },
     }));
     availableCatalog.list = [otherSync];

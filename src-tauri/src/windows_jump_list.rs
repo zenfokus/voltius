@@ -48,7 +48,7 @@ unsafe fn register(app_id: &HSTRING) -> Result<()> {
     let link: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
     link.SetPath(&path)?;
     link.SetArguments(w!("--new-window"))?;
-    link.SetDescription(w!("Create a new Introitus window"))?;
+    link.SetDescription(w!("Create a new Terminion window"))?;
     link.SetIconLocation(&path, 0)?;
     let props: IPropertyStore = link.cast()?;
     use windows::Win32::System::{

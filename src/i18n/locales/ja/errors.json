@@ -17,7 +17,7 @@
     "bind-address-unavailable": "このコンピューターにはアドレス {{address}} がありません",
     "remote-forward-denied": "サーバーがリモートフォワードを拒否しました — そのポートがすでに使用中か、フォワードが許可されていない可能性があります",
     "ssh-legacy-algorithms-required": "サーバーが提示するのは、既定でオフになっている古いアルゴリズムのみです（{{offered}}）。接続するには、このホストの「レガシーアルゴリズム」をオンにしてください。",
-    "ssh-no-common-algorithm": "サーバーが提示するのは、Introitus が対応していないアルゴリズムのみです: {{offered}}。",
+    "ssh-no-common-algorithm": "サーバーが提示するのは、Terminion が対応していないアルゴリズムのみです: {{offered}}。",
     "ssh-key-rejected": "公開鍵認証が拒否されました",
     "ssh-key-certificate-mismatch": "公開鍵認証が拒否されました — 鍵の証明書が別の鍵用か、読み取れません",
     "ssh-key-certificate-expired": "公開鍵認証が拒否されました — 鍵の証明書は {{expired}} に期限切れになりました",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "使用できる認証方式がありません — サーバーが受け付けるのは {{methods}} のみです",
     "ssh-netbird-sso-required": "このピアには NetBird SSH のサインインが必要です。",
     "ssh-netbird-settings-invalid": "このホストの NetBird 設定が不完全です。NetBird SSH の設定で、HTTPS の発行者、パブリッククライアント ID、SHA256 のホスト鍵フィンガープリントを入力してください。",
-    "ssh-netbird-endpoint-origin": "ID プロバイダーのデバイスエンドポイントまたはトークンエンドポイントが、発行者の HTTPS オリジンにないため、Introitus はそれを経由してサインインしません。Google などのプロバイダーは使用できません。",
+    "ssh-netbird-endpoint-origin": "ID プロバイダーのデバイスエンドポイントまたはトークンエンドポイントが、発行者の HTTPS オリジンにないため、Terminion はそれを経由してサインインしません。Google などのプロバイダーは使用できません。",
     "ssh-netbird-provider-unreachable": "ID プロバイダーに接続できませんでした。接続と発行者 URL を確認してください。",
     "ssh-netbird-provider-error": "ID プロバイダーから予期しない応答が返されました。後でもう一度お試しください。",
     "ssh-netbird-device-flow-declined": "ID プロバイダーが、このクライアント ID でのデバイスサインインを拒否しました。管理者にデバイス認可グラントを許可するよう依頼してください。",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} が接続を閉じました。RD ゲートウェイの場合は、ホストの「RD ゲートウェイ」欄に入力し、その背後のコンピューターをホストにしてください。",
     "pair": {
       "ended": {
-        "accountDevice": "もう一方のデバイスは Introitus アカウントにサインインしています。こちらでも同じアカウントでサインインしてください。",
+        "accountDevice": "もう一方のデバイスは Terminion アカウントにサインインしています。こちらでも同じアカウントでサインインしてください。",
         "bothGrouped": "両方のデバイスはすでに他のデバイスとペアリングされています。一方でグループから退出してから、もう一度ペアリングしてください。",
         "alreadyPaired": "これらのデバイスはすでにペアリングされています。",
         "timedOut": "ペアリングがタイムアウトしました。",

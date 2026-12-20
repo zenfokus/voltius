@@ -59,7 +59,7 @@ pub mod zoc;
 
 #[tauri::command]
 pub fn greet(name: &str) -> String {
-    format!("Hello, {}! Welcome to Introitus.", name)
+    format!("Hello, {}! Welcome to Terminion.", name)
 }
 
 /// Host OS the client is running on: "android" | "ios" | "linux" | "macos" |

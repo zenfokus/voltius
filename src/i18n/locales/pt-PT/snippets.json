@@ -241,12 +241,12 @@
       "selectAll": "Selecionar tudo",
       "selectNone": "Limpar",
       "error": {
-        "unsupportedCatalog": "Este catálogo de snippets está em um formato que esta versão do Introitus não entende. Tente atualizar o aplicativo."
+        "unsupportedCatalog": "Este catálogo de snippets está em um formato que esta versão do Terminion não entende. Tente atualizar o aplicativo."
       }
     },
     "deepLinkInstall": {
       "title": "Instalar estes snippets?",
-      "body": "Este link instala snippets do catálogo da comunidade Introitus. Snippets são comandos de shell que são executados nos seus hosts quando você os usa.",
+      "body": "Este link instala snippets do catálogo da comunidade Terminion. Snippets são comandos de shell que são executados nos seus hosts quando você os usa.",
       "summary": "{{name}} por {{author}} — {{count}} snippets",
       "unknownAuthor": "um autor sem nome",
       "destination": "Eles serão adicionados ao cofre {{vault}}.",
@@ -297,7 +297,7 @@
         "noPassword": "{{targets}}: não há palavra-passe do sudo guardada.",
         "atPrompt": "{{targets}}: nenhum comando em execução, por isso nada está a pedir palavra-passe."
       },
-      "unknown": "{{targets}}: a integração com a shell está desligada, por isso o Introitus não sabe se o sudo está a pedir a palavra-passe. Envie só se estiver.",
+      "unknown": "{{targets}}: a integração com a shell está desligada, por isso o Terminion não sabe se o sudo está a pedir a palavra-passe. Envie só se estiver.",
       "sendAnyway": "Enviar mesmo assim",
       "mixed": "\"{{name}}\" não foi executado: {{variable}} só funciona como snippet inteiro, executado a partir de um terminal."
     }

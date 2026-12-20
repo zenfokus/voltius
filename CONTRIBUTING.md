@@ -1,4 +1,4 @@
-# Contributing to Introitus
+# Contributing to Terminion
 
 Contributions are welcome — bug fixes, features, and improvements of all sizes.
 

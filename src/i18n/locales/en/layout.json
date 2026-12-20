@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "Keeps a backup copy on this device",
       "vaultSetAsideToast": "Vault set aside as {{file}}",
       "vaultUnreadableRetry": "Try another password",
-      "chooseHowToUse": "Choose how you want to use Introitus",
+      "chooseHowToUse": "Choose how you want to use Terminion",
       "savedAccounts": "Saved accounts",
       "getStarted": "Get started",
       "getStartedSub": "No account needed — pair devices on your network",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "Use your passkey, or enter one of your recovery codes.",
       "passkeyWaiting": "Continue in your browser, then come back here.",
       "passkeyDoneTitle": "Done",
-      "passkeyDoneBody": "Go back to Introitus. You can close this tab."
+      "passkeyDoneBody": "Go back to Terminion. You can close this tab."
     },
     "mainPanel": {
       "noVaultSelectedTitle": "No vaults selected",
@@ -132,7 +132,7 @@
         "errorTitle": "Couldn't load team vault",
         "errorBody": "Something went wrong. Try again.",
         "updateRequiredTitle": "Update required",
-        "updateRequiredBody": "This team vault uses features this version of Introitus does not support. Update Introitus to open it."
+        "updateRequiredBody": "This team vault uses features this version of Terminion does not support. Update Terminion to open it."
       },
       "manageSubscription": "Manage subscription →",
       "tryAgain": "Try again",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "Connections unavailable",
       "sshClient": "SSH Client",
       "vaultUnreadable": "Vault unreadable",
-      "keychainHint": "If macOS asks for your keychain password, enter your Mac login password and choose \"Always Allow\". macOS asks once after each Introitus update."
+      "keychainHint": "If macOS asks for your keychain password, enter your Mac login password and choose \"Always Allow\". macOS asks once after each Terminion update."
     },
     "sync": {
       "title": "Sync",
@@ -211,7 +211,7 @@
       "resume": "Resume sync",
       "encryptedBlob": "Encrypted blob · {{size}}",
       "local": {
-        "intro": "Introitus will ask to find your devices on this network so they can sync directly.",
+        "intro": "Terminion will ask to find your devices on this network so they can sync directly.",
         "introContinue": "Continue",
         "title": "Local network",
         "pause": "Pause local sync",
@@ -222,9 +222,9 @@
           "syncing": "Syncing with {{name}}…",
           "none": "No devices nearby",
           "paused": "Local sync paused",
-          "blocked": "Introitus can't reach your network. Allow Local Network access in System Settings › Privacy & Security.",
-          "blockedOther": "Introitus can't reach your network. Check that your firewall allows Introitus on private networks.",
-          "blockedNetwork": "Introitus can't reach your local network. Check that you're on Wi-Fi."
+          "blocked": "Terminion can't reach your network. Allow Local Network access in System Settings › Privacy & Security.",
+          "blockedOther": "Terminion can't reach your network. Check that your firewall allows Terminion on private networks.",
+          "blockedNetwork": "Terminion can't reach your local network. Check that you're on Wi-Fi."
         },
         "openSettings": "Open settings",
         "route": {
@@ -243,10 +243,10 @@
           "seenOk": "Seen {{when}} · up to date",
           "paused": "Paused",
           "keyChanged": "Can't verify this device · Pair again to verify it",
-          "moved": "Moved to an Introitus account — sign in there to keep syncing"
+          "moved": "Moved to a Terminion account — sign in there to keep syncing"
         },
         "catchUp": "Changes reach them the next time both devices are online and can reach each other.",
-        "upsell": "Introitus Cloud keeps devices in sync even when they're not online together.",
+        "upsell": "Terminion Cloud keeps devices in sync even when they're not online together.",
         "tooltip": "Syncing with nearby devices",
         "toast": {
           "lan": "{{name}} is nearby · Syncing over Wi-Fi",
@@ -256,7 +256,7 @@
         "pair": {
           "title": "Pair a device",
           "searching": "Open Pair a device on your other device too. Keep both on the same network.",
-          "signedInHint": "Is the other device signed in to an Introitus account? Sign in here with the same account instead.",
+          "signedInHint": "Is the other device signed in to a Terminion account? Sign in here with the same account instead.",
           "compare": "Check that both screens show this code",
           "confirm": "Codes match",
           "cancel": "Cancel",
@@ -427,14 +427,14 @@
       "addVault": "Add vault"
     },
     "appLock": {
-      "title": "Introitus is locked",
+      "title": "Terminion is locked",
       "subtitle": "Your sessions are still running.",
       "unlockWith": "Unlock with {{method}}",
       "tryAgain": "Try again",
       "systemAuthFailed": "Authentication failed.",
       "wrongPassword": "Wrong master password.",
       "keychainEmpty": "Your vault key is no longer in the system keychain. Enter your master password.",
-      "promptReason": "Unlock Introitus",
+      "promptReason": "Unlock Terminion",
       "sealReason": "Confirm to keep your vault key on this device",
       "bindingLost": "Your device sign-in changed. Enter your master password.",
       "tpmRequired": "Your team requires a TPM-backed Windows Hello key. Unlock with your master password."
@@ -453,7 +453,7 @@
     },
     "enroll": {
       "title": "Sign in to {{team}}",
-      "subtitle": "Create your Introitus account or sign in to join {{team}}.",
+      "subtitle": "Create your Terminion account or sign in to join {{team}}.",
       "orgServer": "Your organization's server",
       "domainNote": "Use your {{domains}} email",
       "approvalNote": "An admin approves each request",
@@ -466,7 +466,7 @@
       "resolving": "Checking the enrolment token…",
       "confirm": {
         "title": "{{team}} on {{host}}",
-        "body": "Only continue if your company sent you this link. Introitus will send your sign-in to {{host}}."
+        "body": "Only continue if your company sent you this link. Terminion will send your sign-in to {{host}}."
       },
       "error": {
         "title": "Can't use this enrolment token",
@@ -480,7 +480,7 @@
       "outcome": {
         "member": {
           "title": "You're in {{team}}",
-          "body": "Team vaults appear once an admin's Introitus is online."
+          "body": "Team vaults appear once an admin's Terminion is online."
         },
         "approval": {
           "title": "Request sent",

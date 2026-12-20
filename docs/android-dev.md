@@ -1,4 +1,4 @@
-# Introitus Android Dev Workflow
+# Terminion Android Dev Workflow
 
 How to build the Android app, run it on a real phone, and drive its WebView from
 Claude Code through the `mcp-tauri-automation` MCP (adb + Chrome DevTools Protocol backend).

@@ -8,16 +8,16 @@
     },
     "deleteAccount": {
       "action": "アカウントを削除",
-      "actionSub": "Introitus クラウドアカウントとそのデータを完全に削除します",
-      "title": "Introitus アカウントを削除しますか？",
-      "message": "クラウドアカウント、暗号化された保管庫、Introitus サーバー上のすべてのクラウド同期データが完全に削除されます。所属しているチームからも退出します。この操作は元に戻せません。",
+      "actionSub": "Terminion クラウドアカウントとそのデータを完全に削除します",
+      "title": "Terminion アカウントを削除しますか？",
+      "message": "クラウドアカウント、暗号化された保管庫、Terminion サーバー上のすべてのクラウド同期データが完全に削除されます。所属しているチームからも退出します。この操作は元に戻せません。",
       "deviceNote": "このデバイスはサインアウトされ、サインアウトのときと同様に、ホスト、鍵、スニペットのローカルコピーが消去されます。他のデバイス上のコピーはリモートでは削除されません。",
       "subscriptionNote": "サブスクリプションもアカウントとともに解約されます。更新されることはなく、以後請求されることもありません。",
       "typeToConfirm": "確認のため {{target}} と入力してください",
       "confirm": "アカウントを削除",
       "deleting": "削除中…",
       "deletedTitle": "アカウントを削除しました",
-      "deleted": "Introitus アカウントを削除しました。",
+      "deleted": "Terminion アカウントを削除しました。",
       "failed": "アカウントを削除できませんでした（エラー {{status}}）。後でもう一度お試しいただくか、サポートにお問い合わせください。",
       "ownsTeamWithMembers": "他のメンバーがいるチーム（{{teams}}）の唯一の所有者になっています。別のメンバーを所有者にするか、メンバーを削除するか、チームを削除してから、もう一度お試しください。",
       "subscriptionCancelFailed": "サブスクリプションを解約できなかったため、アカウントは削除されませんでした。数分後にもう一度お試しいただくか、サポートにお問い合わせください。"
@@ -51,11 +51,11 @@
           "phone": "スマートフォン",
           "new": "新規",
           "encrypted": "暗号化済み",
-          "caption": "Introitus Cloud によるリアルタイム同期 · エンドツーエンド暗号化 · 設定不要"
+          "caption": "Terminion Cloud によるリアルタイム同期 · エンドツーエンド暗号化 · 設定不要"
         }
       },
       "teams": {
-        "title": "チームで Introitus を使いましょう",
+        "title": "チームで Terminion を使いましょう",
         "titleTeam": "Teams なら同僚と共有できます",
         "body": "ホスト、鍵、ライブターミナルを同僚と共有できます。エンドツーエンド暗号化され、リアルタイムで同期されます。14 日間無料です。",
         "benefits": {
@@ -294,13 +294,13 @@
     },
     "vaultHistory": {
       "title": "ボールト履歴",
-      "subtitle": "Introitus Cloud 上の暗号化されたバージョン · 過去 30 日間",
+      "subtitle": "Terminion Cloud 上の暗号化されたバージョン · 過去 30 日間",
       "settingsSub": "過去 30 日間に削除・変更したホスト、鍵、スニペットを復元します",
       "close": "閉じる",
       "today": "今日",
       "yesterday": "昨日",
       "older": "それ以前",
-      "mobileSubtitle": "Introitus Cloud · 30 日間",
+      "mobileSubtitle": "Terminion Cloud · 30 日間",
       "whenTitle": "{{day}} {{time}}",
       "spanToToday": "{{day}} {{time}} → 今日",
       "spanToNow": "{{day}} {{time}} → 現在",
@@ -322,7 +322,7 @@
       "confirmBody": "すべてのデバイスが更新されます。履歴から元に戻せます。",
       "cancel": "キャンセル",
       "restore": "復元",
-      "empty": "まだバージョンはありません。Introitus Cloud はこのボールトが同期されるたびにバージョンを保存します。",
+      "empty": "まだバージョンはありません。Terminion Cloud はこのボールトが同期されるたびにバージョンを保存します。",
       "unreadable": "このバージョンはこのデバイスにもう存在しない鍵で暗号化されているため、表示できません。",
       "noChanges": "このバージョン以降、変更はありません。",
       "loadFailed": "ボールト履歴を読み込めませんでした: {{error}}",

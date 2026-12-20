@@ -13,7 +13,7 @@ const pair = z.object({ sessionId: z.string(), targetSessionId: z.string(), posi
 /** Shared by both rename verbs: what an agent reads before it renames, and why the escape fallback fails. */
 const RENAME_NOTES =
   "An empty title clears the name. Long names are cut; the returned tab shows what was stored. "
-  + "A title escape written to the terminal (OSC 0/2) never changes an Introitus label, so use this "
+  + "A title escape written to the terminal (OSC 0/2) never changes a Terminion label, so use this "
   + "verb rather than printf-ing one.";
 
 /** The text both rename verbs give the model, ending in the consumer's own approval sentence. */

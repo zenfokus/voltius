@@ -130,7 +130,7 @@
       "groupNotImported": "Не импортировано",
       "viaJump": "через {{hosts}}",
       "teamKeysWarning": "Эти закрытые ключи станут доступны всем участникам команды {{team}}.",
-      "newerBackup": "Эта резервная копия создана более новой версией Introitus. То, что неизвестно этой версии, будет пропущено. Обновите Introitus, чтобы импортировать всё.",
+      "newerBackup": "Эта резервная копия создана более новой версией Terminion. То, что неизвестно этой версии, будет пропущено. Обновите Terminion, чтобы импортировать всё.",
       "notice": {
         "pattern": "Шаблон: применяется к подходящим хостам, отдельно не импортируется",
         "match": "Блок Match: не поддерживается, пропущен",
@@ -149,7 +149,7 @@
     "userData": {
       "import": {
         "openFileLabel": "Открыть файл…",
-        "placeholder": "Вставьте сюда JSON с настройками Introitus или перетащите файл…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Вставьте сюда JSON с настройками Terminion или перетащите файл…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "Найден {{count}} раздел настроек",
         "foundSections_few": "Найдено {{count}} раздела настроек",
         "foundSections_many": "Найдено {{count}} разделов настроек",
@@ -206,7 +206,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Вставьте сюда JSON Introitus или перетащите файл .json…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Вставьте сюда JSON Terminion или перетащите файл .json…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "Таблица",
@@ -263,7 +263,7 @@
     },
     "passwordManagers": {
       "chip": "Менеджер паролей",
-      "hint": "Introitus один раз читает записи через CLI менеджера и хранит копию в вашем хранилище. Постоянного подключения нет.",
+      "hint": "Terminion один раз читает записи через CLI менеджера и хранит копию в вашем хранилище. Постоянного подключения нет.",
       "loading": "Чтение записей…",
       "missing": "{{cli}} не установлен или не найден в PATH.",
       "signedOut": "Один раз войдите в терминале, затем повторите:",
@@ -276,9 +276,9 @@
       "noEntries": "Подходящих записей нет.",
       "alreadyImported": "уже импортировано",
       "importSelected": "Импортировать выбранное ({{count}})",
-      "imported": "Импортировано объектов: {{count}}. Introitus сообщит о последующих изменениях в {{manager}}.",
+      "imported": "Импортировано объектов: {{count}}. Terminion сообщит о последующих изменениях в {{manager}}.",
       "pickManager": "Выберите менеджер паролей, чтобы прочитать его записи.",
-      "totpSkipped": "Пропущено TOTP-секретов: {{count}}. Introitus понимает только секрет в Base32 или ссылку otpauth://totp.",
+      "totpSkipped": "Пропущено TOTP-секретов: {{count}}. Terminion понимает только секрет в Base32 или ссылку otpauth://totp.",
       "desktopOnly": "Импорт из менеджера паролей доступен только в настольном приложении: записи читаются через CLI менеджера (op, bw или pass-cli), которого нет на телефонах.",
       "lockedPass": "Proton Pass заблокирован или недоступен. Выполните pass-cli session unlock (или pass-cli info) в терминале и попробуйте снова."
     }

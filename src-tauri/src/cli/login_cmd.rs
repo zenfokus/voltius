@@ -25,21 +25,21 @@ const SERVER_KEY: &str = "server.url";
 const MAX_CODES: usize = 3;
 
 const NOT_A_TERMINAL: &str = "voltius-cli login is interactive; run it in a terminal.";
-const LOCAL_ACCOUNT: &str = "This device has a local Introitus account. Sign in from the app to keep its data, or run voltius-cli logout to remove it.";
-const LEFTOVER: &str = "This device has Introitus data from an earlier sign-in that can't be opened any more. Remove it and continue?";
+const LOCAL_ACCOUNT: &str = "This device has a local Terminion account. Sign in from the app to keep its data, or run voltius-cli logout to remove it.";
+const LEFTOVER: &str = "This device has Terminion data from an earlier sign-in that can't be opened any more. Remove it and continue?";
 const INVALID: &str = "Invalid email or password.";
 const EXPIRED: &str = "This sign-in took too long. Start again.";
 const TOO_MANY_CODES: &str = "Three wrong codes. Run voltius-cli login again.";
-const PASSKEY_ONLY: &str = "This account signs in with a passkey. Finish in the Introitus app.";
+const PASSKEY_ONLY: &str = "This account signs in with a passkey. Finish in the Terminion app.";
 const NEEDS_UPGRADE: &str =
-    "Finish your first sign-in in the Introitus app; this account needs a one-time upgrade.";
-const KEYS_DO_NOT_OPEN: &str = "This password doesn't open this account's keys. Nothing was saved; sign in from the Introitus app.";
-const ASKS_FOR_PASSWORD: &str = "Introitus will ask for your master password when it opens.";
-const JOIN_HINT: &str = "Open Introitus to join your organization.";
+    "Finish your first sign-in in the Terminion app; this account needs a one-time upgrade.";
+const KEYS_DO_NOT_OPEN: &str = "This password doesn't open this account's keys. Nothing was saved; sign in from the Terminion app.";
+const ASKS_FOR_PASSWORD: &str = "Terminion will ask for your master password when it opens.";
+const JOIN_HINT: &str = "Open Terminion to join your organization.";
 
 #[derive(Args, Debug)]
 pub struct LoginArgs {
-    /// Server to sign in to (default: this machine's policy, its enrolment, or Introitus cloud)
+    /// Server to sign in to (default: this machine's policy, its enrolment, or Terminion cloud)
     #[arg(long)]
     server: Option<String>,
     /// Account email (asked for when left out)
@@ -150,7 +150,7 @@ pub(super) fn run_login(args: LoginArgs, ctx: &mut Ctx, deps: &LoginDeps) -> Res
         return Ok(());
     }
     ctx.out.line(format!(
-        "Signed in as {email} on {}. Open Introitus to finish setting up this device.",
+        "Signed in as {email} on {}. Open Terminion to finish setting up this device.",
         host_of(&server)
     ));
     if !remembers {
@@ -455,7 +455,7 @@ mod tests {
     const RECOVERY: &str = "abcd-efgh-ijkl";
     const GOOD_KEK: [u8; 32] = [7; 32];
     const CODE_LABEL: &str = "Two-step code (or a recovery code): ";
-    const SIGNED_IN: &str = "Signed in as ada@example.com on sync.example.com. Open Introitus to finish setting up this device.\n";
+    const SIGNED_IN: &str = "Signed in as ada@example.com on sync.example.com. Open Terminion to finish setting up this device.\n";
 
     struct FakeAuth {
         methods: Option<Vec<&'static str>>,
@@ -705,7 +705,7 @@ mod tests {
         w.run(a()).refused(4, KEYCHAIN_UNREACHABLE);
         w.keychain = true;
         w.run(a())
-            .refused(3, "Quit Introitus first; it holds this account's keys.");
+            .refused(3, "Quit Terminion first; it holds this account's keys.");
         w.running = false;
         w.run(a()).refused(
             3,
@@ -714,7 +714,7 @@ mod tests {
         w.keys = MemKeys::with(&[("account_id", "acc-0"), ("mode", "local")]);
         w.run(a()).refused(
             3,
-            "This device has a local Introitus account. Sign in from the app to keep its data, or run voltius-cli logout to remove it.",
+            "This device has a local Terminion account. Sign in from the app to keep its data, or run voltius-cli logout to remove it.",
         );
         w.keys = MemKeys::default();
         w.run(a())
@@ -870,7 +870,7 @@ mod tests {
         let o = w.run(args(Some(SERVER), Some(EMAIL)));
         o.refused(
             4,
-            "This account signs in with a passkey. Finish in the Introitus app.",
+            "This account signs in with a passkey. Finish in the Terminion app.",
         );
         assert!(!w.asked().iter().any(|l| l == CODE_LABEL));
         assert!(w.stored().is_empty());
@@ -882,7 +882,7 @@ mod tests {
         w.auth.wrapped = None;
         w.run(args(Some(SERVER), Some(EMAIL))).refused(
             4,
-            "Finish your first sign-in in the Introitus app; this account needs a one-time upgrade.",
+            "Finish your first sign-in in the Terminion app; this account needs a one-time upgrade.",
         );
         assert!(w.stored().is_empty());
     }
@@ -934,7 +934,7 @@ mod tests {
         o.result.unwrap();
         assert_eq!(
             o.out,
-            format!("{SIGNED_IN}Introitus will ask for your master password when it opens.\n")
+            format!("{SIGNED_IN}Terminion will ask for your master password when it opens.\n")
         );
         let mut expected = session_map(SERVER);
         expected.remove("master_password");
@@ -1049,7 +1049,7 @@ mod tests {
         assert_eq!(w.asked()[0], format!("Server [{SERVER}]: "));
         assert_eq!(
             o.out,
-            format!("{SIGNED_IN}Open Introitus to join your organization.\n")
+            format!("{SIGNED_IN}Open Terminion to join your organization.\n")
         );
     }
 
@@ -1210,7 +1210,7 @@ mod tests {
         w.app_starts_at_check = Some(2);
         let files = leave_data(&w);
         let o = w.run(args(Some(SERVER), Some(EMAIL)));
-        o.refused(3, "Quit Introitus first; it holds this account's keys.");
+        o.refused(3, "Quit Terminion first; it holds this account's keys.");
         assert!(!w.auth.calls().is_empty());
         assert!(files.iter().all(|f| f.exists()));
         assert!(w.stored().is_empty());

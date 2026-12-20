@@ -1,5 +1,5 @@
 {
-  "productName": "Introitus",
+  "productName": "Terminion",
   "version": "0.98.0",
   "identifier": "com.voltius.app",
   "build": {
@@ -11,7 +11,7 @@
   "app": {
     "windows": [
       {
-        "title": "Introitus",
+        "title": "Terminion",
         "width": 1200,
         "height": 800,
         "minWidth": 800,

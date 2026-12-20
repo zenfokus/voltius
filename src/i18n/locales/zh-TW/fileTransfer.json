@@ -226,7 +226,7 @@
     "myDevices": {
       "title": "我的裝置",
       "fileAccessOff": "此裝置已關閉檔案存取",
-      "needsAccount": "在您的裝置之間存取檔案需要 Introitus 帳號。",
+      "needsAccount": "在您的裝置之間存取檔案需要 Terminion 帳號。",
       "offlineSeen": "離線 · 上次上線於 {{ago}}",
       "offline": "離線",
       "routeChip": "{{route}} · {{ms}} ms",

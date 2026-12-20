@@ -89,7 +89,7 @@
         "dismiss": "好的"
       },
       "enroll": {
-        "invite": "您的组织在 Introitus 上使用 {{team}}",
+        "invite": "您的组织在 Terminion 上使用 {{team}}",
         "signIn": "登录",
         "pending": {
           "approval": "正在等待 {{team}} 的管理员批准您的请求",
@@ -102,7 +102,7 @@
       }
     },
     "sshConfigOffer": {
-      "message_other": "在 ~/.ssh/config 中找到 {{count}} 个主机。要导入 Introitus 吗？导入后可以自由编辑。",
+      "message_other": "在 ~/.ssh/config 中找到 {{count}} 个主机。要导入 Terminion 吗？导入后可以自由编辑。",
       "import": "导入…",
       "skip": "不导入"
     },
@@ -136,11 +136,11 @@
       "failed": {
         "download": "无法为 {{host}} 下载 tmux",
         "checksum": "为 {{host}} 下载的 tmux 与校验和不符，已删除",
-        "noSha256": "此主机没有 sha256sum 或 shasum，因此 Introitus 无法校验下载的文件。",
+        "noSha256": "此主机没有 sha256sum 或 shasum，因此 Terminion 无法校验下载的文件。",
         "version": "无法在此主机上从 ~/.voltius/bin 运行 tmux（主目录是否以 noexec 方式挂载？）",
-        "unsupported": "不支持 {{host}}：Introitus 仅在 Linux x86_64 和 arm64 上安装 tmux",
+        "unsupported": "不支持 {{host}}：Terminion 仅在 Linux x86_64 和 arm64 上安装 tmux",
         "inside": "请从直接连接 {{host}} 的会话中安装 tmux，而不是在容器内",
-        "newer": "{{host}} 上已有 Introitus 安装的更新版 tmux",
+        "newer": "{{host}} 上已有 Terminion 安装的更新版 tmux",
         "other": "无法在 {{host}} 上安装 tmux"
       }
     }

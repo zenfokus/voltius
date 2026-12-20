@@ -1,10 +1,10 @@
-# Introitus: sichtbarer App-Name
+# Terminion: sichtbarer App-Name
 
 Stand: Einzelauftrag Umbenennung · Umsetzung und Prüfungen abgeschlossen · nächster Schritt: keiner; lokaler Commit, kein Push · 2026-12-19
 
 ## Alltag
 
-Die App erscheint als **Introitus**; vorhandene Installationen, Konten,
+Die App erscheint als **Terminion**; vorhandene Installationen, Konten,
 Backups, Themes und Sync-Verbindungen verwenden weiter ihre bisherigen
 technischen Kennungen. Branch: `feat/android-redesign-etappe1`.
 Kein Push und kein Rollout Bestandteil dieses Auftrags.
@@ -17,8 +17,8 @@ Kein Push und kein Rollout Bestandteil dieses Auftrags.
 - Tauri: `productName`, Hauptfenstertitel und Titel zusätzlicher Fenster;
   HTML-Titel, Splash, Anmeldung, About, Importformat-Anzeigenamen.
 - Alle betroffenen Locale-Werte sämtlicher Sprachen, einschließlich
-  tschechischer Beugungen; englische Artikel an „Introitus“ angepasst.
-- Theme-Anzeigenamen **Introitus** und **Introitus Light**.
+  tschechischer Beugungen; englische Artikel an „Terminion“ angepasst.
+- Theme-Anzeigenamen **Terminion** und **Terminion Light**.
 - Sichtbare Marketplace-/Plugin-Texte, native Dialog-/Berechtigungstexte,
   CLI-Hilfe und Meldungen sowie MCP-Fehlermeldungen.
 - MSIX-Anzeigenamen, Linux-Authentifizierungsdialog, README-/Beitragsüberschriften,
@@ -116,5 +116,5 @@ Bekannte Bestandsabweichung: `sectionsDefault.test.tsx`, Test
 „appearance renders as before at default values“. Der vorhandene Snapshot
 enthält die bereits in HEAD definierte Theme-Karte `AMOLED Black` nicht.
 Der isolierte Vergleich zeigt ausschließlich diese zusätzliche Karte;
-Introitus-Anzeigenamen stimmen. Kein anderer Theme-Inhalt und kein
+Terminion-Anzeigenamen stimmen. Kein anderer Theme-Inhalt und kein
 AMOLED-Snapshot im Rahmen der reinen Umbenennung ergänzt.

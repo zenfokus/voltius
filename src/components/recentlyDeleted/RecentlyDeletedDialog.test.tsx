@@ -141,7 +141,7 @@ test("footer opens vault history; greyed with the reason without a cloud account
   await renderOpen();
   const link = screen.getByRole("button", { name: "Open vault history" }) as HTMLButtonElement;
   expect(link.disabled).toBe(true);
-  expect(link.title).toBe("Vault history needs an Introitus Cloud account");
+  expect(link.title).toBe("Vault history needs a Terminion Cloud account");
 });
 
 test("Delete permanently asks first, then erases and drops the row", async () => {

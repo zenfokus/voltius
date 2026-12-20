@@ -36,9 +36,9 @@ describe("fromJSON", () => {
 
   it("refuses a file without a usable schema version", () => {
     for (const version of [undefined, 0, 1.5, "1"]) {
-      expect(() => fromJSON(JSON.stringify({ version }))).toThrow(/Not a Terminion export bundle/);
+      expect(() => fromJSON(JSON.stringify({ version }))).toThrow(/Not a Termignon export bundle/);
     }
-    expect(() => fromJSON(JSON.stringify([{ version: 1 }]))).toThrow(/Not a Terminion export bundle/);
+    expect(() => fromJSON(JSON.stringify([{ version: 1 }]))).toThrow(/Not a Termignon export bundle/);
   });
 });
 

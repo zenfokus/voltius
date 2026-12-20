@@ -60,7 +60,7 @@ use x509_cert::der::Decode as _;
 // xrdp 0.9 drops the connection when a resize swaps xorgxrdp's buffer while the first paints are in flight.
 const RESIZE_SETTLE: Duration = Duration::from_millis(1500);
 const TIMEOUT_TICK: Duration = Duration::from_secs(5);
-const STANDARD_SECURITY_ONLY: &str = "This RDP server only offers Standard RDP Security, whose RC4 encryption Terminion does not support. Enable TLS or Network Level Authentication (NLA) on the server.";
+const STANDARD_SECURITY_ONLY: &str = "This RDP server only offers Standard RDP Security, whose RC4 encryption Termignon does not support. Enable TLS or Network Level Authentication (NLA) on the server.";
 const NEEDS_USERNAME: &str = "The server requires Network Level Authentication (NLA), which needs a username. Set the host's Username.";
 
 type Framed = MovableTokioFramed<Box<dyn AsyncStream>>;
@@ -103,7 +103,7 @@ pub struct Rdp {
     suppress_output: bool,
 }
 
-const CLIENT_NAME: &str = "Voltius";
+const CLIENT_NAME: &str = "Termignon";
 
 enum Failed {
     Kerberos(DesktopError),
@@ -320,7 +320,7 @@ impl Rdp {
                 ActiveStageOutput::Terminate(reason) => return Err(ended(reason)),
                 ActiveStageOutput::ServerRedirection(_) => {
                     return Err(DesktopError::Unsupported(
-                        "The RDP server redirected the connection to another server, which Terminion does not support yet.".to_owned(),
+                        "The RDP server redirected the connection to another server, which Termignon does not support yet.".to_owned(),
                     ))
                 }
                 ActiveStageOutput::DeactivateAll => {

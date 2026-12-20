@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Your organization uses {{team}} on Terminion",
+        "invite": "Your organization uses {{team}} on Termignon",
         "signIn": "Sign in",
         "pending": {
           "approval": "Waiting for an admin of {{team}} to approve your request",
@@ -102,8 +102,8 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "{{count}} host found in ~/.ssh/config. Import it into Terminion? You can edit it freely afterwards.",
-      "message_other": "{{count}} hosts found in ~/.ssh/config. Import them into Terminion? You can edit them freely afterwards.",
+      "message_one": "{{count}} host found in ~/.ssh/config. Import it into Termignon? You can edit it freely afterwards.",
+      "message_other": "{{count}} hosts found in ~/.ssh/config. Import them into Termignon? You can edit them freely afterwards.",
       "import": "Import…",
       "skip": "Don't import"
     },
@@ -140,11 +140,11 @@
       "failed": {
         "download": "Couldn't download tmux for {{host}}",
         "checksum": "The tmux download for {{host}} didn't match its checksum and was deleted",
-        "noSha256": "This host has no sha256sum or shasum, so Terminion can't verify the download.",
+        "noSha256": "This host has no sha256sum or shasum, so Termignon can't verify the download.",
         "version": "tmux couldn't run from ~/.voltius/bin on this host (is the home folder mounted noexec?)",
-        "unsupported": "{{host}} isn't supported: Terminion installs tmux on Linux x86_64 and arm64 only",
+        "unsupported": "{{host}} isn't supported: Termignon installs tmux on Linux x86_64 and arm64 only",
         "inside": "Install tmux from a session on {{host}} itself, not inside a container",
-        "newer": "{{host}} already has a newer tmux from Terminion",
+        "newer": "{{host}} already has a newer tmux from Termignon",
         "other": "Couldn't install tmux on {{host}}"
       }
     }

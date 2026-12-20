@@ -40,9 +40,9 @@ fn question(s: &SessionInfo, mode: Option<&str>) -> String {
         (Some(email), _) => email.as_str(),
         (None, Some("server")) => "this account",
         (None, Some(_)) => "the local account",
-        (None, None) => "this device's Terminion account",
+        (None, None) => "this device's Termignon account",
     };
-    format!("Sign out {who}? This removes Terminion data stored on this device for this account.")
+    format!("Sign out {who}? This removes Termignon data stored on this device for this account.")
 }
 
 fn report(out: &mut Output, signed_out: bool) -> Result<(), CliError> {
@@ -92,7 +92,7 @@ mod tests {
     use crate::cli_state::logout_marker;
     use std::collections::BTreeMap;
 
-    const QUESTION: &str = "Sign out ada@example.com? This removes Terminion data stored on this device for this account.";
+    const QUESTION: &str = "Sign out ada@example.com? This removes Termignon data stored on this device for this account.";
 
     fn signed_in() -> MemKeys {
         let keys = MemKeys::default();
@@ -216,7 +216,7 @@ mod tests {
         w.running = true;
         let secrets = w.touch("data/secrets.enc");
         let before = w.stored();
-        logout(&w).refused(3, "Quit Terminion first; it holds this account's keys.");
+        logout(&w).refused(3, "Quit Termignon first; it holds this account's keys.");
         assert_eq!(w.stored(), before);
         assert!(secrets.exists());
     }
@@ -234,7 +234,7 @@ mod tests {
         w.system = false;
         logout(&w).refused(4, KEYCHAIN_UNREACHABLE);
         w.keychain = true;
-        logout(&w).refused(3, "Quit Terminion first; it holds this account's keys.");
+        logout(&w).refused(3, "Quit Termignon first; it holds this account's keys.");
     }
 
     #[test]
@@ -282,7 +282,7 @@ mod tests {
         let e = logout(&w).result.unwrap_err();
         assert!(
             e.to_string()
-                .starts_with("Sign out this device's Terminion account? "),
+                .starts_with("Sign out this device's Termignon account? "),
             "{e}"
         );
     }

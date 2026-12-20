@@ -83,7 +83,7 @@
         "none": "tmux も screen もありません：切断するとセッションは終了します。",
         "installing": "tmux {{version}} を ~/.voltius/bin にインストール中… {{step}}",
         "installingBare": "tmux を ~/.voltius/bin にインストール中… {{step}}",
-        "voltius": "tmux {{version}} · ~/.voltius/bin 内の Terminion 同梱版です。新しいセッションに適用されます。",
+        "voltius": "tmux {{version}} · ~/.voltius/bin 内の Termignon 同梱版です。新しいセッションに適用されます。",
         "system": "tmux {{version}} がホストにインストールされています。完全にサポートされています。",
         "unsupported": "このホストはサポートされていません（Linux x86_64 または arm64 のみ）。",
         "connectFirst": "まずこのホストに接続してください",
@@ -91,7 +91,7 @@
         "installPin": "tmux {{version}} をインストール",
         "remove": "削除",
         "removeTitle": "tmux を削除しますか？",
-        "removeMessage": "このホストから Terminion の tmux を削除しますか？ このアカウントでサインインしているすべてのユーザーが、新しいセッションで使えなくなります。実行中のセッションは継続します。"
+        "removeMessage": "このホストから Termignon の tmux を削除しますか？ このアカウントでサインインしているすべてのユーザーが、新しいセッションで使えなくなります。実行中のセッションは継続します。"
       },
       "inheritPersist": "継承（{{state}}）",
       "inheritShellIntegration": "継承（{{state}}）",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "リモート デスクトップ ゲートウェイ経由でしか接続できないコンピューター用です。例: gateway.corp.example.com（:ポート を付けない限りポート 443）。直接接続する場合は空欄のままにします。",
       "rdpGatewaySignIn": "ゲートウェイのサインイン",
       "rdpGatewaySameAsHost": "このホストと同じ",
-      "rdpGatewayRouteOff": "ジャンプホスト、プロキシ、ポートノッキングは適用されません。Terminion は RD ゲートウェイに直接接続します。",
+      "rdpGatewayRouteOff": "ジャンプホスト、プロキシ、ポートノッキングは適用されません。Termignon は RD ゲートウェイに直接接続します。",
       "anonymousLogin": "匿名ログイン",
       "keychainIdentity": "キーチェーンの ID",
       "passphrase": "パスフレーズ",
@@ -269,7 +269,7 @@
       "enable": "接続前にノックする",
       "hint": "このデバイスから、このホストのプロキシ経由で、SSH、SFTP、ポートフォワーディングの接続ごとに事前送信されます。",
       "unavailableViaCommand": "このホストがプロキシコマンド経由で接続している間は利用できません。",
-      "viaBastion": "このホストは {{name}} 経由で接続するため、Terminion はそのホスト自身のノック設定を使用して {{name}} にノックします。",
+      "viaBastion": "このホストは {{name}} 経由で接続するため、Termignon はそのホスト自身のノック設定を使用して {{name}} にノックします。",
       "sequence": "シーケンス",
       "reorderHint": "長押ししてドラッグすると並べ替えできます · この順序で送信されます",
       "port": "ポート",
@@ -288,7 +288,7 @@
         "udp-system": "システムプロキシを使用中は UDP ノックが失敗します。",
         "proxy-command": "ポートノックはプロキシコマンドを経由できません。ノックをオフにするか、このホストに別のプロキシを選択してください。"
       },
-      "serverTooOld": "この Terminion サーバーは古すぎて、チーム保管庫のホスト用のノックシーケンスを保存できません。ここでポートノッキングを使うには、サーバー管理者にサーバーのアップデートを依頼してください。",
+      "serverTooOld": "この Termignon サーバーは古すぎて、チーム保管庫のホスト用のノックシーケンスを保存できません。ここでポートノッキングを使うには、サーバー管理者にサーバーのアップデートを依頼してください。",
       "sequenceUnavailable": "このホストのノックシーケンスは、このデバイスでは利用できません。",
       "sequenceInvalid": "このホストのノックシーケンスが無効です。ホストのポートノッキング設定で修正してください。"
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "NetBird でサインイン",
-      "hint": "JWT を必要とする NetBird ピア用です。NetBird 管理者から提供された設定を使用してください。Terminion は ID プロバイダーのデバイスサインインを開き、SSH ホスト鍵がフィンガープリントと一致するピアにのみトークンを送信します。",
+      "hint": "JWT を必要とする NetBird ピア用です。NetBird 管理者から提供された設定を使用してください。Termignon は ID プロバイダーのデバイスサインインを開き、SSH ホスト鍵がフィンガープリントと一致するピアにのみトークンを送信します。",
       "issuer": "OIDC 発行者（HTTPS）",
       "clientId": "パブリッククライアント ID",
       "fingerprint": "ピアの SSH ホスト鍵（SHA256）",
@@ -328,9 +328,9 @@
       "invalid": "これは TOTP シークレットではありません。Base32 キーまたは otpauth:// リンクを使用してください。",
       "currentCode": "現在のコード：",
       "autofill": "コードを自動入力",
-      "autofillHint": "Terminion がサーバーの確認コードに自動で応答します。保管庫には両方の要素が保存されることになります。",
+      "autofillHint": "Termignon がサーバーの確認コードに自動で応答します。保管庫には両方の要素が保存されることになります。",
       "autofillNeedsSecret": "オンにするには、上に有効な TOTP シークレットを入力してください。",
-      "teamDisabled": "TOTP シークレットは個人用保管庫にのみ保存されます。サーバーから要求されたときは、Terminion がコードの入力を求めます。"
+      "teamDisabled": "TOTP シークレットは個人用保管庫にのみ保存されます。サーバーから要求されたときは、Termignon がコードの入力を求めます。"
     },
     "sudo": {
       "password": "sudo パスワード",
@@ -338,7 +338,7 @@
       "hint": "<code>{{variable}}</code> だけのスニペットを実行したときにのみ、ターミナルに入力されます。",
       "teamDisabled": "sudo パスワードは個人用保管庫にのみ保存されます。チームのホストでは、ご自身で入力してください。",
       "useLogin": "sudo にログインパスワードを使用",
-      "useLoginHint": "Terminion がログインに使用するパスワードを送信します。"
+      "useLoginHint": "Termignon がログインに使用するパスワードを送信します。"
     }
   }
 }

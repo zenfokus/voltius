@@ -17,7 +17,7 @@
     "bind-address-unavailable": "Dieser Computer hat keine Adresse {{address}}",
     "remote-forward-denied": "Der Server hat die Remote-Weiterleitung abgelehnt. Der Port ist dort eventuell schon belegt oder Weiterleitungen sind nicht erlaubt",
     "ssh-legacy-algorithms-required": "Der Server bietet nur ältere Algorithmen an, die standardmäßig aus sind ({{offered}}). Schalte für diesen Host „Legacy-Algorithmen“ ein, um zu verbinden.",
-    "ssh-no-common-algorithm": "Der Server bietet nur Algorithmen an, die Terminion nicht unterstützt: {{offered}}.",
+    "ssh-no-common-algorithm": "Der Server bietet nur Algorithmen an, die Termignon nicht unterstützt: {{offered}}.",
     "ssh-key-rejected": "Anmeldung mit öffentlichem Schlüssel abgelehnt",
     "ssh-key-certificate-mismatch": "Anmeldung mit öffentlichem Schlüssel abgelehnt: Das Zertifikat des Schlüssels gehört zu einem anderen Schlüssel oder ist nicht lesbar",
     "ssh-key-certificate-expired": "Anmeldung mit öffentlichem Schlüssel abgelehnt: Das Zertifikat des Schlüssels ist am {{expired}} abgelaufen",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "Keine nutzbare Anmeldemethode. Der Server akzeptiert nur: {{methods}}",
     "ssh-netbird-sso-required": "Dieser Peer verlangt eine NetBird-SSH-Anmeldung.",
     "ssh-netbird-settings-invalid": "Die NetBird-Einstellungen dieses Hosts sind unvollständig. Gib in seinen NetBird-SSH-Einstellungen einen HTTPS-Aussteller, eine öffentliche Client-ID und einen SHA256-Fingerabdruck des Host-Schlüssels ein.",
-    "ssh-netbird-endpoint-origin": "Der Geräte- oder Token-Endpunkt des Identitätsanbieters liegt nicht auf dem HTTPS-Ursprung des Ausstellers, deshalb meldet sich Terminion darüber nicht an. Anbieter wie Google können nicht genutzt werden.",
+    "ssh-netbird-endpoint-origin": "Der Geräte- oder Token-Endpunkt des Identitätsanbieters liegt nicht auf dem HTTPS-Ursprung des Ausstellers, deshalb meldet sich Termignon darüber nicht an. Anbieter wie Google können nicht genutzt werden.",
     "ssh-netbird-provider-unreachable": "Der Identitätsanbieter ist nicht erreichbar. Prüfe deine Verbindung und die Aussteller-URL.",
     "ssh-netbird-provider-error": "Der Identitätsanbieter hat eine unerwartete Antwort gesendet. Versuche es später erneut.",
     "ssh-netbird-device-flow-declined": "Der Identitätsanbieter hat die Geräteanmeldung für diese Client-ID abgelehnt. Bitte deinen Administrator, den Device Authorization Grant zu erlauben.",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} hat die Verbindung geschlossen. Falls es ein RD-Gateway ist, trage es im Feld RD-Gateway des Hosts ein und nutze den Computer dahinter als Host.",
     "pair": {
       "ended": {
-        "accountDevice": "Das andere Gerät ist mit einem Terminion-Konto angemeldet. Melde dich stattdessen hier mit demselben Konto an.",
+        "accountDevice": "Das andere Gerät ist mit einem Termignon-Konto angemeldet. Melde dich stattdessen hier mit demselben Konto an.",
         "bothGrouped": "Beide Geräte sind bereits mit anderen Geräten gekoppelt. Wähle auf einem davon „Diese Gruppe verlassen“ und kopple dann erneut.",
         "alreadyPaired": "Diese Geräte sind bereits gekoppelt.",
         "timedOut": "Zeitüberschreitung beim Koppeln.",

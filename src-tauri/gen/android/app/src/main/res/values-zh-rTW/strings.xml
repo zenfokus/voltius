@@ -4,7 +4,7 @@
     <plurals name="tunnel_notification_title">
         <item quantity="other">已轉送 %d 個連接埠</item>
     </plurals>
-    <string name="session_notification_text">輕觸以返回 Introitus</string>
+    <string name="session_notification_text">輕觸以返回 Termignon</string>
     <plurals name="session_notification_title">
         <item quantity="other">已連線 %d 個 SSH 工作階段</item>
     </plurals>

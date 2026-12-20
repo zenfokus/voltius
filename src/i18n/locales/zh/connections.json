@@ -83,7 +83,7 @@
         "none": "没有 tmux 或 screen：断开连接后会话将结束。",
         "installing": "正在将 tmux {{version}} 安装到 ~/.voltius/bin… {{step}}",
         "installingBare": "正在将 tmux 安装到 ~/.voltius/bin… {{step}}",
-        "voltius": "tmux {{version}} · Terminion 副本，位于 ~/.voltius/bin。适用于新会话。",
+        "voltius": "tmux {{version}} · Termignon 副本，位于 ~/.voltius/bin。适用于新会话。",
         "system": "主机上已安装 tmux {{version}}。完整支持。",
         "unsupported": "不支持此主机（仅支持 Linux x86_64 或 arm64）。",
         "connectFirst": "请先连接到此主机",
@@ -91,7 +91,7 @@
         "installPin": "安装 tmux {{version}}",
         "remove": "移除",
         "removeTitle": "移除 tmux？",
-        "removeMessage": "要从此主机移除 Terminion 的 tmux 吗？使用此账户登录的所有人在新会话中都将失去它。正在运行的会话不受影响。"
+        "removeMessage": "要从此主机移除 Termignon 的 tmux 吗？使用此账户登录的所有人在新会话中都将失去它。正在运行的会话不受影响。"
       },
       "inheritPersist": "继承（{{state}}）",
       "inheritShellIntegration": "继承（{{state}}）",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "用于只能通过远程桌面网关访问的计算机，例如 gateway.corp.example.com（除非加上 :端口，否则使用 443 端口）。留空则直接连接。",
       "rdpGatewaySignIn": "网关登录",
       "rdpGatewaySameAsHost": "与此主机相同",
-      "rdpGatewayRouteOff": "跳板机、代理和端口敲门不适用：Terminion 直接连接到 RD 网关。",
+      "rdpGatewayRouteOff": "跳板机、代理和端口敲门不适用：Termignon 直接连接到 RD 网关。",
       "anonymousLogin": "匿名登录",
       "keychainIdentity": "密钥链身份",
       "passphrase": "口令",
@@ -269,7 +269,7 @@
       "enable": "连接前先敲门",
       "hint": "在每次 SSH、SFTP 和端口转发连接之前，从本设备经由此主机的代理发送。",
       "unavailableViaCommand": "此主机通过代理命令连接时不可用。",
-      "viaBastion": "此主机通过 {{name}} 连接，因此 Terminion 会按 {{name}} 自己的敲门设置对其敲门。",
+      "viaBastion": "此主机通过 {{name}} 连接，因此 Termignon 会按 {{name}} 自己的敲门设置对其敲门。",
       "sequence": "序列",
       "reorderHint": "按住并拖动以重新排序 · 按此顺序发送",
       "port": "端口",
@@ -288,7 +288,7 @@
         "udp-system": "如果使用系统代理，UDP 敲门会失败。",
         "proxy-command": "敲门包无法通过代理命令发送。请关闭端口敲门，或为此主机选择其他代理。"
       },
-      "serverTooOld": "此 Terminion 服务器版本过旧，无法为团队保险库中的主机存储端口敲门序列。请让管理员更新服务器后再在此使用端口敲门。",
+      "serverTooOld": "此 Termignon 服务器版本过旧，无法为团队保险库中的主机存储端口敲门序列。请让管理员更新服务器后再在此使用端口敲门。",
       "sequenceUnavailable": "此设备上没有该主机的敲门序列。",
       "sequenceInvalid": "此主机的敲门序列无效。请在该主机的“端口敲门”设置中修正。"
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "使用 NetBird 登录",
-      "hint": "适用于要求 JWT 的 NetBird 节点。请使用 NetBird 管理员提供的设置。Terminion 会打开身份提供商的设备登录，并且只会把令牌发送给 SSH 主机密钥与指纹一致的节点。",
+      "hint": "适用于要求 JWT 的 NetBird 节点。请使用 NetBird 管理员提供的设置。Termignon 会打开身份提供商的设备登录，并且只会把令牌发送给 SSH 主机密钥与指纹一致的节点。",
       "issuer": "OIDC 签发机构（HTTPS）",
       "clientId": "公共客户端 ID",
       "fingerprint": "节点 SSH 主机密钥（SHA256）",
@@ -328,9 +328,9 @@
       "invalid": "这不是 TOTP 密钥：请使用 Base32 密钥或 otpauth:// 链接。",
       "currentCode": "当前验证码：",
       "autofill": "自动填写验证码",
-      "autofillHint": "Terminion 会自动回答服务器的验证码请求。此时保险库同时保存两个因素。",
+      "autofillHint": "Termignon 会自动回答服务器的验证码请求。此时保险库同时保存两个因素。",
       "autofillNeedsSecret": "请先在上方输入有效的 TOTP 密钥。",
-      "teamDisabled": "TOTP 密钥只保存在个人保险库中。服务器询问时，Terminion 会向你询问验证码。"
+      "teamDisabled": "TOTP 密钥只保存在个人保险库中。服务器询问时，Termignon 会向你询问验证码。"
     },
     "sudo": {
       "password": "sudo 密码",
@@ -338,7 +338,7 @@
       "hint": "只有在运行仅包含 <code>{{variable}}</code> 的代码片段时，才会输入到终端。",
       "teamDisabled": "sudo 密码只保存在个人保险库中。在团队主机上请自行输入。",
       "useLogin": "sudo 使用登录密码",
-      "useLoginHint": "发送 Terminion 登录时使用的密码。"
+      "useLoginHint": "发送 Termignon 登录时使用的密码。"
     }
   }
 }

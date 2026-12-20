@@ -77,7 +77,7 @@ pub(crate) fn with_causes(e: &dyn std::error::Error) -> String {
 /// We hand reqwest a preconfigured rustls config with bundled webpki roots instead.
 pub(crate) fn client_builder() -> reqwest::ClientBuilder {
     crate::tls::install_default_provider();
-    let builder = reqwest::Client::builder().user_agent("Voltius");
+    let builder = reqwest::Client::builder().user_agent("Termignon");
     #[cfg(target_os = "android")]
     let builder = builder.use_preconfigured_tls(android_tls_config());
     builder

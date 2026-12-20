@@ -104,7 +104,7 @@
       "groupNotImported": "Nicht importiert",
       "viaJump": "über {{hosts}}",
       "teamKeysWarning": "Diese privaten Schlüssel werden mit allen Mitgliedern von {{team}} geteilt.",
-      "newerBackup": "Diese Sicherung stammt aus einer neueren Version von Terminion. Was diese Version nicht kennt, wird ausgelassen. Aktualisiere Terminion, um alles zu importieren.",
+      "newerBackup": "Diese Sicherung stammt aus einer neueren Version von Termignon. Was diese Version nicht kennt, wird ausgelassen. Aktualisiere Termignon, um alles zu importieren.",
       "notice": {
         "pattern": "Muster: wird auf passende Hosts angewendet, nicht einzeln importiert",
         "match": "Match-Block: nicht unterstützt, ignoriert",
@@ -123,7 +123,7 @@
     "userData": {
       "import": {
         "openFileLabel": "Datei öffnen…",
-        "placeholder": "Füge hier ein Terminion-Einstellungs-JSON ein oder lege eine Datei ab…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Füge hier ein Termignon-Einstellungs-JSON ein oder lege eine Datei ab…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "{{count}} Einstellungsbereich gefunden",
         "foundSections_other": "{{count}} Einstellungsbereiche gefunden",
         "applying": "Wird übernommen…",
@@ -164,7 +164,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Füge hier Terminion-JSON ein oder lege eine .json-Datei ab…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Füge hier Termignon-JSON ein oder lege eine .json-Datei ab…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "Tabelle",
@@ -221,7 +221,7 @@
     },
     "passwordManagers": {
       "chip": "Passwortmanager",
-      "hint": "Terminion liest die Einträge einmal über die eigene CLI des Managers und legt eine Kopie in deinem Tresor ab. Verbunden bleibt es nicht.",
+      "hint": "Termignon liest die Einträge einmal über die eigene CLI des Managers und legt eine Kopie in deinem Tresor ab. Verbunden bleibt es nicht.",
       "loading": "Einträge werden gelesen…",
       "missing": "{{cli}} ist nicht installiert oder nicht im PATH.",
       "signedOut": "Melde dich einmal in einem Terminal an und versuche es dann erneut:",
@@ -234,9 +234,9 @@
       "noEntries": "Keine passenden Einträge.",
       "alreadyImported": "schon importiert",
       "importSelected": "Auswahl importieren ({{count}})",
-      "imported": "{{count}} Objekte importiert. Spätere Änderungen in {{manager}} meldet Terminion.",
+      "imported": "{{count}} Objekte importiert. Spätere Änderungen in {{manager}} meldet Termignon.",
       "pickManager": "Wähle einen Passwortmanager, um seine Einträge zu lesen.",
-      "totpSkipped": "Ausgelassene TOTP-Geheimnisse: {{count}}. Terminion kann nur ein Base32-Geheimnis oder einen otpauth://totp-Link nutzen.",
+      "totpSkipped": "Ausgelassene TOTP-Geheimnisse: {{count}}. Termignon kann nur ein Base32-Geheimnis oder einen otpauth://totp-Link nutzen.",
       "desktopOnly": "Der Import aus einem Passwortmanager braucht die Desktop-App: Sie liest die Einträge über die CLI des Managers (op, bw oder pass-cli), und die gibt es auf Smartphones nicht.",
       "lockedPass": "Proton Pass ist gesperrt oder nicht erreichbar. Führe in einem Terminal pass-cli session unlock (oder pass-cli info) aus und versuche es dann erneut."
     }

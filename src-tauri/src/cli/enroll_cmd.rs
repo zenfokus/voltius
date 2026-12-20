@@ -92,7 +92,7 @@ fn refusal(e: ResolveError, token: &EnrollmentToken) -> CliError {
 
 fn parse_token(raw: &str) -> Result<EnrollmentToken, CliError> {
     enrollment_token::parse(raw)
-        .ok_or_else(|| CliError::Usage("That is not a Terminion enrolment token.".into()))
+        .ok_or_else(|| CliError::Usage("That is not a Termignon enrolment token.".into()))
 }
 
 pub(super) fn token_in(doc: &PolicyDoc) -> Option<EnrollmentToken> {
@@ -160,7 +160,7 @@ pub(super) fn run_enroll(
         format!("Already enrolled ({host}); couldn't reach the server to check the token.")
     } else if changed {
         format!(
-            "Enrolled this machine{team_part} ({host}). Terminion asks people to sign in at next launch."
+            "Enrolled this machine{team_part} ({host}). Termignon asks people to sign in at next launch."
         )
     } else {
         format!("Already enrolled{team_part} ({host}).")
@@ -343,7 +343,7 @@ mod tests {
         r.unwrap();
         assert_eq!(
             text,
-            "Enrolled this machine in Acme (v.acme.com). Terminion asks people to sign in at next launch.\n"
+            "Enrolled this machine in Acme (v.acme.com). Termignon asks people to sign in at next launch.\n"
         );
         assert_eq!(stored(&m), Some(token()));
     }
@@ -472,7 +472,7 @@ mod tests {
         r.unwrap();
         assert_eq!(
             text,
-            "Enrolled this machine (v.acme.com). Terminion asks people to sign in at next launch.\n"
+            "Enrolled this machine (v.acme.com). Termignon asks people to sign in at next launch.\n"
         );
         assert_eq!(stored(&m), Some(token()));
     }

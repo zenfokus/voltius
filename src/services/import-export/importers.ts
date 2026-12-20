@@ -31,7 +31,7 @@ export interface Importer {
 export const IMPORTERS: Importer[] = [
   {
     key: "voltius",
-    label: "Terminion JSON",
+    label: "Termignon JSON",
     icon: "lucide:braces",
     subKey: "importExport.importers.voltius.sub",
     fileAccept: ".json",

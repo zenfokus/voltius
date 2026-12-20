@@ -144,7 +144,7 @@
       "terminalOutputCopied": "Terminalausgabe kopiert",
       "databaseTool": "Datenbank: {{tool}}",
       "vaultHistory": "Tresorverlauf",
-      "vaultHistoryNeedsCloud": "Der Tresorverlauf erfordert ein Terminion-Cloud-Konto",
+      "vaultHistoryNeedsCloud": "Der Tresorverlauf erfordert ein Termignon-Cloud-Konto",
       "recentlyDeleted": "Zuletzt gelöscht"
     },
     "dialogLabel": "Befehlspalette",

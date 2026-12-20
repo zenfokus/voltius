@@ -29,7 +29,7 @@ describe("filterSessions", () => {
   const rows = [
     row(41, { user: "alice", query: "UPDATE orders SET paid = true" }),
     row(42, { user: "bob", database: "billing", state: "idle", query: null }),
-    row(43, { client: "192.168.1.9", application: "Voltius", state: "idleInTransaction" }),
+    row(43, { client: "192.168.1.9", application: "Termignon", state: "idleInTransaction" }),
   ];
 
   it("matches id, user, database, client, application, state and query, any case", () => {
@@ -37,7 +37,7 @@ describe("filterSessions", () => {
     expect(ids(filterSessions(rows, { filter: "42", hideIdle: false }))).toEqual([42]);
     expect(ids(filterSessions(rows, { filter: "billing", hideIdle: false }))).toEqual([42]);
     expect(ids(filterSessions(rows, { filter: "192.168", hideIdle: false }))).toEqual([43]);
-    expect(ids(filterSessions(rows, { filter: "voltius", hideIdle: false }))).toEqual([43]);
+    expect(ids(filterSessions(rows, { filter: "termignon", hideIdle: false }))).toEqual([43]);
     expect(ids(filterSessions(rows, { filter: "idle", hideIdle: false }))).toEqual([42, 43]);
     expect(ids(filterSessions(rows, { filter: "  ", hideIdle: false }))).toEqual([41, 42, 43]);
   });

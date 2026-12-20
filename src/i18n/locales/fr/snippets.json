@@ -50,12 +50,12 @@
       "selectAll": "Tout sélectionner",
       "selectNone": "Effacer",
       "error": {
-        "unsupportedCatalog": "Ce catalogue de snippets est dans un format que cette version de Terminion ne comprend pas. Essayez de mettre à jour l’application."
+        "unsupportedCatalog": "Ce catalogue de snippets est dans un format que cette version de Termignon ne comprend pas. Essayez de mettre à jour l’application."
       }
     },
     "deepLinkInstall": {
       "title": "Installer ces extraits ?",
-      "body": "Ce lien installe des extraits depuis le catalogue communautaire Terminion. Les extraits sont des commandes shell qui s'exécutent sur vos hôtes lorsque vous les utilisez.",
+      "body": "Ce lien installe des extraits depuis le catalogue communautaire Termignon. Les extraits sont des commandes shell qui s'exécutent sur vos hôtes lorsque vous les utilisez.",
       "summary": "{{name}} par {{author}} — {{count}} extraits",
       "unknownAuthor": "un auteur anonyme",
       "destination": "Ils seront ajoutés au coffre {{vault}}.",
@@ -286,7 +286,7 @@
         "noPassword": "{{targets}} : aucun mot de passe sudo enregistré.",
         "atPrompt": "{{targets}} : aucune commande en cours, donc rien ne demande de mot de passe."
       },
-      "unknown": "{{targets}} : l'intégration du shell est désactivée, Terminion ne peut pas savoir si sudo demande le mot de passe. N'envoyez que si c'est le cas.",
+      "unknown": "{{targets}} : l'intégration du shell est désactivée, Termignon ne peut pas savoir si sudo demande le mot de passe. N'envoyez que si c'est le cas.",
       "sendAnyway": "Envoyer quand même",
       "mixed": "« {{name}} » n'a pas été lancé : {{variable}} ne fonctionne que comme snippet entier, lancé depuis un terminal."
     }

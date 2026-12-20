@@ -4,7 +4,7 @@ import { PasswordManagerImport } from "@/components/password-managers/PasswordMa
 import { openSystemDialog as openDialog } from "@/services/systemDialog";
 import { useTranslation } from "react-i18next";
 import { Icon } from "@iconify/react";
-import LogoSvg from "/logo.svg?react";
+import LogoSvg from "@/assets/termignon-logo.svg?react";
 import { useDefaultVaultId, resolveVaultIdForSave } from "@/hooks/useWritableVaultIds";
 import { isLocked, madeByNewerVoltius } from "@/services/import-export/formats";
 import { clientVersion } from "@/services/clientHeaders";

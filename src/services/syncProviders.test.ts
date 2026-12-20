@@ -28,7 +28,7 @@ const page = (id: string, icon: string): SettingsPage => ({ id, label: id, icon,
 function inputs(over: Partial<SyncProviderInputs> = {}): SyncProviderInputs {
   return {
     voltius: {
-      label: "Terminion Sync",
+      label: "Termignon Sync",
       state: { status: "success", lastSync: new Date("2026-09-01T09:00:00Z"), error: null, blobSizeBytes: null },
       accountMode: "server",
       isPro: true,
@@ -240,7 +240,7 @@ describe("aggregateSyncStatus", () => {
       })],
       voltius: { ...inputs().voltius, state: { status: "error", lastSync: null, error: "voltius exploded", blobSizeBytes: null } },
     }));
-    expect(aggregateSyncStatus(providers)).toMatchObject({ status: "error", error: "voltius exploded", errorSource: "Terminion Sync" });
+    expect(aggregateSyncStatus(providers)).toMatchObject({ status: "error", error: "voltius exploded", errorSource: "Termignon Sync" });
   });
 });
 
@@ -283,7 +283,7 @@ describe("toSyncProviderSummary", () => {
   test("serialises lastSync to ISO and drops functions", () => {
     const [voltius] = buildSyncProviders(inputs());
     expect(toSyncProviderSummary(voltius)).toEqual({
-      id: "voltius", label: "Terminion Sync", availability: "active", status: "success",
+      id: "voltius", label: "Termignon Sync", availability: "active", status: "success",
       lastSync: "2026-09-01T09:00:00.000Z", error: null,
     });
   });

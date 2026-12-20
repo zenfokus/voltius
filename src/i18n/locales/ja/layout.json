@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "このデバイスにバックアップのコピーを残します",
       "vaultSetAsideToast": "保管庫を {{file}} として退避しました",
       "vaultUnreadableRetry": "別のパスワードを試す",
-      "chooseHowToUse": "Terminion の使い方を選択してください",
+      "chooseHowToUse": "Termignon の使い方を選択してください",
       "savedAccounts": "保存済みアカウント",
       "getStarted": "はじめる",
       "getStartedSub": "アカウント不要 — ネットワーク上のデバイスをペアリングします",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "パスキーを使用するか、リカバリーコードを 1 つ入力してください。",
       "passkeyWaiting": "ブラウザーで操作してから、ここに戻ってください。",
       "passkeyDoneTitle": "完了",
-      "passkeyDoneBody": "Terminion に戻ってください。このタブは閉じて構いません。"
+      "passkeyDoneBody": "Termignon に戻ってください。このタブは閉じて構いません。"
     },
     "mainPanel": {
       "noVaultSelectedTitle": "保管庫が選択されていません",
@@ -132,7 +132,7 @@
         "errorTitle": "チーム保管庫を読み込めませんでした",
         "errorBody": "問題が発生しました。もう一度お試しください。",
         "updateRequiredTitle": "アップデートが必要です",
-        "updateRequiredBody": "このチーム保管庫は、お使いのバージョンの Terminion が対応していない機能を使用しています。開くには Terminion をアップデートしてください。"
+        "updateRequiredBody": "このチーム保管庫は、お使いのバージョンの Termignon が対応していない機能を使用しています。開くには Termignon をアップデートしてください。"
       },
       "manageSubscription": "サブスクリプションを管理 →",
       "tryAgain": "再試行",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "接続を利用できません",
       "sshClient": "SSH クライアント",
       "vaultUnreadable": "保管庫を読み取れません",
-      "keychainHint": "macOS からキーチェーンのパスワードを求められたら、Mac のログインパスワードを入力して「常に許可」を選択してください。macOS は Terminion のアップデートごとに一度確認します。"
+      "keychainHint": "macOS からキーチェーンのパスワードを求められたら、Mac のログインパスワードを入力して「常に許可」を選択してください。macOS は Termignon のアップデートごとに一度確認します。"
     },
     "sync": {
       "title": "同期",
@@ -211,7 +211,7 @@
       "resume": "同期を再開",
       "encryptedBlob": "暗号化されたデータ · {{size}}",
       "local": {
-        "intro": "Terminion がこのネットワーク上のデバイスを検索する許可を求めます。これにより、デバイス同士が直接同期できます。",
+        "intro": "Termignon がこのネットワーク上のデバイスを検索する許可を求めます。これにより、デバイス同士が直接同期できます。",
         "introContinue": "続ける",
         "title": "ローカルネットワーク",
         "pause": "ローカル同期を一時停止",
@@ -222,9 +222,9 @@
           "syncing": "{{name}} と同期中…",
           "none": "近くにデバイスはありません",
           "paused": "ローカル同期は一時停止中です",
-          "blocked": "Terminion がネットワークに接続できません。システム設定 › プライバシーとセキュリティで、ローカルネットワークへのアクセスを許可してください。",
-          "blockedOther": "Terminion がネットワークに接続できません。ファイアウォールでプライベートネットワーク上の Terminion が許可されているか確認してください。",
-          "blockedNetwork": "Terminion がローカルネットワークに接続できません。Wi-Fi に接続しているか確認してください。"
+          "blocked": "Termignon がネットワークに接続できません。システム設定 › プライバシーとセキュリティで、ローカルネットワークへのアクセスを許可してください。",
+          "blockedOther": "Termignon がネットワークに接続できません。ファイアウォールでプライベートネットワーク上の Termignon が許可されているか確認してください。",
+          "blockedNetwork": "Termignon がローカルネットワークに接続できません。Wi-Fi に接続しているか確認してください。"
         },
         "openSettings": "設定を開く",
         "route": {
@@ -243,10 +243,10 @@
           "seenOk": "{{when}} に確認 · 最新の状態",
           "paused": "一時停止中",
           "keyChanged": "このデバイスを確認できません · もう一度ペアリングして確認してください",
-          "moved": "Terminion アカウントに移行しました — 同期を続けるにはそちらでサインインしてください"
+          "moved": "Termignon アカウントに移行しました — 同期を続けるにはそちらでサインインしてください"
         },
         "catchUp": "変更は、両方のデバイスがオンラインになり、互いに通信できるようになった時点で反映されます。",
-        "upsell": "Terminion Cloud なら、デバイスが同時にオンラインでなくても同期が保たれます。",
+        "upsell": "Termignon Cloud なら、デバイスが同時にオンラインでなくても同期が保たれます。",
         "tooltip": "近くのデバイスと同期中",
         "toast": {
           "lan": "{{name}} が近くにあります · Wi-Fi で同期中",
@@ -256,7 +256,7 @@
         "pair": {
           "title": "デバイスをペアリング",
           "searching": "もう一方のデバイスでも「デバイスをペアリング」を開いてください。両方を同じネットワークに接続しておきます。",
-          "signedInHint": "もう一方のデバイスは Terminion アカウントにサインインしていますか？ その場合は、こちらでも同じアカウントでサインインしてください。",
+          "signedInHint": "もう一方のデバイスは Termignon アカウントにサインインしていますか？ その場合は、こちらでも同じアカウントでサインインしてください。",
           "compare": "両方の画面にこのコードが表示されていることを確認してください",
           "confirm": "コードが一致しました",
           "cancel": "キャンセル",
@@ -427,14 +427,14 @@
       "addVault": "保管庫を追加"
     },
     "appLock": {
-      "title": "Terminion はロックされています",
+      "title": "Termignon はロックされています",
       "subtitle": "セッションは引き続き実行中です。",
       "unlockWith": "{{method}} でロック解除",
       "tryAgain": "再試行",
       "systemAuthFailed": "認証に失敗しました。",
       "wrongPassword": "マスターパスワードが正しくありません。",
       "keychainEmpty": "保管庫の鍵がシステムのキーチェーンにありません。マスターパスワードを入力してください。",
-      "promptReason": "Terminion のロック解除",
+      "promptReason": "Termignon のロック解除",
       "sealReason": "この保管庫の鍵をこのデバイスに保持することを確認してください",
       "bindingLost": "デバイスのサインインが変更されました。マスターパスワードを入力してください。",
       "tpmRequired": "チームは TPM で保護された Windows Hello キーを必須としています。マスターパスワードでロックを解除してください。"
@@ -453,7 +453,7 @@
     },
     "enroll": {
       "title": "{{team}} にサインイン",
-      "subtitle": "Terminion アカウントを作成するか、サインインして {{team}} に参加してください。",
+      "subtitle": "Termignon アカウントを作成するか、サインインして {{team}} に参加してください。",
       "orgServer": "組織のサーバー",
       "domainNote": "{{domains}} のメールアドレスを使用してください",
       "approvalNote": "各リクエストは管理者が承認します",
@@ -466,7 +466,7 @@
       "resolving": "登録トークンを確認しています…",
       "confirm": {
         "title": "{{host}} 上の {{team}}",
-        "body": "このリンクが会社から送られたものである場合のみ続行してください。Terminion は {{host}} にサインイン情報を送信します。"
+        "body": "このリンクが会社から送られたものである場合のみ続行してください。Termignon は {{host}} にサインイン情報を送信します。"
       },
       "error": {
         "title": "この登録トークンは使用できません",
@@ -480,7 +480,7 @@
       "outcome": {
         "member": {
           "title": "{{team}} に参加しました",
-          "body": "チーム保管庫は、管理者の Terminion がオンラインになると表示されます。"
+          "body": "チーム保管庫は、管理者の Termignon がオンラインになると表示されます。"
         },
         "approval": {
           "title": "リクエストを送信しました",

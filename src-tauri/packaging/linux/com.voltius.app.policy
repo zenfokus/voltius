@@ -2,11 +2,11 @@
 <!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
   "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
 <policyconfig>
-  <vendor>Terminion</vendor>
+  <vendor>Termignon</vendor>
   <vendor_url>https://voltius.app</vendor_url>
   <action id="com.voltius.app.unlock">
-    <description>Unlock Terminion</description>
-    <message>Authenticate to unlock Terminion</message>
+    <description>Unlock Termignon</description>
+    <message>Authenticate to unlock Termignon</message>
     <defaults>
       <allow_any>auth_self</allow_any>
       <allow_inactive>auth_self</allow_inactive>

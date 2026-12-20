@@ -9,10 +9,10 @@ export function buildTelemetryTools(ports: ToolSurfacePorts): Tool[] {
     {
       name: "sync_status",
       description:
-        "The state of the user's own configuration sync. The top-level fields describe Terminion cloud "
+        "The state of the user's own configuration sync. The top-level fields describe Termignon cloud "
         + "sync: whether it is idle, running, succeeded, failed or offline, when it last succeeded, "
         + "the last error, and the size of the synced blob. `providers` lists every sync provider — "
-        + "Terminion cloud and each installed sync plugin — with its availability (active, "
+        + "Termignon cloud and each installed sync plugin — with its availability (active, "
         + "not_configured, disabled, locked, needs_upgrade, paused), status, last success and last error. "
         + "Says nothing about team vaults.",
       risk: "auto",

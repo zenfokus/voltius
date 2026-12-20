@@ -57,7 +57,7 @@ impl Tight {
             basic if basic < FILL => self.basic(io, basic, rect).await?,
             other => {
                 return Err(DesktopError::Unsupported(format!(
-                    "The server sent Tight data Terminion does not support (compression type {other})"
+                    "The server sent Tight data Termignon does not support (compression type {other})"
                 )))
             }
         };

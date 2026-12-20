@@ -7,7 +7,7 @@
       "sqlitePath": "Ficheiro da base de dados",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "Procurar…",
-      "urlInvalid": "O Terminion não consegue ler este URL de ligação. Use postgres://, mysql://, mariadb://, sqlserver:// ou sqlite:.",
+      "urlInvalid": "O Termignon não consegue ler este URL de ligação. Use postgres://, mysql://, mariadb://, sqlserver:// ou sqlite:.",
       "urlNamedInstance": "As instâncias nomeadas do SQL Server escutam numa porta dinâmica: adicione a porta da instância ao URL.",
       "pgpassImport": "Importar de .pgpass",
       "pgpassDesktopOnly": "Ler o .pgpass só funciona na aplicação de computador.",
@@ -38,11 +38,11 @@
       "caInvalid": "Não é um certificado PEM: deve começar por -----BEGIN CERTIFICATE-----.",
       "caNeedsVerify": "Só é usado quando o certificado é verificado.",
       "clientCertificate": "Certificado de cliente",
-      "clientHint": "Para servidores que pedem ao Terminion que prove quem é. O certificado é guardado com o anfitrião; a chave privada é guardada no cofre como uma palavra-passe.",
+      "clientHint": "Para servidores que pedem ao Termignon que prove quem é. O certificado é guardado com o anfitrião; a chave privada é guardada no cofre como uma palavra-passe.",
       "clientCertField": "Certificado",
       "clientKey": "Chave privada",
       "clientKeyInvalid": "Não é uma chave privada PEM não cifrada: deve começar por -----BEGIN PRIVATE KEY----- (ou RSA / EC PRIVATE KEY).",
-      "clientCertUnsupported": "O {{engine}} não aceita certificados de cliente no Terminion.",
+      "clientCertUnsupported": "O {{engine}} não aceita certificados de cliente no Termignon.",
       "clientCertNeedsTls": "Só é usado com o TLS ativado.",
       "sectionSafety": "Segurança",
       "environmentLabel": "Ambiente",
@@ -53,7 +53,7 @@
         "production": "Produção"
       },
       "readOnly": "Só de leitura",
-      "readOnlyHint": "Bloqueia alterações feitas pelo Terminion. Só uma conta de banco de dados somente leitura garante isso.",
+      "readOnlyHint": "Bloqueia alterações feitas pelo Termignon. Só uma conta de banco de dados somente leitura garante isso.",
       "test": "Testar",
       "testTitle": "Abrir uma ligação com estas definições e depois fechá-la",
       "testSucceeded": "Ligado a {{name}}.",
@@ -944,7 +944,7 @@
         },
         "own": {
           "monitor": "Monitor",
-          "workspace": "Terminion",
+          "workspace": "Termignon",
           "workspaceTip": "Ligação desta janela ({{database}})"
         },
         "column": {
@@ -1298,7 +1298,7 @@
       },
       "note": {
         "sqliteRebuild": "O SQLite não consegue fazer esta alteração no local: a tabela tem de ser reconstruída à mão, por isso não é escrito SQL para ela",
-        "sqliteRebuildLoses": "Reconstruir esta tabela SQLite perderia {{features}}, que o Terminion ainda não consegue manter. Faça antes esta alteração em SQL.",
+        "sqliteRebuildLoses": "Reconstruir esta tabela SQLite perderia {{features}}, que o Termignon ainda não consegue manter. Faça antes esta alteração em SQL.",
         "generatedColumn": "As alterações a colunas geradas e de identidade não entram no script: faça-as à mão",
         "unnamedConstraint": "Uma restrição sem nome não pode ser removida pelo nome: não é escrito SQL para ela",
         "indexNotRebuilt": "O índice {{name}} usa {{method}} e não é recriado pelo SQL",
@@ -1479,7 +1479,7 @@
         "transaction": "Confirme ou reverta primeiro a transação aberta.",
         "identitySqlite": "O SQLite só numera uma coluna sozinho quando ela é uma INTEGER PRIMARY KEY",
         "identityMssql": "O SQL Server não pode adicionar nem remover a identidade de uma coluna existente",
-        "notEditable": "O Terminion ainda não consegue editar isto; fica como está.",
+        "notEditable": "O Termignon ainda não consegue editar isto; fica como está.",
         "commentSqlite": "O SQLite não tem comentários",
         "onePrimaryKey": "A tabela já tem uma chave primária",
         "pickTableFirst": "Escolha primeiro a tabela referenciada",

@@ -306,7 +306,7 @@ async fn handle(
         Err(message) => plain(
             StatusCode::BAD_GATEWAY,
             format!(
-                "Terminion could not reach {}.\n\n{message}",
+                "Termignon could not reach {}.\n\n{message}",
                 upstream.authority
             ),
         ),

@@ -130,7 +130,7 @@
       "groupNotImported": "Neimportováno",
       "viaJump": "přes {{hosts}}",
       "teamKeysWarning": "Tyto soukromé klíče budou sdíleny se všemi členy týmu {{team}}.",
-      "newerBackup": "Tato záloha pochází z novější verze Terminion. Co tato verze nezná, bude vynecháno. Pro import všeho aktualizujte Terminion.",
+      "newerBackup": "Tato záloha pochází z novější verze Termignon. Co tato verze nezná, bude vynecháno. Pro import všeho aktualizujte Termignon.",
       "notice": {
         "pattern": "Vzor: použije se pro odpovídající hosty, sám se neimportuje",
         "match": "Blok Match: nepodporováno, ignorováno",
@@ -149,7 +149,7 @@
     "userData": {
       "import": {
         "openFileLabel": "Otevřít soubor…",
-        "placeholder": "Sem vložte JSON s nastavením Terminion, nebo přetáhněte soubor…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Sem vložte JSON s nastavením Termignon, nebo přetáhněte soubor…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "Nalezena {{count}} sekce nastavení",
         "foundSections_few": "Nalezeny {{count}} sekce nastavení",
         "foundSections_many": "Nalezeno {{count}} sekce nastavení",
@@ -220,7 +220,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Sem vložte JSON z Terminion, nebo přetáhněte soubor .json…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Sem vložte JSON z Termignon, nebo přetáhněte soubor .json…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "Tabulka",
@@ -277,7 +277,7 @@
     },
     "passwordManagers": {
       "chip": "Správce hesel",
-      "hint": "Terminion jednou přečte záznamy přes CLI správce a uloží si kopii do vašeho trezoru. Nezůstává připojený.",
+      "hint": "Termignon jednou přečte záznamy přes CLI správce a uloží si kopii do vašeho trezoru. Nezůstává připojený.",
       "loading": "Načítání záznamů…",
       "missing": "{{cli}} není nainstalováno nebo není v PATH.",
       "signedOut": "Jednou se přihlaste v terminálu a zkuste to znovu:",
@@ -290,9 +290,9 @@
       "noEntries": "Žádné odpovídající záznamy.",
       "alreadyImported": "už importováno",
       "importSelected": "Importovat vybrané ({{count}})",
-      "imported": "Importováno objektů: {{count}}. Terminion ohlásí pozdější změny v {{manager}}.",
+      "imported": "Importováno objektů: {{count}}. Termignon ohlásí pozdější změny v {{manager}}.",
       "pickManager": "Vyberte správce hesel, jehož položky se mají načíst.",
-      "totpSkipped": "Vynechané TOTP klíče: {{count}}. Terminion umí použít jen klíč v Base32 nebo odkaz otpauth://totp.",
+      "totpSkipped": "Vynechané TOTP klíče: {{count}}. Termignon umí použít jen klíč v Base32 nebo odkaz otpauth://totp.",
       "desktopOnly": "Import ze správce hesel vyžaduje desktopovou aplikaci: položky čte přes rozhraní příkazového řádku správce (op, bw nebo pass-cli), které telefony nemají.",
       "lockedPass": "Proton Pass je zamčený nebo nedostupný. Spusťte v terminálu pass-cli session unlock (nebo pass-cli info) a zkuste to znovu."
     }

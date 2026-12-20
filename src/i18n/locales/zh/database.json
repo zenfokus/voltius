@@ -7,7 +7,7 @@
       "sqlitePath": "数据库文件",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "浏览…",
-      "urlInvalid": "Terminion 无法读取此连接 URL。请使用 postgres://、mysql://、mariadb://、sqlserver:// 或 sqlite:。",
+      "urlInvalid": "Termignon 无法读取此连接 URL。请使用 postgres://、mysql://、mariadb://、sqlserver:// 或 sqlite:。",
       "urlNamedInstance": "SQL Server 命名实例使用动态端口：请在 URL 中加上该实例的端口。",
       "pgpassImport": "从 .pgpass 导入",
       "pgpassDesktopOnly": "仅桌面应用可以读取 .pgpass。",
@@ -38,11 +38,11 @@
       "caInvalid": "不是 PEM 证书：必须以 -----BEGIN CERTIFICATE----- 开头。",
       "caNeedsVerify": "仅在验证证书时使用。",
       "clientCertificate": "客户端证书",
-      "clientHint": "用于要求 Terminion 证明身份的服务器。证书随主机保存；私钥像密码一样保存在保险库中。",
+      "clientHint": "用于要求 Termignon 证明身份的服务器。证书随主机保存；私钥像密码一样保存在保险库中。",
       "clientCertField": "证书",
       "clientKey": "私钥",
       "clientKeyInvalid": "不是未加密的 PEM 私钥：必须以 -----BEGIN PRIVATE KEY-----（或 RSA / EC PRIVATE KEY）开头。",
-      "clientCertUnsupported": "在 Terminion 中，{{engine}} 不接受客户端证书。",
+      "clientCertUnsupported": "在 Termignon 中，{{engine}} 不接受客户端证书。",
       "clientCertNeedsTls": "仅在启用 TLS 时使用。",
       "sectionSafety": "安全",
       "environmentLabel": "环境",
@@ -53,7 +53,7 @@
         "production": "生产"
       },
       "readOnly": "只读",
-      "readOnlyHint": "阻止从 Terminion 发出的更改。只有只读数据库账户才能真正保证这一点。",
+      "readOnlyHint": "阻止从 Termignon 发出的更改。只有只读数据库账户才能真正保证这一点。",
       "test": "测试",
       "testTitle": "使用这些设置打开连接，然后关闭",
       "testSucceeded": "已连接到 {{name}}。",
@@ -828,7 +828,7 @@
         },
         "own": {
           "monitor": "监视器",
-          "workspace": "Terminion",
+          "workspace": "Termignon",
           "workspaceTip": "此窗口到 {{database}} 的连接"
         },
         "column": {
@@ -1178,7 +1178,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite 无法就地完成此更改：需要手动重建该表，因此不会为其生成 SQL",
-        "sqliteRebuildLoses": "重建此 SQLite 表会丢失 {{features}}，Terminion 目前还无法保留这些内容。请改用 SQL 进行此更改。",
+        "sqliteRebuildLoses": "重建此 SQLite 表会丢失 {{features}}，Termignon 目前还无法保留这些内容。请改用 SQL 进行此更改。",
         "generatedColumn": "生成列和标识列的更改不会写入脚本：请手动完成",
         "unnamedConstraint": "未命名的约束无法按名称删除：不会为其生成 SQL",
         "indexNotRebuilt": "索引 {{name}} 使用 {{method}}，SQL 不会重建它",
@@ -1335,7 +1335,7 @@
         "transaction": "请先提交或回滚已打开的事务。",
         "identitySqlite": "SQLite 仅在列为 INTEGER PRIMARY KEY 时才自动编号",
         "identityMssql": "SQL Server 无法为现有列添加或移除标识（IDENTITY）",
-        "notEditable": "Terminion 暂时无法编辑此项，它将保持原样。",
+        "notEditable": "Termignon 暂时无法编辑此项，它将保持原样。",
         "commentSqlite": "SQLite 没有注释",
         "onePrimaryKey": "该表已有主键",
         "pickTableFirst": "请先选择被引用的表",

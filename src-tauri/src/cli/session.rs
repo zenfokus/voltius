@@ -6,7 +6,7 @@ use std::path::{Path, PathBuf};
 
 pub(crate) const KEYCHAIN_UNREACHABLE: &str = "Can't reach this user's keychain. Run voltius-cli login in a terminal on the desktop, or sign in from the app.";
 const TOO_MANY_ATTEMPTS: &str = "Too many attempts — wait a minute and try again.";
-const APP_RUNNING: &str = "Quit Terminion first; it holds this account's keys.";
+const APP_RUNNING: &str = "Quit Termignon first; it holds this account's keys.";
 pub(crate) const ACCOUNT_ID: &str = "account_id";
 
 pub(crate) trait Keys {

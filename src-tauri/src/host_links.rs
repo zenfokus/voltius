@@ -131,7 +131,7 @@ mod handler {
             if previous.as_deref() == Some(ours.as_str()) {
                 return Ok(());
             }
-            // Another Voltius copy's command is nothing to give back to.
+            // Another Termignon copy's command is nothing to give back to.
             let previous = previous.filter(|p| !p.to_ascii_lowercase().contains("voltius"));
             let key = CURRENT_USER.create(KEY).map_err(err)?;
             key.set_string("", "URL:SSH Protocol").map_err(err)?;
@@ -359,7 +359,7 @@ fn file_stem(name: &str) -> String {
     let mut stem: String = trimmed.chars().take(60).collect();
     stem = stem.trim_end_matches(['.', ' ']).to_string();
     if stem.is_empty() {
-        return "Voltius host".into();
+        return "Termignon host".into();
     }
     // Windows reads the device name from the part before the first dot.
     let base_len = stem.find('.').unwrap_or(stem.len());
@@ -553,7 +553,7 @@ mod tests {
     #[test]
     fn file_names_lose_what_desktops_refuse() {
         assert_eq!(file_stem("db/prod: main?"), "db prod  main");
-        assert_eq!(file_stem("..."), "Voltius host");
+        assert_eq!(file_stem("..."), "Termignon host");
         assert_eq!(file_stem("a\nb"), "a b");
         assert_eq!(file_stem(&"x".repeat(80)).len(), 60);
         assert_eq!(file_stem("con"), "con_");

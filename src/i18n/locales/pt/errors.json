@@ -17,7 +17,7 @@
     "bind-address-unavailable": "Este computador não tem o endereço {{address}}",
     "remote-forward-denied": "O servidor recusou o encaminhamento remoto — a porta pode já estar em uso lá, ou o encaminhamento não é permitido",
     "ssh-legacy-algorithms-required": "O servidor só oferece algoritmos antigos, desativados por padrão ({{offered}}). Ative \"Algoritmos Legados\" neste host para conectar.",
-    "ssh-no-common-algorithm": "O servidor só oferece algoritmos que o Terminion não suporta: {{offered}}.",
+    "ssh-no-common-algorithm": "O servidor só oferece algoritmos que o Termignon não suporta: {{offered}}.",
     "ssh-key-rejected": "Autenticação por chave pública rejeitada",
     "ssh-key-certificate-mismatch": "Autenticação por chave pública rejeitada — o certificado da chave é de outra chave ou não pode ser lido",
     "ssh-key-certificate-expired": "Autenticação por chave pública rejeitada — o certificado da chave expirou em {{expired}}",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "Nenhum método de autenticação utilizável — o servidor aceita apenas: {{methods}}",
     "ssh-netbird-sso-required": "Este par requer autenticação NetBird SSH.",
     "ssh-netbird-settings-invalid": "As configurações NetBird deste host estão incompletas. Informe um emissor HTTPS, um ID de cliente público e uma impressão digital SHA256 da chave de host nas configurações NetBird SSH.",
-    "ssh-netbird-endpoint-origin": "O endpoint de dispositivo ou de token do provedor de identidade não está na origem HTTPS do emissor, então o Terminion não fará login por ele. Provedores como o Google não podem ser usados.",
+    "ssh-netbird-endpoint-origin": "O endpoint de dispositivo ou de token do provedor de identidade não está na origem HTTPS do emissor, então o Termignon não fará login por ele. Provedores como o Google não podem ser usados.",
     "ssh-netbird-provider-unreachable": "Não foi possível acessar o provedor de identidade. Verifique sua conexão e o URL do emissor.",
     "ssh-netbird-provider-error": "O provedor de identidade enviou uma resposta inesperada. Tente novamente mais tarde.",
     "ssh-netbird-device-flow-declined": "O provedor de identidade recusou o login por dispositivo para este ID de cliente. Peça ao administrador para permitir o device authorization grant.",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} fechou a conexão. Se for um Gateway RD, informe-o no campo Gateway RD do host e use como host o computador por trás dele.",
     "pair": {
       "ended": {
-        "accountDevice": "O outro dispositivo está conectado a uma conta Terminion. Entre aqui com a mesma conta.",
+        "accountDevice": "O outro dispositivo está conectado a uma conta Termignon. Entre aqui com a mesma conta.",
         "bothGrouped": "Os dois dispositivos já estão pareados com outros dispositivos. Saia do grupo em um deles e pareie de novo.",
         "alreadyPaired": "Estes dispositivos já estão pareados.",
         "timedOut": "O pareamento expirou.",

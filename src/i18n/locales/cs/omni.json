@@ -154,7 +154,7 @@
       "terminalOutputCopied": "Výstup terminálu zkopírován",
       "databaseTool": "Databáze: {{tool}}",
       "vaultHistory": "Historie trezoru",
-      "vaultHistoryNeedsCloud": "Historie trezoru vyžaduje účet Terminion Cloud",
+      "vaultHistoryNeedsCloud": "Historie trezoru vyžaduje účet Termignon Cloud",
       "recentlyDeleted": "Nedávno smazané"
     },
     "dialogLabel": "Paleta příkazů",

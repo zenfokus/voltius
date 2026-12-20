@@ -124,7 +124,7 @@ describe("policyStore", () => {
     const issues = [
       { kind: "unknownKey", layer: "policy", key: "nope", message: "unknown key; ignored" },
       { kind: "newerVersion", layer: null, key: null, message: "policy version 2 is newer" },
-      { kind: "range", layer: "policy", key: "k", message: "range entries need a newer Terminion; ignored" },
+      { kind: "range", layer: "policy", key: "k", message: "range entries need a newer Termignon; ignored" },
     ];
     mocks.invoke.mockResolvedValue(loaded({}, {}, issues));
     await usePolicyStore.getState().load();

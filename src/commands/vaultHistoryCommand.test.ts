@@ -37,6 +37,6 @@ test("palette_command_offers_the_trial_to_free_users_with_a_pro_badge", () => {
 
 test("palette_command_in_local_mode_reports_it_needs_a_cloud_account", () => {
   useSubscriptionStore.setState({ accountMode: "local", isPro: false });
-  expect(commandGuard(cmd())?.()).toEqual({ message: "Vault history needs a Terminion Cloud account", proceed: false });
+  expect(commandGuard(cmd())?.()).toEqual({ message: "Vault history needs a Termignon Cloud account", proceed: false });
   expect(commandBadge(cmd())?.()).toBeUndefined();
 });

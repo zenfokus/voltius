@@ -7,7 +7,7 @@
       "sqlitePath": "Soubor databáze",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "Procházet…",
-      "urlInvalid": "Tuto URL připojení Terminion neumí přečíst. Použijte postgres://, mysql://, mariadb://, sqlserver:// nebo sqlite:.",
+      "urlInvalid": "Tuto URL připojení Termignon neumí přečíst. Použijte postgres://, mysql://, mariadb://, sqlserver:// nebo sqlite:.",
       "urlNamedInstance": "Pojmenované instance SQL Serveru naslouchají na dynamickém portu: přidejte do URL port instance.",
       "pgpassImport": "Importovat z .pgpass",
       "pgpassDesktopOnly": "Čtení .pgpass funguje jen v desktopové aplikaci.",
@@ -38,11 +38,11 @@
       "caInvalid": "Nejde o certifikát PEM: musí začínat řetězcem -----BEGIN CERTIFICATE-----.",
       "caNeedsVerify": "Použije se jen při ověřování certifikátu.",
       "clientCertificate": "Klientský certifikát",
-      "clientHint": "Pro servery, které po Terminionu chtějí prokázat jeho identitu. Certifikát se uloží s hostitelem, soukromý klíč do trezoru stejně jako heslo.",
+      "clientHint": "Pro servery, které po Termignonu chtějí prokázat jeho identitu. Certifikát se uloží s hostitelem, soukromý klíč do trezoru stejně jako heslo.",
       "clientCertField": "Certifikát",
       "clientKey": "Soukromý klíč",
       "clientKeyInvalid": "Nejde o nešifrovaný soukromý klíč PEM: musí začínat řetězcem -----BEGIN PRIVATE KEY----- (nebo RSA / EC PRIVATE KEY).",
-      "clientCertUnsupported": "{{engine}} ve Terminionu klientské certifikáty nepřijímá.",
+      "clientCertUnsupported": "{{engine}} ve Termignonu klientské certifikáty nepřijímá.",
       "clientCertNeedsTls": "Použije se jen se zapnutým TLS.",
       "sectionSafety": "Bezpečnost",
       "environmentLabel": "Prostředí",
@@ -53,7 +53,7 @@
         "production": "Produkce"
       },
       "readOnly": "Jen pro čtení",
-      "readOnlyHint": "Blokuje změny provedené z Terminion. Zaručí to jen databázový účet jen pro čtení.",
+      "readOnlyHint": "Blokuje změny provedené z Termignon. Zaručí to jen databázový účet jen pro čtení.",
       "test": "Otestovat",
       "testTitle": "Otevřít spojení s tímto nastavením a pak ho zavřít",
       "testSucceeded": "Připojeno k {{name}}.",
@@ -1002,7 +1002,7 @@
         },
         "own": {
           "monitor": "Monitor",
-          "workspace": "Terminion",
+          "workspace": "Termignon",
           "workspaceTip": "Připojení tohoto okna ({{database}})"
         },
         "column": {
@@ -1358,7 +1358,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite tuto změnu nedokáže provést na místě: tabulku je nutné přestavět ručně, proto se pro ni nezapíše žádné SQL",
-        "sqliteRebuildLoses": "Přestavbou této tabulky SQLite by se ztratilo: {{features}}, což Terminion zatím neumí přenést. Proveďte tuto změnu raději v SQL.",
+        "sqliteRebuildLoses": "Přestavbou této tabulky SQLite by se ztratilo: {{features}}, což Termignon zatím neumí přenést. Proveďte tuto změnu raději v SQL.",
         "generatedColumn": "Změny generovaných sloupců a sloupců identity se neskriptují: proveďte je ručně",
         "unnamedConstraint": "Nepojmenované omezení nelze odstranit podle názvu: nezapíše se pro něj žádné SQL",
         "indexNotRebuilt": "Index {{name}} používá {{method}} a SQL ho znovu nevytvoří",
@@ -1551,7 +1551,7 @@
         "transaction": "Nejprve potvrďte nebo vraťte zpět otevřenou transakci.",
         "identitySqlite": "SQLite čísluje sloupec sám, jen když je to INTEGER PRIMARY KEY",
         "identityMssql": "SQL Server nemůže přidat ani odebrat identitu u existujícího sloupce",
-        "notEditable": "Terminion toto zatím neumí upravit; zůstane, jak je.",
+        "notEditable": "Termignon toto zatím neumí upravit; zůstane, jak je.",
         "commentSqlite": "SQLite nemá komentáře",
         "onePrimaryKey": "Tabulka už má primární klíč",
         "pickTableFirst": "Nejprve vyberte odkazovanou tabulku",

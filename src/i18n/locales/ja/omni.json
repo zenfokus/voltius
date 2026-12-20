@@ -144,7 +144,7 @@
       "terminalOutputCopied": "ターミナルの出力をコピーしました",
       "databaseTool": "データベース: {{tool}}",
       "vaultHistory": "ボールト履歴",
-      "vaultHistoryNeedsCloud": "ボールト履歴には Terminion Cloud アカウントが必要です",
+      "vaultHistoryNeedsCloud": "ボールト履歴には Termignon Cloud アカウントが必要です",
       "recentlyDeleted": "最近削除した項目"
     },
     "dialogLabel": "コマンドパレット",

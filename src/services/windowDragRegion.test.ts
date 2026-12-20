@@ -10,7 +10,7 @@ beforeEach(() => {
   vi.clearAllMocks();
   document.body.innerHTML = `
     <div id="bar" data-tauri-drag-region="deep">
-      <span id="title">Terminion</span>
+      <span id="title">Termignon</span>
       <button id="button">+</button>
       <span id="blocked" data-tauri-drag-region="false"><i id="inside"></i></span>
     </div>

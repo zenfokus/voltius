@@ -141,7 +141,7 @@ export async function importObjects(opts: {
 
   const counts = bundleCounts(bundle);
   const newer = madeByNewerVoltius(bundle, await clientVersion())
-    ? { newerSchemaWarning: "this file was written by a newer Terminion; anything that version added and this one doesn't know is left out" }
+    ? { newerSchemaWarning: "this file was written by a newer Termignon; anything that version added and this one doesn't know is left out" }
     : {};
   if (opts.dryRun) return { ok: true, result: { imported: 0, errors: 0, counts, dryRun: true, ...newer } };
 

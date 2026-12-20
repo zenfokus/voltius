@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Deine Organisation nutzt {{team}} auf Terminion",
+        "invite": "Deine Organisation nutzt {{team}} auf Termignon",
         "signIn": "Anmelden",
         "pending": {
           "approval": "Warte darauf, dass ein Admin von {{team}} deine Anfrage freigibt",
@@ -102,8 +102,8 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "{{count}} Host in ~/.ssh/config gefunden. In Terminion importieren? Danach kannst du ihn frei bearbeiten.",
-      "message_other": "{{count}} Hosts in ~/.ssh/config gefunden. In Terminion importieren? Danach kannst du sie frei bearbeiten.",
+      "message_one": "{{count}} Host in ~/.ssh/config gefunden. In Termignon importieren? Danach kannst du ihn frei bearbeiten.",
+      "message_other": "{{count}} Hosts in ~/.ssh/config gefunden. In Termignon importieren? Danach kannst du sie frei bearbeiten.",
       "import": "Importieren…",
       "skip": "Nicht importieren"
     },
@@ -140,11 +140,11 @@
       "failed": {
         "download": "tmux für {{host}} konnte nicht heruntergeladen werden",
         "checksum": "Der tmux-Download für {{host}} passte nicht zu seiner Prüfsumme und wurde gelöscht",
-        "noSha256": "Dieser Host hat weder sha256sum noch shasum, daher kann Terminion den Download nicht prüfen.",
+        "noSha256": "Dieser Host hat weder sha256sum noch shasum, daher kann Termignon den Download nicht prüfen.",
         "version": "tmux konnte auf diesem Host nicht aus ~/.voltius/bin gestartet werden (ist der Home-Ordner mit noexec eingehängt?)",
-        "unsupported": "{{host}} wird nicht unterstützt: Terminion installiert tmux nur unter Linux x86_64 und arm64",
+        "unsupported": "{{host}} wird nicht unterstützt: Termignon installiert tmux nur unter Linux x86_64 und arm64",
         "inside": "Installiere tmux aus einer Sitzung direkt auf {{host}}, nicht in einem Container",
-        "newer": "{{host}} hat bereits ein neueres tmux von Terminion",
+        "newer": "{{host}} hat bereits ein neueres tmux von Termignon",
         "other": "tmux konnte auf {{host}} nicht installiert werden"
       }
     }

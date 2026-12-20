@@ -346,13 +346,13 @@
           "desc": "啟動時直接開啟保險庫，無須再次輸入密碼。啟用期間，密碼會儲存在此裝置的系統鑰匙圈中；在 Linux 與 Windows 上，以您身分執行的其他程式也能讀取此密碼。關閉後每次啟動皆須輸入主密碼。",
           "enableTitle": "記住您的主密碼",
           "enableBody": "輸入您的主密碼，將其儲存在此裝置的系統鑰匙圈中。",
-          "systemAuthNeedsIt": "需在此裝置上啟用「記住主密碼」。若未啟用，Terminion 會在啟動時與保險庫鎖定後要求輸入主密碼，僅鎖定畫面可透過系統身分驗證解鎖。",
+          "systemAuthNeedsIt": "需在此裝置上啟用「記住主密碼」。若未啟用，Termignon 會在啟動時與保險庫鎖定後要求輸入主密碼，僅鎖定畫面可透過系統身分驗證解鎖。",
           "removeFailed": "無法從系統鑰匙圈移除已儲存的主密碼。",
           "storeFailed": "無法將主密碼儲存至系統鑰匙圈。"
         },
         "title": "工作階段安全性",
         "autoLockLabel": "閒置後自動鎖定",
-        "autoLockDesc": "閒置達此時間後，或在您離開應用程式時立即鎖定 Terminion。",
+        "autoLockDesc": "閒置達此時間後，或在您離開應用程式時立即鎖定 Termignon。",
         "timeout": {
           "never": "永不",
           "5min": "5 分鐘",
@@ -367,8 +367,8 @@
           "label": "鎖定時",
           "vault": "鎖定保險庫（關閉工作階段）",
           "screen": "鎖定畫面（保持工作階段執行）",
-          "vaultDesc": "從記憶體中清除保險庫金鑰。已開啟的工作階段將會關閉，且 Terminion 會重新載入。",
-          "screenDesc": "遮蔽 Terminion 畫面，同時保持工作階段、連接埠轉送與檔案傳輸繼續執行。"
+          "vaultDesc": "從記憶體中清除保險庫金鑰。已開啟的工作階段將會關閉，且 Termignon 會重新載入。",
+          "screenDesc": "遮蔽 Termignon 畫面，同時保持工作階段、連接埠轉送與檔案傳輸繼續執行。"
         },
         "systemAuth": {
           "toggle": "使用系統身分驗證解鎖",
@@ -383,7 +383,7 @@
           "keyProtection": {
             "hardware": "已繫結至此裝置的 TPM。",
             "software": "已繫結至 Windows Hello。此裝置沒有可用的 TPM，因此 Windows 以軟體方式保存金鑰。",
-            "unknown": "已繫結至 Windows Hello。Terminion 無法確認金鑰是否由 TPM 保存。"
+            "unknown": "已繫結至 Windows Hello。Termignon 無法確認金鑰是否由 TPM 保存。"
           },
           "bindNow": "立即繫結",
           "tpmRequired": "你的團隊要求使用由 TPM 保護的 Windows Hello 金鑰；此裝置的金鑰以軟體方式保存。",
@@ -402,10 +402,10 @@
           }
         },
         "needsSystemAuth": "請開啟系統身分驗證，才能鎖定未設定主密碼的帳號。",
-        "immediateVaultWarning": "使用「鎖定保險庫」時，即使短暫離開 Terminion 也會關閉所有已開啟的工作階段。「鎖定畫面」則會讓工作階段繼續執行。",
+        "immediateVaultWarning": "使用「鎖定保險庫」時，即使短暫離開 Termignon 也會關閉所有已開啟的工作階段。「鎖定畫面」則會讓工作階段繼續執行。",
         "policy": {
           "timeout": "由 {{teams}} 設定：最長 {{duration}}。",
-          "timeoutImmediately": "由 {{teams}} 設定：離開 Terminion 時立即鎖定。",
+          "timeoutImmediately": "由 {{teams}} 設定：離開 Termignon 時立即鎖定。",
           "vault": "由 {{teams}} 設定：必須使用「鎖定保險庫」。"
         }
       },
@@ -465,7 +465,7 @@
         "errorSamePassword": "新密碼必須與目前密碼不同",
         "successMsg": "密碼已成功變更。",
         "successNote": "您仍維持登入狀態，保險庫項目維持不變。",
-        "deviceUnlockDropped": "{{method}} 已無法在此裝置上解鎖 Terminion：無法儲存新密碼。使用主密碼解鎖一次即可重新啟用。",
+        "deviceUnlockDropped": "{{method}} 已無法在此裝置上解鎖 Termignon：無法儲存新密碼。使用主密碼解鎖一次即可重新啟用。",
         "done": "完成",
         "changing": "正在變更……",
         "changeBtn": "變更密碼"
@@ -514,7 +514,7 @@
         "subOff": "在新裝置登入時要求驗證碼或通行金鑰",
         "subOn": "已開啟。在新裝置登入時需要第二步驗證",
         "intro": "在新裝置登入時，輸入主密碼後將會要求第二步驗證。請先選擇一種方式，之後隨時可新增另一種。",
-        "introDevices": "開啟此功能會登出您的其他裝置。這些裝置需要較新版本的 Terminion 才能重新登入。",
+        "introDevices": "開啟此功能會登出您的其他裝置。這些裝置需要較新版本的 Termignon 才能重新登入。",
         "continue": "繼續",
         "scan": "請使用驗證器應用程式掃描此 QR 碼，或手動輸入下方金鑰。",
         "qrLabel": "供驗證器應用程式掃描的 QR 碼",
@@ -542,7 +542,7 @@
         "passkey": "通行金鑰",
         "passkeys": "通行金鑰",
         "passkeySub": "透過瀏覽器使用指紋、臉部辨識或安全金鑰",
-        "passkeyIntro": "Terminion 將開啟瀏覽器以建立通行金鑰，完成後再返回此處。",
+        "passkeyIntro": "Termignon 將開啟瀏覽器以建立通行金鑰，完成後再返回此處。",
         "passkeyName": "名稱，例如「筆電」",
         "passkeyCreate": "在瀏覽器中繼續",
         "passkeyAdd": "新增通行金鑰",
@@ -562,7 +562,7 @@
       },
       "lockVault": {
         "label": "立即鎖定",
-        "sub": "依上方選擇的方式鎖定 Terminion"
+        "sub": "依上方選擇的方式鎖定 Termignon"
       },
       "signOut": {
         "label": "登出雲端帳號",
@@ -635,7 +635,7 @@
           "mdm": "受管設定（MDM）",
           "auditLogs": "本機稽核紀錄",
           "cloudSync": "雲端同步，即使裝置未同時上線也能同步",
-          "cloudBackup": "Terminion Cloud 加密備份",
+          "cloudBackup": "Termignon Cloud 加密備份",
           "crossDeviceSessions": "跨裝置工作階段",
           "unlimitedVaults": "無上限私人保險庫",
           "terminalSharing_other": "終端機共享：{{count}} 個工作階段，每個最多 {{guests}} 位訪客",
@@ -666,10 +666,10 @@
       }
     },
     "diagnostics": {
-      "intro": "使用 Terminion 時遇到問題嗎？建立回報並傳送給開發者，有助於追蹤難以重現的錯誤。",
+      "intro": "使用 Termignon 時遇到問題嗎？建立回報並傳送給開發者，有助於追蹤難以重現的錯誤。",
       "troubleshootingTitle": "疑難排解",
       "verboseLabel": "詳細紀錄（僅限本次工作階段）",
-      "verboseSub": "記錄額外細節以協助診斷問題，重新啟動 Terminion 後將恢復為一般模式。",
+      "verboseSub": "記錄額外細節以協助診斷問題，重新啟動 Termignon 後將恢復為一般模式。",
       "verboseHint": "詳細紀錄已開啟。若要擷取問題：\n1. 現在重現該問題\n2. 回到此處建立錯誤回報",
       "reportTitle": "錯誤回報",
       "createButton": "建立錯誤回報",
@@ -677,7 +677,7 @@
       "createdButton": "回報已儲存",
       "reportSub": "包含應用程式紀錄與系統資訊，絕不包含您的密碼、金鑰或終端機內容。",
       "whatsIncluded": "包含哪些內容？",
-      "includedBody": "包含項目：\n• 應用程式紀錄（Terminion 的執行過程，已移除敏感數值）\n• 應用程式版本、作業系統與啟用中的外掛程式\n不包含項目：\n• 密碼、保險庫內容或私鑰\n• 終端機輸出或您輸入的任何內容\n回報會儲存至您的電腦，不會自動傳送，由您自行決定要分享至何處。",
+      "includedBody": "包含項目：\n• 應用程式紀錄（Termignon 的執行過程，已移除敏感數值）\n• 應用程式版本、作業系統與啟用中的外掛程式\n不包含項目：\n• 密碼、保險庫內容或私鑰\n• 終端機輸出或您輸入的任何內容\n回報會儲存至您的電腦，不會自動傳送，由您自行決定要分享至何處。",
       "toastSaved": "回報已儲存：{{name}}",
       "toastError": "無法建立回報：{{reason}}",
       "toastGenericError": "發生錯誤。"
@@ -685,8 +685,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "僅限桌面版：MCP 用戶端透過您電腦上的本機通訊端連線至 Terminion。",
-        "sub": "允許本機 MCP 用戶端（例如 Claude Code）透過私人通訊端執行以下操作：在您保險庫中的所有主機與本機電腦上執行指令、讀取／寫入／刪除檔案；建立、變更或刪除已儲存的連線、金鑰與身分；在這些主機上執行您儲存的指令片段；授權 SSH 主機金鑰；讀取您輸入過的指令；檢視、取消或重試檔案傳輸；檢視已儲存主機的可連線狀態；重新排列終端機分頁與分割窗格；管理團隊成員與邀請；將終端機工作階段分享給團隊或移交控制權；讀取與變更此應用程式的所有設定，以及讀取您的訂閱資訊。授權核准是在該用戶端進行，而非在 Terminion 中。預設為關閉。該用戶端亦可安裝、更新與移除外掛程式，並匯出或匯入您儲存的物件。",
+        "desktopOnly": "僅限桌面版：MCP 用戶端透過您電腦上的本機通訊端連線至 Termignon。",
+        "sub": "允許本機 MCP 用戶端（例如 Claude Code）透過私人通訊端執行以下操作：在您保險庫中的所有主機與本機電腦上執行指令、讀取／寫入／刪除檔案；建立、變更或刪除已儲存的連線、金鑰與身分；在這些主機上執行您儲存的指令片段；授權 SSH 主機金鑰；讀取您輸入過的指令；檢視、取消或重試檔案傳輸；檢視已儲存主機的可連線狀態；重新排列終端機分頁與分割窗格；管理團隊成員與邀請；將終端機工作階段分享給團隊或移交控制權；讀取與變更此應用程式的所有設定，以及讀取您的訂閱資訊。授權核准是在該用戶端進行，而非在 Termignon 中。預設為關閉。該用戶端亦可安裝、更新與移除外掛程式，並匯出或匯入您儲存的物件。",
         "running": "執行中",
         "quickSetup": {
           "title": "快速設定",
@@ -706,7 +706,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "執行一次此指令，將 Terminion 註冊至 Claude Code。上方伺服器必須處於啟用狀態，用戶端才能連線。",
+            "claudeCode": "執行一次此指令，將 Termignon 註冊至 Claude Code。上方伺服器必須處於啟用狀態，用戶端才能連線。",
             "mcpServers": "將此區塊加入 claude_desktop_config.json（Claude Desktop）或 .cursor/mcp.json（Cursor、Cline、Windsurf）。上方伺服器必須處於啟用狀態，用戶端才能連線。",
             "vscode": "將此區塊加入 .vscode/mcp.json。VS Code 使用的是「servers」而非「mcpServers」；若直接貼上 Cursor 格式的區塊，系統會靜默略過而不載入任何內容。",
             "opencode": "將此區塊加入 opencode.json（專案）或 ~/.config/opencode/opencode.json（全域）。"
@@ -747,8 +747,8 @@
           "apply": "套用",
           "later": "稍後",
           "applyFailed": "無法套用 {{count}} 個項目，這些項目將保留在清單中。",
-          "removed": "已從 {{manager}} 移除。要取消連結嗎？Terminion 中的副本將會保留。",
-          "conflict": "在 Terminion 中亦有變更",
+          "removed": "已從 {{manager}} 移除。要取消連結嗎？Termignon 中的副本將會保留。",
+          "conflict": "在 Termignon 中亦有變更",
           "fields": {
             "username": "使用者名稱",
             "password": "密碼",
@@ -767,7 +767,7 @@
         "pluginInstallReview": "將關閉安裝外掛程式前的同意畫面；但若外掛程式要求敏感權限，仍會顯示該畫面。",
         "sessionTimeout": "將關閉或延長自動鎖定時間。",
         "lockAction": "將鎖定方式切換為「鎖定畫面」，會把您的保險庫金鑰保留在記憶體中。",
-        "systemAuthUnlock": "允許使用裝置登入解鎖 Terminion，鎖定期間會將您的保險庫金鑰保留在系統鑰匙圈中。"
+        "systemAuthUnlock": "允許使用裝置登入解鎖 Termignon，鎖定期間會將您的保險庫金鑰保留在系統鑰匙圈中。"
       }
     },
     "about": {
@@ -787,7 +787,7 @@
       },
       "autoDownload": {
         "title": "自動下載更新",
-        "desc": "在背景下載新版本。無論是否開啟，Terminion 都會檢查更新。"
+        "desc": "在背景下載新版本。無論是否開啟，Termignon 都會檢查更新。"
       },
       "whatsNew": {
         "title": "更新後顯示新功能",
@@ -804,7 +804,7 @@
       "reportBug": "回報錯誤"
     },
     "sync": {
-      "voltiusCloud": "Terminion Cloud",
+      "voltiusCloud": "Termignon Cloud",
       "local": {
         "pairSub": "無須帳號，即可與您網路上的其他裝置同步。",
         "title": "本機同步",
@@ -833,7 +833,7 @@
       },
       "notConnected": {
         "title": "尚未登入",
-        "sub": "即使裝置未同時上線，Terminion Cloud 也能保持各裝置同步並提供加密備份。使用免費帳號即可讓您的裝置自動配對。",
+        "sub": "即使裝置未同時上線，Termignon Cloud 也能保持各裝置同步並提供加密備份。使用免費帳號即可讓您的裝置自動配對。",
         "signIn": "登入"
       },
       "providersTitle": "同步外掛程式",
@@ -929,9 +929,9 @@
           "unreadable": "其副本已損毀，無法讀取"
         },
         "hint": {
-          "unavailable": "通常是暫時性問題，Terminion 會在下次同步時重試。",
-          "undecryptable": "該裝置可能仍在使用較舊的保險庫金鑰。請在該裝置上開啟 Terminion 以上傳新副本；若不再使用，亦可在此將其移除。",
-          "unreadable": "請在該裝置上開啟 Terminion 以上傳新副本；若不再使用，亦可在此將其移除。"
+          "unavailable": "通常是暫時性問題，Termignon 會在下次同步時重試。",
+          "undecryptable": "該裝置可能仍在使用較舊的保險庫金鑰。請在該裝置上開啟 Termignon 以上傳新副本；若不再使用，亦可在此將其移除。",
+          "unreadable": "請在該裝置上開啟 Termignon 以上傳新副本；若不再使用，亦可在此將其移除。"
         },
         "changed": "變更於 {{time}}",
         "lastSynced": "上次讀取於 {{time}}",
@@ -1112,11 +1112,11 @@
       },
       "deepLinkInstall": {
         "title": "要安裝此外掛程式嗎？",
-        "body": "此連結將安裝一個外掛程式。外掛程式會在 Terminion 內執行程式碼，並取得以下列出的權限。",
+        "body": "此連結將安裝一個外掛程式。外掛程式會在 Termignon 內執行程式碼，並取得以下列出的權限。",
         "summary": "{{name}} {{version}}（作者：{{author}}）",
         "source": "來自 {{source}} 目錄。",
         "action": "安裝",
-        "failed": "此連結未指定 Terminion 可安裝的外掛程式"
+        "failed": "此連結未指定 Termignon 可安裝的外掛程式"
       },
       "permissionModal": {
         "installTitle": "要安裝 {{name}} 嗎？",
@@ -1206,7 +1206,7 @@
           },
           "mcpContribute": {
             "label": "向外部 AI 代理開放工具",
-            "description": "允許此外掛程式將自身指令加入 Terminion MCP 伺服器，讓已連線的外部 AI 代理可依此外掛程式權限執行這些指令。"
+            "description": "允許此外掛程式將自身指令加入 Termignon MCP 伺服器，讓已連線的外部 AI 代理可依此外掛程式權限執行這些指令。"
           },
           "vaultsRead": {
             "label": "檢視您的保險庫",
@@ -1354,7 +1354,7 @@
           },
           "pluginsManage": {
             "label": "管理外掛程式",
-            "description": "安裝、更新、移除、啟用與停用外掛程式，並新增市集來源。已安裝外掛程式會依宣告權限在 Terminion 內執行程式碼。"
+            "description": "安裝、更新、移除、啟用與停用外掛程式，並新增市集來源。已安裝外掛程式會依宣告權限在 Termignon 內執行程式碼。"
           },
           "importExportRead": {
             "label": "匯出您的資料",
@@ -1428,7 +1428,7 @@
         "title": "檔案存取",
         "enable": {
           "title": "允許其他裝置開啟此電腦上的檔案",
-          "desc": "您的其他 Terminion 裝置可透過 SFTP 瀏覽下方資料夾。預設為關閉。"
+          "desc": "您的其他 Termignon 裝置可透過 SFTP 瀏覽下方資料夾。預設為關閉。"
         },
         "folders": "共用資料夾",
         "addFolder": "新增資料夾",
@@ -1506,9 +1506,9 @@
     "hosts": {
       "sshLinks": {
         "title": "ssh:// 連結",
-        "toggle": "使用 Terminion 開啟 ssh:// 連結",
-        "desc": "如 ssh://user@host:22 的連結會開啟並預填快速連線提示，仍須由您按下「連線」。關閉後會取消 Terminion 作為您使用者帳號的處理程式。",
-        "overridden": "Windows 目前將 ssh:// 連結交由您在「設定 › 應用程式 › 預設應用程式」中選擇的其他程式開啟。請先至該處重設選項，才能讓 Terminion 開啟這些連結。",
+        "toggle": "使用 Termignon 開啟 ssh:// 連結",
+        "desc": "如 ssh://user@host:22 的連結會開啟並預填快速連線提示，仍須由您按下「連線」。關閉後會取消 Termignon 作為您使用者帳號的處理程式。",
+        "overridden": "Windows 目前將 ssh:// 連結交由您在「設定 › 應用程式 › 預設應用程式」中選擇的其他程式開啟。請先至該處重設選項，才能讓 Termignon 開啟這些連結。",
         "unsupported": {
           "store": "Microsoft Store 版本無法接管 ssh:// 連結，因為 Windows 限制 Store 應用程式存取這些設定。從 voltius.app 下載的安裝程式則支援此功能。",
           "platform": "macOS 不支援此功能。"
@@ -1579,14 +1579,14 @@
       },
       "persistentSessions": {
         "title": "持續工作階段",
-        "desc": "透過將遠端 Shell 包裝在 tmux（若無則退回使用 screen）中，即使斷線也能保持 Shell 與執行中的行程運作。主機須安裝 tmux 或 screen。可在個別主機連線設定的「進階」中覆寫；若主機沒有 tmux，Terminion 也可從主機設定中自行安裝（無須 root 權限）。"
+        "desc": "透過將遠端 Shell 包裝在 tmux（若無則退回使用 screen）中，即使斷線也能保持 Shell 與執行中的行程運作。主機須安裝 tmux 或 screen。可在個別主機連線設定的「進階」中覆寫；若主機沒有 tmux，Termignon 也可從主機設定中自行安裝（無須 root 權限）。"
       },
       "tmuxAutoUpdate": {
-        "title": "自動更新 Terminion 安裝的 tmux",
-        "desc": "在由 Terminion 安裝 tmux 的主機上，連線時自動安裝新版本。執行中的工作階段會維持原版本直到結束。每次下載皆會比對此 Terminion 版本隨附的檢查碼。關閉後僅能從主機設定手動更新。"
+        "title": "自動更新 Termignon 安裝的 tmux",
+        "desc": "在由 Termignon 安裝 tmux 的主機上，連線時自動安裝新版本。執行中的工作階段會維持原版本直到結束。每次下載皆會比對此 Termignon 版本隨附的檢查碼。關閉後僅能從主機設定手動更新。"
       },
       "voltiusTmux": {
-        "title": "由 Terminion 安裝的 tmux",
+        "title": "由 Termignon 安裝的 tmux",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "有可用版本 {{pin}}",
         "stillUsed_other": "{{old}} 仍由 {{count}} 個工作階段使用中，結束後將自動移除",
@@ -1613,7 +1613,7 @@
       "sshConfig": {
         "switch": {
           "title": "持續同步 ~/.ssh/config",
-          "desc": "您設定檔中的主機將在您所有電腦的 Terminion 中建立並保持最新狀態。適合搭配自動寫入設定檔的工具（gcloud、MDM 等）使用。"
+          "desc": "您設定檔中的主機將在您所有電腦的 Termignon 中建立並保持最新狀態。適合搭配自動寫入設定檔的工具（gcloud、MDM 等）使用。"
         },
         "vault": {
           "title": "保險庫",
@@ -1629,7 +1629,7 @@
         },
         "off": {
           "title": "確定要關閉持續同步嗎？",
-          "message_other": "這 {{count}} 部受管主機將保留在 Terminion 中並轉為一般主機，您的所有電腦都不會再同步 ~/.ssh/config。",
+          "message_other": "這 {{count}} 部受管主機將保留在 Termignon 中並轉為一般主機，您的所有電腦都不會再同步 ~/.ssh/config。",
           "confirm": "關閉"
         },
         "dialog": {
@@ -1747,7 +1747,7 @@
         "label": "持續工作階段"
       },
       "tmuxAutoUpdate": {
-        "label": "自動更新 Terminion 安裝的 tmux"
+        "label": "自動更新 Termignon 安裝的 tmux"
       },
       "detachedSessionTtl": {
         "label": "關閉閒置的已分離工作階段"

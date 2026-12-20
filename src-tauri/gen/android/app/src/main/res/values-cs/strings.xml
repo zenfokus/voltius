@@ -7,7 +7,7 @@
         <item quantity="many">Přesměrováno %d portu</item>
         <item quantity="other">Přesměrováno %d portů</item>
     </plurals>
-    <string name="session_notification_text">Klepnutím se vrátíte do Introitus</string>
+    <string name="session_notification_text">Klepnutím se vrátíte do Termignonu</string>
     <plurals name="session_notification_title">
         <item quantity="one">Připojena %d relace SSH</item>
         <item quantity="few">Připojeny %d relace SSH</item>

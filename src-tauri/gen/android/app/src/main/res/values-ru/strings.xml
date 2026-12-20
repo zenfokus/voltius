@@ -7,7 +7,7 @@
         <item quantity="many">%d портов проброшено</item>
         <item quantity="other">%d порта проброшено</item>
     </plurals>
-    <string name="session_notification_text">Нажмите, чтобы вернуться в Introitus</string>
+    <string name="session_notification_text">Нажмите, чтобы вернуться в Termignon</string>
     <plurals name="session_notification_title">
         <item quantity="one">%d SSH-сессия подключена</item>
         <item quantity="few">%d SSH-сессии подключены</item>

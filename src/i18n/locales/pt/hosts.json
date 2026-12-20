@@ -51,7 +51,7 @@
       "inUseByOverflow_other": "Em uso por {{name}} + {{count}} outros",
       "inUseByOverflow_many": "Em uso por {{name}} + {{count}} outros",
       "filesSuffix": "arquivos",
-      "knockProtected": "Protegido por batida de porta. Sondado apenas após o Terminion bater.",
+      "knockProtected": "Protegido por batida de porta. Sondado apenas após o Termignon bater.",
       "knockWindowOpen": "Janela de batida aberta",
       "knockProtectedShort": "protegido-por-batida"
     },

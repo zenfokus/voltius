@@ -1,5 +1,5 @@
 //! Proton Pass through `pass-cli`. The CLI keeps its own login (`pass-cli login`);
-//! Voltius lists the vaults, then each vault's items, and reads the one being imported.
+//! Termignon lists the vaults, then each vault's items, and reads the one being imported.
 
 use super::runner::{run, MISSING};
 use super::{ssh_address_of, PmItem, PmKind, PmSecret, PmState};

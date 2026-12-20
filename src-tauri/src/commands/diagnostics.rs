@@ -17,11 +17,11 @@ pub fn set_verbose_logging(enabled: bool) {
 }
 
 const README_TEXT: &str = "\
-Terminion bug report
+Termignon bug report
 ==================
 
 Included:
-  - App logs (what Terminion was doing, with sensitive values removed)
+  - App logs (what Termignon was doing, with sensitive values removed)
   - App version, operating system, and active plugins
 
 NOT included:
@@ -29,7 +29,7 @@ NOT included:
   - Terminal output or anything you typed
 
 This report was saved on your computer. Nothing is sent automatically.
-Send this file to the Terminion developer at contact@voltius.app or on GitHub.
+Send this file to the Termignon developer at contact@voltius.app or on GitHub.
 ";
 
 #[tauri::command]

@@ -112,7 +112,7 @@
     "convert": {
       "title": "Share \"{{vault}}\" with other people?",
       "body": "This turns your private vault into a team vault. Everything already in it moves across, so the people you add see it too.",
-      "offlineWarning": "Opens only while Terminion can reach the sync server — no offline access.",
+      "offlineWarning": "Opens only while Termignon can reach the sync server — no offline access.",
       "keyCustody": "Everyone you add gets a copy of its key. Removing them later doesn't take it back.",
       "change": "You can make it private again later — that removes everyone's access, but not the copies they already have.",
       "cancel": "Cancel",
@@ -249,7 +249,7 @@
       "copyInviteLink": "Copy invite link",
       "revoke": "Revoke invitation",
       "remove": "Remove from vault",
-      "inviteLinkCopied": "Invite link copied — it opens their invitation in Terminion."
+      "inviteLinkCopied": "Invite link copied — it opens their invitation in Termignon."
     },
     "cta": {
       "signInTitle": "Sign in to use team features",
@@ -324,7 +324,7 @@
     },
     "enrollment": {
       "title": "Device enrolment",
-      "explainer": "One company-wide token for deploying Terminion with Ansible or MDM. People who use it ask to join {{team}}.",
+      "explainer": "One company-wide token for deploying Termignon with Ansible or MDM. People who use it ask to join {{team}}.",
       "domainsLabel": "Allowed email domains",
       "domainPlaceholder": "Add a domain",
       "removeDomain": "Remove {{domain}}",
@@ -391,7 +391,7 @@
         "forbidden": "You don't have permission to manage device enrolment."
       },
       "copyLink": "Copy link",
-      "copyLinkTitle": "Copy a link that opens Terminion on this enrolment"
+      "copyLinkTitle": "Copy a link that opens Termignon on this enrolment"
     },
     "offboarding": {
       "removeTitle_one": "Remove {{names}} from this team?",
@@ -424,7 +424,7 @@
       "maxLabel": "Lock after at most",
       "forceVault": "Require Lock vault",
       "forceVaultDesc": "Members can't pick Lock screen, so locking always removes the vault key from memory.",
-      "immediateVaultWarning": "With Immediately and Lock vault, members' open sessions close every time they leave Terminion, even briefly.",
+      "immediateVaultWarning": "With Immediately and Lock vault, members' open sessions close every time they leave Termignon, even briefly.",
       "appliesToAll": "Applies to every member, you included.",
       "requireTpm": "Require the TPM for Windows Hello",
       "requireTpmDesc": "Members on Windows can unlock the vault with Windows Hello only if its key is held by the device's TPM. Other platforms are not affected.",
@@ -510,7 +510,7 @@
     },
     "devicePolicy": {
       "title": "Device policy",
-      "empty": "Lock settings on every member's Terminion. Uses the same format as policy.json.",
+      "empty": "Lock settings on every member's Termignon. Uses the same format as policy.json.",
       "locked_one": "{{count}} locked",
       "locked_other": "{{count}} locked",
       "limited_one": "{{count}} limited",
@@ -524,7 +524,7 @@
       "export": "Export",
       "clear": "Clear",
       "lapsed": "Importing a policy needs Business.",
-      "olderVersions": "Older Terminion versions only apply the app-lock settings.",
+      "olderVersions": "Older Termignon versions only apply the app-lock settings.",
       "loadFailed": "Couldn't load the device policy.",
       "rangeMin": "min {{value}}",
       "rangeMax": "max {{value}}",
@@ -533,12 +533,12 @@
       "fixErrors_one": "Fix {{count}} error in the file and import it again. Warnings do not block saving.",
       "fixErrors_other": "Fix {{count}} errors in the file and import it again. Warnings do not block saving.",
       "warningsOnly": "Warnings do not block saving.",
-      "replaces": "Saving replaces the team policy on every member's Terminion.",
+      "replaces": "Saving replaces the team policy on every member's Termignon.",
       "save": "Save policy",
       "saving": "Saving team policy…",
       "saved": "Team policy saved",
       "clearTitle": "Clear the team policy?",
-      "clearMessage": "Every member's Terminion goes back to its own settings. This also removes the app-lock limits above.",
+      "clearMessage": "Every member's Termignon goes back to its own settings. This also removes the app-lock limits above.",
       "clearConfirm": "Clear policy",
       "clearing": "Clearing team policy…",
       "cleared": "Team policy cleared",
@@ -548,9 +548,9 @@
         "unknownKey": "is unknown to this version; newer apps may use it",
         "type": "has a value this setting doesn't accept",
         "range": "has a range this setting doesn't accept",
-        "newerVersion": "This file needs a newer version of Terminion",
+        "newerVersion": "This file needs a newer version of Termignon",
         "file": "This file isn't a valid policy.json",
-        "plainTimeout": "only applies on newer Terminion versions. Older ones need a maximum: {{example}}"
+        "plainTimeout": "only applies on newer Termignon versions. Older ones need a maximum: {{example}}"
       }
     },
     "joinRequests": {

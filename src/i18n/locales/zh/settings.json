@@ -209,13 +209,13 @@
           "desc": "启动时无需输入即可打开保险库。开启期间，密码保存在此设备的系统钥匙串中；在 Linux 和 Windows 上，以您的身份运行的其他程序可以读取它。关闭后每次启动都需要输入。",
           "enableTitle": "记住主密码",
           "enableBody": "输入主密码，将其保存到此设备的系统钥匙串中。",
-          "systemAuthNeedsIt": "需要在此设备上开启“记住主密码”。否则 Terminion 会在启动时和保险库锁定后要求输入主密码；只有锁屏可以通过系统身份验证解锁。",
+          "systemAuthNeedsIt": "需要在此设备上开启“记住主密码”。否则 Termignon 会在启动时和保险库锁定后要求输入主密码；只有锁屏可以通过系统身份验证解锁。",
           "removeFailed": "无法从系统钥匙串中移除已保存的主密码。",
           "storeFailed": "无法将主密码保存到系统钥匙串中。"
         },
         "title": "会话安全",
         "autoLockLabel": "闲置后自动锁定",
-        "autoLockDesc": "闲置达到此时长后锁定 Terminion，或在你离开应用时立即锁定。",
+        "autoLockDesc": "闲置达到此时长后锁定 Termignon，或在你离开应用时立即锁定。",
         "timeout": {
           "never": "从不",
           "5min": "5 分钟",
@@ -227,18 +227,18 @@
           "immediately": "立即"
         },
         "needsSystemAuth": "开启系统身份验证后，才能锁定没有主密码的账户。",
-        "immediateVaultWarning": "选择“锁定保险库”时，即使短暂离开 Terminion 也会关闭已打开的会话。“锁定屏幕”会让它们继续运行。",
+        "immediateVaultWarning": "选择“锁定保险库”时，即使短暂离开 Termignon 也会关闭已打开的会话。“锁定屏幕”会让它们继续运行。",
         "policy": {
           "timeout": "{{teams}} 的策略：最长 {{duration}}。",
-          "timeoutImmediately": "{{teams}} 的策略：离开 Terminion 时立即锁定。",
+          "timeoutImmediately": "{{teams}} 的策略：离开 Termignon 时立即锁定。",
           "vault": "{{teams}} 的策略：必须使用“锁定保险库”。"
         },
         "lockAction": {
           "label": "锁定方式",
           "vault": "锁定保险库（关闭会话）",
           "screen": "锁定屏幕（会话继续运行）",
-          "vaultDesc": "从内存中移除保险库密钥。已打开的会话会关闭，Terminion 会重新加载。",
-          "screenDesc": "遮挡 Terminion，会话、端口转发和传输继续运行。"
+          "vaultDesc": "从内存中移除保险库密钥。已打开的会话会关闭，Termignon 会重新加载。",
+          "screenDesc": "遮挡 Termignon，会话、端口转发和传输继续运行。"
         },
         "systemAuth": {
           "toggle": "使用系统身份验证解锁",
@@ -253,7 +253,7 @@
           "keyProtection": {
             "hardware": "已绑定到此设备的 TPM。",
             "software": "已绑定到 Windows Hello。此设备没有可用的 TPM，因此 Windows 以软件方式保存密钥。",
-            "unknown": "已绑定到 Windows Hello。Terminion 无法确认密钥是否由 TPM 保存。"
+            "unknown": "已绑定到 Windows Hello。Termignon 无法确认密钥是否由 TPM 保存。"
           },
           "bindNow": "立即绑定",
           "tpmRequired": "你的团队要求使用由 TPM 保护的 Windows Hello 密钥；此设备的密钥以软件方式保存。",
@@ -328,7 +328,7 @@
         "errorSamePassword": "新密码必须与当前密码不同",
         "successMsg": "密码更改成功。",
         "successNote": "您仍处于登录状态。保险库条目未改变。",
-        "deviceUnlockDropped": "{{method}} 已无法在此设备上解锁 Terminion：无法保存新密码。使用主密码解锁一次即可重新启用。",
+        "deviceUnlockDropped": "{{method}} 已无法在此设备上解锁 Termignon：无法保存新密码。使用主密码解锁一次即可重新启用。",
         "done": "完成",
         "changing": "正在更改…",
         "changeBtn": "更改密码"
@@ -377,7 +377,7 @@
         "subOff": "在新设备上登录时要求输入验证码或使用通行密钥",
         "subOn": "已开启。在新设备上登录时需要第二步验证",
         "intro": "输入主密码后，在新设备上登录还需要第二步验证。请选择一种方式，另一种可以稍后添加。",
-        "introDevices": "开启后，您的其他设备将被退出登录。它们需要较新版本的 Terminion 才能重新登录。",
+        "introDevices": "开启后，您的其他设备将被退出登录。它们需要较新版本的 Termignon 才能重新登录。",
         "continue": "继续",
         "scan": "使用身份验证器应用扫描此二维码，或在应用中输入下方的密钥。",
         "qrLabel": "用于身份验证器应用的二维码",
@@ -405,7 +405,7 @@
         "passkey": "通行密钥",
         "passkeys": "通行密钥",
         "passkeySub": "通过浏览器使用指纹、面容或安全密钥",
-        "passkeyIntro": "Terminion 会打开浏览器来创建通行密钥，然后带您回到这里。",
+        "passkeyIntro": "Termignon 会打开浏览器来创建通行密钥，然后带您回到这里。",
         "passkeyName": "名称，例如“笔记本电脑”",
         "passkeyCreate": "在浏览器中继续",
         "passkeyAdd": "添加通行密钥",
@@ -425,7 +425,7 @@
       },
       "lockVault": {
         "label": "立即锁定",
-        "sub": "按上方选择的方式锁定 Terminion"
+        "sub": "按上方选择的方式锁定 Termignon"
       },
       "signOut": {
         "label": "登出云账户",
@@ -498,7 +498,7 @@
           "mdm": "托管配置 (MDM)",
           "auditLogs": "本地审计日志",
           "cloudSync": "云同步，即使您的设备从未同时在线",
-          "cloudBackup": "Terminion Cloud 上的加密备份",
+          "cloudBackup": "Termignon Cloud 上的加密备份",
           "crossDeviceSessions": "跨设备会话",
           "unlimitedVaults": "无限私有保险库",
           "terminalSharing_other": "终端共享：{{count}} 个会话，每个 {{guests}} 名访客",
@@ -531,10 +531,10 @@
       }
     },
     "diagnostics": {
-      "intro": "Terminion 遇到问题？创建报告并发送给开发者——它有助于追踪难以复现的问题。",
+      "intro": "Termignon 遇到问题？创建报告并发送给开发者——它有助于追踪难以复现的问题。",
       "troubleshootingTitle": "故障排除",
       "verboseLabel": "详细日志（本次会话）",
-      "verboseSub": "记录额外的细节以帮助诊断问题。重启 Terminion 后重置为正常。",
+      "verboseSub": "记录额外的细节以帮助诊断问题。重启 Termignon 后重置为正常。",
       "verboseHint": "详细日志已开启。要捕获问题：\n1. 现在复现问题\n2. 回来创建错误报告",
       "reportTitle": "错误报告",
       "createButton": "创建错误报告",
@@ -542,7 +542,7 @@
       "createdButton": "报告已保存",
       "reportSub": "包含应用日志和系统信息。永远不会包含您的密码、密钥或终端内容。",
       "whatsIncluded": "包含什么？",
-      "includedBody": "包含：\n• 应用日志（Terminion 在做什么，已删除敏感值）\n• 应用版本、操作系统和活跃插件\n不包含：\n• 密码、保险库内容或私钥\n• 终端输出或您输入的任何内容\n报告保存到您的计算机。不会自动发送——您选择分享位置。",
+      "includedBody": "包含：\n• 应用日志（Termignon 在做什么，已删除敏感值）\n• 应用版本、操作系统和活跃插件\n不包含：\n• 密码、保险库内容或私钥\n• 终端输出或您输入的任何内容\n报告保存到您的计算机。不会自动发送——您选择分享位置。",
       "toastSaved": "报告已保存——{{name}}",
       "toastError": "无法创建报告：{{reason}}",
       "toastGenericError": "出错了。"
@@ -550,8 +550,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "仅限桌面：MCP 客户端通过你电脑上的本地套接字连接 Terminion。",
-        "sub": "允许本地 MCP 客户端（如 Claude Code）在您保险库中的所有主机以及本机上执行命令，读取、写入和删除文件，创建、修改或删除已保存的连接、密钥和身份，在这些主机上运行您保存的代码片段，信任 SSH 主机密钥，读取您输入过的命令，查看、取消或重试您的文件传输，查看已保存主机的可达状态，重新排列您的终端标签页和分屏面板，管理您团队的成员和邀请，与团队共享终端会话或移交其控制权，读取和修改应用的所有设置，以及读取您的订阅信息，以上操作均通过私有 socket 进行。审批在该客户端中进行，而不是在 Terminion 中。默认关闭。它还可以安装、更新和移除插件，并导出或导入你保存的对象。",
+        "desktopOnly": "仅限桌面：MCP 客户端通过你电脑上的本地套接字连接 Termignon。",
+        "sub": "允许本地 MCP 客户端（如 Claude Code）在您保险库中的所有主机以及本机上执行命令，读取、写入和删除文件，创建、修改或删除已保存的连接、密钥和身份，在这些主机上运行您保存的代码片段，信任 SSH 主机密钥，读取您输入过的命令，查看、取消或重试您的文件传输，查看已保存主机的可达状态，重新排列您的终端标签页和分屏面板，管理您团队的成员和邀请，与团队共享终端会话或移交其控制权，读取和修改应用的所有设置，以及读取您的订阅信息，以上操作均通过私有 socket 进行。审批在该客户端中进行，而不是在 Termignon 中。默认关闭。它还可以安装、更新和移除插件，并导出或导入你保存的对象。",
         "running": "运行中",
         "quickSetup": {
           "title": "快速设置",
@@ -571,7 +571,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "运行一次以在 Claude Code 中注册 Terminion。客户端连接前需先启用上方的服务器。",
+            "claudeCode": "运行一次以在 Claude Code 中注册 Termignon。客户端连接前需先启用上方的服务器。",
             "mcpServers": "将此代码块添加到 claude_desktop_config.json（Claude Desktop）或 .cursor/mcp.json（Cursor、Cline、Windsurf）。客户端连接前需先启用上方的服务器。",
             "vscode": "将此代码块添加到 .vscode/mcp.json。VS Code 使用的是 \"servers\"，不是 \"mcpServers\"——粘贴 Cursor 格式的代码块会静默地加载不到任何内容。",
             "opencode": "将此代码块添加到 opencode.json（项目级）或 ~/.config/opencode/opencode.json（全局）。"
@@ -613,8 +613,8 @@
           "apply": "应用",
           "later": "稍后",
           "applyFailed": "有 {{count}} 个条目未能应用，它们仍留在列表中。",
-          "removed": "已从 {{manager}} 中删除。要取消关联吗？Terminion 中的副本会保留。",
-          "conflict": "在 Terminion 中也已更改",
+          "removed": "已从 {{manager}} 中删除。要取消关联吗？Termignon 中的副本会保留。",
+          "conflict": "在 Termignon 中也已更改",
           "fields": {
             "username": "用户名",
             "password": "密码",
@@ -633,7 +633,7 @@
         "pluginInstallReview": "关闭安装插件前显示的授权确认界面。请求敏感权限的插件仍会显示该界面。",
         "sessionTimeout": "关闭或延长自动锁定。",
         "lockAction": "将锁定方式切换为屏幕锁定，保险库密钥会保留在内存中。",
-        "systemAuthUnlock": "允许通过设备登录解锁 Terminion，锁定期间保险库密钥保留在系统钥匙串中。"
+        "systemAuthUnlock": "允许通过设备登录解锁 Termignon，锁定期间保险库密钥保留在系统钥匙串中。"
       }
     },
     "about": {
@@ -653,7 +653,7 @@
       },
       "autoDownload": {
         "title": "自动下载更新",
-        "desc": "在后台下载新版本。无论是否开启，Terminion 都会检查更新。"
+        "desc": "在后台下载新版本。无论是否开启，Termignon 都会检查更新。"
       },
       "whatsNew": {
         "title": "更新后显示新内容",
@@ -670,7 +670,7 @@
       "reportBug": "报告问题"
     },
     "sync": {
-      "voltiusCloud": "Terminion 云",
+      "voltiusCloud": "Termignon 云",
       "local": {
         "pairSub": "无需账号，即可与网络中的另一台设备同步。",
         "title": "本地同步",
@@ -699,7 +699,7 @@
       },
       "notConnected": {
         "title": "未登录",
-        "sub": "即使设备不同时在线，Terminion 云也能让它们保持同步，并提供加密备份。使用免费账户，您的设备会自动配对。",
+        "sub": "即使设备不同时在线，Termignon 云也能让它们保持同步，并提供加密备份。使用免费账户，您的设备会自动配对。",
         "signIn": "登录"
       },
       "providersTitle": "同步插件",
@@ -756,9 +756,9 @@
           "unreadable": "其副本已损坏，无法读取"
         },
         "hint": {
-          "unavailable": "通常是暂时的。Terminion 会在下次同步时重试。",
-          "undecryptable": "该设备可能仍在使用旧的保险库密钥。在该设备上打开 Terminion 以上传新副本；如果不再使用，可以在这里移除。",
-          "unreadable": "在该设备上打开 Terminion 以上传新副本；如果不再使用，可以在这里移除。"
+          "unavailable": "通常是暂时的。Termignon 会在下次同步时重试。",
+          "undecryptable": "该设备可能仍在使用旧的保险库密钥。在该设备上打开 Termignon 以上传新副本；如果不再使用，可以在这里移除。",
+          "unreadable": "在该设备上打开 Termignon 以上传新副本；如果不再使用，可以在这里移除。"
         },
         "changed": "更新于 {{time}}",
         "lastSynced": "读取于 {{time}}",
@@ -942,11 +942,11 @@
       },
       "deepLinkInstall": {
         "title": "安装此插件？",
-        "body": "此链接将安装一个插件。插件会在 Terminion 内部以下列权限运行代码。",
+        "body": "此链接将安装一个插件。插件会在 Termignon 内部以下列权限运行代码。",
         "summary": "{{name}} {{version}}，作者 {{author}}",
         "source": "来自 {{source}} 目录。",
         "action": "安装",
-        "failed": "此链接未指向 Terminion 可安装的插件"
+        "failed": "此链接未指向 Termignon 可安装的插件"
       },
       "permissionModal": {
         "installTitle": "安装 {{name}}？",
@@ -1024,7 +1024,7 @@
           },
           "mcpContribute": {
             "label": "向外部 AI 代理开放工具",
-            "description": "允许此插件将自己的命令添加到 Terminion MCP 服务器，使已连接的任何外部 AI 代理都能以此插件的权限执行这些命令。"
+            "description": "允许此插件将自己的命令添加到 Termignon MCP 服务器，使已连接的任何外部 AI 代理都能以此插件的权限执行这些命令。"
           },
           "vaultsRead": {
             "label": "查看您的保险库",
@@ -1172,7 +1172,7 @@
           },
           "pluginsManage": {
             "label": "管理插件",
-            "description": "安装、更新、移除、启用和禁用插件，并添加市场来源。已安装的插件会以其声明的权限在 Terminion 内运行代码。"
+            "description": "安装、更新、移除、启用和禁用插件，并添加市场来源。已安装的插件会以其声明的权限在 Termignon 内运行代码。"
           },
           "importExportRead": {
             "label": "导出你的数据",
@@ -1244,7 +1244,7 @@
     "devices": {
       "fileAccess": {
         "title": "文件访问",
-        "enable": { "title": "允许我的设备打开这台电脑上的文件", "desc": "你的其他 Terminion 设备可以通过 SFTP 浏览下面的文件夹。默认关闭。" },
+        "enable": { "title": "允许我的设备打开这台电脑上的文件", "desc": "你的其他 Termignon 设备可以通过 SFTP 浏览下面的文件夹。默认关闭。" },
         "folders": "共享文件夹",
         "addFolder": "添加文件夹",
         "noFolders": "添加一个文件夹，即可与你的设备共享。",
@@ -1318,9 +1318,9 @@
     "hosts": {
       "sshLinks": {
         "title": "ssh:// 链接",
-        "toggle": "使用 Terminion 打开 ssh:// 链接",
-        "desc": "类似 ssh://user@host:22 的链接会打开已填好的快速连接，仍需你点击连接。关闭后会取消 Terminion 作为你用户账户的处理程序。",
-        "overridden": "Windows 会将 ssh:// 链接发送给你在 设置 › 应用 › 默认应用 中选择的其他应用。请在那里重置该选择，以便由 Terminion 打开。",
+        "toggle": "使用 Termignon 打开 ssh:// 链接",
+        "desc": "类似 ssh://user@host:22 的链接会打开已填好的快速连接，仍需你点击连接。关闭后会取消 Termignon 作为你用户账户的处理程序。",
+        "overridden": "Windows 会将 ssh:// 链接发送给你在 设置 › 应用 › 默认应用 中选择的其他应用。请在那里重置该选择，以便由 Termignon 打开。",
         "unsupported": {
           "store": "Microsoft Store 版本无法接管 ssh:// 链接：Windows 不允许 Store 应用更改此设置。voltius.app 提供的安装程序可以。",
           "platform": "macOS 上不可用。"
@@ -1379,14 +1379,14 @@
       },
       "persistentSessions": {
         "title": "持久会话",
-        "desc": "通过在远程 shell 中包裹 tmux 来保持您的 shell 和运行中的进程在断线后存活（回退到 screen）。需要在主机上安装 tmux 或 screen。可以在连接设置的“高级”中按主机覆盖。如果主机没有 tmux，Terminion 可以在主机设置中安装自己的 tmux（无需 root）。"
+        "desc": "通过在远程 shell 中包裹 tmux 来保持您的 shell 和运行中的进程在断线后存活（回退到 screen）。需要在主机上安装 tmux 或 screen。可以在连接设置的“高级”中按主机覆盖。如果主机没有 tmux，Termignon 可以在主机设置中安装自己的 tmux（无需 root）。"
       },
       "tmuxAutoUpdate": {
-        "title": "自动更新 Terminion 的 tmux",
-        "desc": "在 Terminion 安装了 tmux 的主机上，连接时自动安装新版本。正在运行的会话会保留其版本直到结束。每次下载都会用此 Terminion 版本附带的校验和进行校验。关闭后只能在主机设置中更新。"
+        "title": "自动更新 Termignon 的 tmux",
+        "desc": "在 Termignon 安装了 tmux 的主机上，连接时自动安装新版本。正在运行的会话会保留其版本直到结束。每次下载都会用此 Termignon 版本附带的校验和进行校验。关闭后只能在主机设置中更新。"
       },
       "voltiusTmux": {
-        "title": "Terminion 安装的 tmux",
+        "title": "Termignon 安装的 tmux",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "可用版本 {{pin}}",
         "stillUsed_other": "{{old}} 仍被 {{count}} 个会话使用，会话结束后将被移除",
@@ -1415,7 +1415,7 @@
       "sshConfig": {
         "switch": {
           "title": "从 ~/.ssh/config 持续同步",
-          "desc": "配置中的主机会在 Terminion 中创建并保持最新，覆盖你所有的电脑。适用于由工具生成配置的情况（gcloud、MDM…）。"
+          "desc": "配置中的主机会在 Termignon 中创建并保持最新，覆盖你所有的电脑。适用于由工具生成配置的情况（gcloud、MDM…）。"
         },
         "vault": {
           "title": "保险库",
@@ -1431,7 +1431,7 @@
         },
         "off": {
           "title": "关闭持续同步？",
-          "message_other": "{{count}} 个托管主机将保留在 Terminion 中并变为普通主机：它们在你所有的电脑上都不再跟随 ~/.ssh/config。",
+          "message_other": "{{count}} 个托管主机将保留在 Termignon 中并变为普通主机：它们在你所有的电脑上都不再跟随 ~/.ssh/config。",
           "confirm": "关闭"
         },
         "dialog": {
@@ -1508,7 +1508,7 @@
       "teamPresence": { "label": "团队在线状态" },
       "shellIntegration": { "label": "Shell 集成" },
       "persistentSessions": { "label": "持久会话" },
-      "tmuxAutoUpdate": { "label": "自动更新 Terminion 的 tmux" },
+      "tmuxAutoUpdate": { "label": "自动更新 Termignon 的 tmux" },
       "detachedSessionTtl": { "label": "关闭空闲的已分离会话" },
       "restoreWorkspace": { "label": "启动时恢复工作区" },
       "crossDeviceSessions": { "label": "跨设备会话" },

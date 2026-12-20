@@ -27,7 +27,7 @@ export function Layout({ children, onBack }: { children: React.ReactNode; onBack
       )}
 
       <div className="mb-8 text-center">
-        <LogoBadge size={12} className="mb-3" />
+        <LogoBadge size={12} className="mb-3" bare />
         <h1 className="text-lg font-bold text-(--t-text-bright)">Termignon</h1>
       </div>
 

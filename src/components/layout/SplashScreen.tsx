@@ -290,7 +290,7 @@ export default function SplashScreen({ onReady }: Props) {
       className={`h-full w-full flex flex-col items-center justify-center transition-opacity duration-400 bg-(--t-bg-terminal) ${exiting ? "opacity-0" : "opacity-100"}`}
     >
       <div className="mb-10 text-center">
-        <LogoBadge size={14} className="mb-4" />
+        <LogoBadge size={14} className="mb-4" bare />
         <h1 className="text-xl font-bold tracking-wide text-(--t-text-bright)">Termignon</h1>
         <p className="text-xs mt-1 text-(--t-text-secondary)">{t("layout.splash.sshClient")}</p>
       </div>

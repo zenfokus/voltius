@@ -104,7 +104,7 @@
       "groupNotImported": "İçe aktarılmadı",
       "viaJump": "{{hosts}} üzerinden",
       "teamKeysWarning": "Bu özel anahtarlar {{team}} ekibinin tüm üyeleriyle paylaşılacak.",
-      "newerBackup": "Bu yedek Termignon'un daha yeni bir sürümüyle oluşturuldu. Bu sürümün tanımadığı veriler atlanır. Tümünü içe aktarmak için Termignon'u güncelleyin.",
+      "newerBackup": "Bu yedek Terma'nın daha yeni bir sürümüyle oluşturuldu. Bu sürümün tanımadığı veriler atlanır. Tümünü içe aktarmak için Terma'yı güncelleyin.",
       "notice": {
         "pattern": "Desen: eşleşen sunuculara uygulanır, tek başına içe aktarılmaz",
         "match": "Match bloğu: desteklenmiyor, yok sayıldı",
@@ -123,7 +123,7 @@
     "userData": {
       "import": {
         "openFileLabel": "Dosya aç…",
-        "placeholder": "Termignon ayarları JSON'unu buraya yapıştırın veya bir dosya bırakın…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Terma ayarları JSON'unu buraya yapıştırın veya bir dosya bırakın…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "{{count}} ayar bölümü bulundu",
         "foundSections_other": "{{count}} ayar bölümü bulundu",
         "applying": "Uygulanıyor…",
@@ -178,7 +178,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Termignon JSON verisini buraya yapıştırın veya bir .json dosyası bırakın…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Terma JSON verisini buraya yapıştırın veya bir .json dosyası bırakın…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "Elektronik tablo",
@@ -235,7 +235,7 @@
     },
     "passwordManagers": {
       "chip": "Parola yöneticisi",
-      "hint": "Termignon girdileri yöneticinin kendi CLI aracıyla bir kez okur ve kasanızda bir kopyasını tutar. Bağlı kalmaz.",
+      "hint": "Terma girdileri yöneticinin kendi CLI aracıyla bir kez okur ve kasanızda bir kopyasını tutar. Bağlı kalmaz.",
       "loading": "Girdiler okunuyor…",
       "missing": "{{cli}} yüklü değil veya PATH içinde değil.",
       "signedOut": "Bir kez terminalde oturum açın, sonra yeniden deneyin:",
@@ -248,9 +248,9 @@
       "noEntries": "Eşleşen girdi yok.",
       "alreadyImported": "zaten içe aktarıldı",
       "importSelected": "Seçilenleri içe aktar ({{count}})",
-      "imported": "{{count}} nesne içe aktarıldı. Termignon, {{manager}} içindeki sonraki değişiklikleri bildirir.",
+      "imported": "{{count}} nesne içe aktarıldı. Terma, {{manager}} içindeki sonraki değişiklikleri bildirir.",
       "pickManager": "Girdilerini okumak için bir parola yöneticisi seçin.",
-      "totpSkipped": "Dışarıda bırakılan TOTP gizli anahtarları: {{count}}. Termignon yalnızca Base32 gizli anahtarı veya otpauth://totp bağlantısı kullanabilir.",
+      "totpSkipped": "Dışarıda bırakılan TOTP gizli anahtarları: {{count}}. Terma yalnızca Base32 gizli anahtarı veya otpauth://totp bağlantısı kullanabilir.",
       "desktopOnly": "Parola yöneticisinden içe aktarma masaüstü uygulamasını gerektirir: girdiler yöneticinin CLI aracıyla (op, bw veya pass-cli) okunur ve telefonlarda bu araç yoktur.",
       "lockedPass": "Proton Pass kilitli veya erişilemiyor. Bir terminalde pass-cli session unlock (veya pass-cli info) komutunu çalıştırın, sonra tekrar deneyin."
     }

@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "Mantém uma cópia de backup neste dispositivo",
       "vaultSetAsideToast": "Cofre deixado de lado como {{file}}",
       "vaultUnreadableRetry": "Tente outra senha",
-      "chooseHowToUse": "Escolha como você quer usar o Termignon",
+      "chooseHowToUse": "Escolha como você quer usar o Terma",
       "savedAccounts": "Contas salvas",
       "getStarted": "Começar",
       "getStartedSub": "Sem conta — pareie dispositivos da sua rede",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "Use sua chave de acesso, ou digite um de seus códigos de recuperação.",
       "passkeyWaiting": "Continue no seu navegador, então volte aqui.",
       "passkeyDoneTitle": "Concluído",
-      "passkeyDoneBody": "Volte ao Termignon. Você pode fechar esta aba."
+      "passkeyDoneBody": "Volte ao Terma. Você pode fechar esta aba."
     },
     "mainPanel": {
       "noVaultSelectedTitle": "Nenhum cofre selecionado",
@@ -132,7 +132,7 @@
         "errorTitle": "Não foi possível carregar o cofre da equipe",
         "errorBody": "Algo deu errado. Tente novamente.",
         "updateRequiredTitle": "Atualização necessária",
-        "updateRequiredBody": "Este cofre da equipe usa recursos que esta versão do Termignon não suporta. Atualize o Termignon para abri-lo."
+        "updateRequiredBody": "Este cofre da equipe usa recursos que esta versão do Terma não suporta. Atualize o Terma para abri-lo."
       },
       "manageSubscription": "Gerenciar assinatura →",
       "tryAgain": "Tentar novamente",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "Conexões indisponíveis",
       "sshClient": "Cliente SSH",
       "vaultUnreadable": "Cofre ilegível",
-      "keychainHint": "Se o macOS pedir a senha do seu keychain, digite a senha de login do seu Mac e escolha \"Sempre Permitir\". O macOS pede uma vez após cada atualização do Termignon."
+      "keychainHint": "Se o macOS pedir a senha do seu keychain, digite a senha de login do seu Mac e escolha \"Sempre Permitir\". O macOS pede uma vez após cada atualização do Terma."
     },
     "sync": {
       "title": "Sincronização",
@@ -211,7 +211,7 @@
       "resume": "Retomar sincronização",
       "encryptedBlob": "Blob criptografado · {{size}}",
       "local": {
-        "intro": "O Termignon vai pedir para encontrar os seus dispositivos nesta rede para que possam sincronizar diretamente.",
+        "intro": "O Terma vai pedir para encontrar os seus dispositivos nesta rede para que possam sincronizar diretamente.",
         "introContinue": "Continuar",
         "title": "Rede local",
         "pause": "Pausar sincronização local",
@@ -223,9 +223,9 @@
           "syncing": "Sincronizando com {{name}}…",
           "none": "Nenhum dispositivo por perto",
           "paused": "Sincronização local pausada",
-          "blocked": "O Termignon não consegue acessar sua rede. Permita o acesso à Rede Local em Ajustes do Sistema › Privacidade e Segurança.",
-          "blockedOther": "O Termignon não consegue acessar sua rede. Verifique se o firewall permite o Termignon em redes privadas.",
-          "blockedNetwork": "O Termignon não consegue acessar sua rede local. Verifique se você está conectado ao Wi-Fi."
+          "blocked": "O Terma não consegue acessar sua rede. Permita o acesso à Rede Local em Ajustes do Sistema › Privacidade e Segurança.",
+          "blockedOther": "O Terma não consegue acessar sua rede. Verifique se o firewall permite o Terma em redes privadas.",
+          "blockedNetwork": "O Terma não consegue acessar sua rede local. Verifique se você está conectado ao Wi-Fi."
         },
         "openSettings": "Abrir ajustes",
         "route": {
@@ -247,10 +247,10 @@
           "seenOk": "Visto {{when}} · atualizado",
           "paused": "Pausado",
           "keyChanged": "Não foi possível verificar este dispositivo · Pareie de novo para verificá-lo",
-          "moved": "Movido para uma conta Termignon — entre lá para continuar sincronizando"
+          "moved": "Movido para uma conta Terma — entre lá para continuar sincronizando"
         },
         "catchUp": "As alterações chegam a eles na próxima vez que os dois dispositivos estiverem online e conseguirem se alcançar.",
-        "upsell": "O Termignon Cloud mantém os dispositivos sincronizados mesmo quando não estão online ao mesmo tempo.",
+        "upsell": "O Terma Cloud mantém os dispositivos sincronizados mesmo quando não estão online ao mesmo tempo.",
         "tooltip": "Sincronizando com dispositivos próximos",
         "toast": {
           "lan": "{{name}} está por perto · Sincronizando via Wi-Fi",
@@ -260,7 +260,7 @@
         "pair": {
           "title": "Parear um dispositivo",
           "searching": "Abra Parear um dispositivo também no seu outro dispositivo. Mantenha os dois na mesma rede.",
-          "signedInHint": "O outro dispositivo está conectado a uma conta Termignon? Entre aqui com a mesma conta.",
+          "signedInHint": "O outro dispositivo está conectado a uma conta Terma? Entre aqui com a mesma conta.",
           "compare": "Confira se as duas telas mostram este código",
           "confirm": "Os códigos coincidem",
           "cancel": "Cancelar",
@@ -438,14 +438,14 @@
       "addVault": "Adicionar cofre"
     },
     "appLock": {
-      "title": "O Termignon está trancado",
+      "title": "O Terma está trancado",
       "subtitle": "Suas sessões ainda estão em execução.",
       "unlockWith": "Desbloquear com {{method}}",
       "tryAgain": "Tentar novamente",
       "systemAuthFailed": "Autenticação falhou.",
       "wrongPassword": "Senha mestre incorreta.",
       "keychainEmpty": "Sua chave de cofre não está mais no keychain do sistema. Digite sua senha mestre.",
-      "promptReason": "Desbloquear Termignon",
+      "promptReason": "Desbloquear Terma",
       "sealReason": "Confirmar para manter sua chave de cofre neste dispositivo",
       "bindingLost": "Seu login no dispositivo mudou. Digite sua senha mestre.",
       "tpmRequired": "Sua equipe exige uma chave do Windows Hello protegida pelo TPM. Desbloqueie com sua senha mestra."
@@ -464,7 +464,7 @@
     },
     "enroll": {
       "title": "Entrar em {{team}}",
-      "subtitle": "Crie sua conta Termignon ou entre para participar de {{team}}.",
+      "subtitle": "Crie sua conta Terma ou entre para participar de {{team}}.",
       "orgServer": "O servidor da sua organização",
       "domainNote": "Use seu e-mail {{domains}}",
       "approvalNote": "Um administrador aprova cada solicitação",
@@ -477,7 +477,7 @@
       "resolving": "Verificando o token de inscrição…",
       "confirm": {
         "title": "{{team}} em {{host}}",
-        "body": "Só continue se sua empresa enviou este link para você. O Termignon enviará seu login para {{host}}."
+        "body": "Só continue se sua empresa enviou este link para você. O Terma enviará seu login para {{host}}."
       },
       "error": {
         "title": "Não é possível usar este token de inscrição",
@@ -491,7 +491,7 @@
       "outcome": {
         "member": {
           "title": "Você está em {{team}}",
-          "body": "Os cofres da equipe aparecem quando o Termignon de um administrador estiver online."
+          "body": "Os cofres da equipe aparecem quando o Terma de um administrador estiver online."
         },
         "approval": {
           "title": "Solicitação enviada",

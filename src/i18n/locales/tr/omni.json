@@ -144,7 +144,7 @@
       "terminalOutputCopied": "Terminal çıktısı kopyalandı",
       "databaseTool": "Veritabanı: {{tool}}",
       "vaultHistory": "Kasa Geçmişi",
-      "vaultHistoryNeedsCloud": "Kasa geçmişi için bir Termignon Cloud hesabı gerekir",
+      "vaultHistoryNeedsCloud": "Kasa geçmişi için bir Terma Cloud hesabı gerekir",
       "recentlyDeleted": "Son silinenler"
     },
     "dialogLabel": "Komut paleti",

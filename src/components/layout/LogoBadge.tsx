@@ -1,4 +1,4 @@
-import LogoSvg from "@/assets/termignon-logo.svg?react";
+import LogoSvg from "@/assets/terma-logo.svg?react";
 
 interface Props {
   size?: number;

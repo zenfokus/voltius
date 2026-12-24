@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="src-tauri/icons/128x128.png" alt="Termignon Logo" width="96" />
+  <img src="src-tauri/icons/128x128.png" alt="Terma Logo" width="96" />
   <br/>
-  <h1>Termignon</h1>
+  <h1>Terma</h1>
   
   <p><strong>A local-first SSH/SFTP/RDP/VNC client with E2EE sync, plugins, and no account required — a modern alternative to Termius.</strong></p>
   
@@ -53,7 +53,7 @@ No account required. Everything below is free, forever.
 - **Plugins & themes** — [Official registry](https://github.com/VoltiusApp/marketplace) or your own repo; built-in theme editor.
 - **CLI & machine policy** — Script setup with `voltius-cli`, lock settings per machine, push policy via MDM. [Docs →](https://docs.voltius.app/reference/cli/)
 
-> Full feature list at [docs.voltius.app](https://docs.voltius.app) · **Pro · Teams · Business** add real-time Termignon Cloud sync, cross-device sessions, terminal sharing, team vaults with roles and permissions — see [voltius.app/#pricing](https://voltius.app/#pricing). Pro and Teams can be tried free for 14 days, no credit card.
+> Full feature list at [docs.voltius.app](https://docs.voltius.app) · **Pro · Teams · Business** add real-time Terma Cloud sync, cross-device sessions, terminal sharing, team vaults with roles and permissions — see [voltius.app/#pricing](https://voltius.app/#pricing). Pro and Teams can be tried free for 14 days, no credit card.
 
 ## 📸 Screenshots
 
@@ -82,7 +82,7 @@ One command installs the app on Debian/Ubuntu, Fedora/RHEL and Arch:
 curl -fsSL https://repo.voltius.app/setup.sh | sudo bash
 ```
 
-On Debian/Ubuntu and Fedora/RHEL it adds the signed Termignon repository, so updates arrive through your normal `sudo apt upgrade` / `sudo dnf upgrade`. Packages are GPG-signed and provided for both `amd64`/`x86_64` and `arm64`/`aarch64`. On Arch it installs `voltius-bin` from the AUR with `paru` or `yay`.
+On Debian/Ubuntu and Fedora/RHEL it adds the signed Terma repository, so updates arrive through your normal `sudo apt upgrade` / `sudo dnf upgrade`. Packages are GPG-signed and provided for both `amd64`/`x86_64` and `arm64`/`aarch64`. On Arch it installs `voltius-bin` from the AUR with `paru` or `yay`.
 
 Prebuilt Linux packages need **glibc 2.39 or newer**: Ubuntu 24.04+, Debian 13+, Fedora 40+, RHEL 10+ or another 2024-or-later distro. On older releases, use the Flatpak below or [build from source](#build).
 
@@ -123,7 +123,7 @@ Community-maintained by [jing2uo](https://github.com/jing2uo) on [FlatPark](http
 brew install --cask voltiusapp/voltius/voltius
 ```
 
-Termignon is signed and notarized by Apple. After updating from an older version,
+Terma is signed and notarized by Apple. After updating from an older version,
 macOS asks once for access to the keychain: choose **Always Allow**.
 
 ### <img src=".github/media/icons/windows.svg" alt="" height="22" align="center" /> Windows — winget
@@ -140,7 +140,7 @@ code-signed) — choose **More info → Run anyway**.
 [Obtainium](https://github.com/ImranR98/Obtainium) is the recommended way: it watches this
 repo's releases and installs each one as soon as it is published, the way a store would.
 
-[<img src=".github/media/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.voltius.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FVoltiusApp%2Fvoltius%22%2C%22author%22%3A%22VoltiusApp%22%2C%22name%22%3A%22Termignon%22%7D)
+[<img src=".github/media/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.voltius.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FVoltiusApp%2Fvoltius%22%2C%22author%22%3A%22VoltiusApp%22%2C%22name%22%3A%22Terma%22%7D)
 
 Tap that badge **on the phone**: it opens Obtainium with the source pre-filled, or offers
 to install Obtainium first. By hand: **Add App** → `https://github.com/VoltiusApp/voltius`.
@@ -149,7 +149,7 @@ Or get it from Google Play:
 
 [<img src=".github/media/badge_google_play.png" alt="Get it on Google Play" height="54">](https://play.google.com/store/apps/details?id=com.voltius.app)
 
-Termignon needs Android 7.0+ on an `arm64-v8a` phone (every current phone, but not x86_64
+Terma needs Android 7.0+ on an `arm64-v8a` phone (every current phone, but not x86_64
 emulators or Chromebooks). The local terminal and serial console are desktop-only; remote
 SSH and SFTP are the point here. The GitHub APK and the Google Play build are signed with
 the same key, so one updates over the other. An APK from anywhere else, including one you
@@ -176,20 +176,20 @@ iPhone, iOS 16+. The TestFlight beta gets each version as soon as it is released
 ### Other downloads
 
 Direct installers (`.dmg`, `.msi`, `.exe`, `.AppImage`) are on
-[voltius.app/download](https://voltius.app/download). Termignon updates itself in-app
+[voltius.app/download](https://voltius.app/download). Terma updates itself in-app
 on macOS and Windows after installation.
 
 ## ⚖️ Comparison
 
 ✅ yes · ❌ no · 🟡 partial or paid-tier · ? not tested · Checked against each project's source or official docs in November 2026
 
-| Feature | Termignon | Termius | [Reach](https://github.com/alexandrosnt/Reach) | [Termix](https://github.com/Termix-SSH/Termix) | Tabby |
+| Feature | Terma | Termius | [Reach](https://github.com/alexandrosnt/Reach) | [Termix](https://github.com/Termix-SSH/Termix) | Tabby |
 | --- | --- | --- | --- | --- | --- |
 | **Engine** | **Rust + Tauri** 🦀 | Electron (closed-source) | **Rust + Tauri** 🦀 | Web + Electron (React + Node.js) | Electron / Node.js |
 | **RAM, idle**¹ | ~140MB | ~830MB | ~130MB | ~1,360MB | ~285MB |
 | **RAM, 3 SSH tabs**¹ | ~310MB | Needs an account | ~300MB | ~1,850MB | ~485MB |
 | **Installed Size**² | ~45MB | ~560MB | ~85MB | ~610MB | ~480MB |
-| **Sync** | Local network + Gist + Cloudflare + S3 (Free) / Termignon Cloud (Pro) | 🟡 Only Pro | 🟡 Via Turso (own account) | ✅ Through your self-hosted server | 🟡 Tabby Web server (E2EE opt-in) or community plugins |
+| **Sync** | Local network + Gist + Cloudflare + S3 (Free) / Terma Cloud (Pro) | 🟡 Only Pro | 🟡 Via Turso (own account) | ✅ Through your self-hosted server | 🟡 Tabby Web server (E2EE opt-in) or community plugins |
 | **Import/Export** | ✅ Import from Termius, MobaXterm, PuTTY/KiTTY, SecureCRT, ZOC, Remmina, `.rdp` files, `~/.ssh/config` (optional two-way sync), CSV; JSON/CSV Export | 🟡 Import from `~/.ssh/config`, CSV, PuTTY, MobaXterm, SecureCRT; no export | 🟡 `~/.ssh/config` import; own encrypted backup | 🟡 `~/.ssh/config` + JSON import; JSON export | 🟡 `~/.ssh/config` import only |
 | **Security** | **End-to-End Encrypted** | Proprietary E2EE | **End-to-End Encrypted** | Encrypted at rest, server holds the key | Local; optional encrypted vault |
 | **Persistent sessions** | ✅ uses tmux/screen, default behavior | 🟡 (via Mosh, must be installed on the host; not built-in) | ❌ | ✅ Kept on the server, optional tmux | 🟡 (community plugin) |
@@ -201,12 +201,12 @@ on macOS and Windows after installation.
 | **Platforms** | Windows, Linux, macOS, Android, iOS | Windows, Linux, macOS, Android, iOS | Windows, Linux, macOS, Android | Web, Windows, Linux, macOS, Android, iOS | Windows, Linux, macOS, Web |
 | **License** | **AGPLv3** | Commercial / Paid | MIT | Apache 2.0 | MIT |
 
-¹ Committed memory of the app and all its child processes, WebView2 included, on Windows Server 2025 in December 2026, average of two runs. Idle: first-run screen, 90 s after a cold start. 3 SSH tabs: three sessions to a local OpenSSH server, each printing 20,000 lines, read 5 minutes later. The Task Manager figure (private working set) is not used because Windows trims it while an app sits idle. Termius opens no connection without an account, so only its sign-in screen was measured. Termix runs its default plugins, each in its own Node.js process. Versions: Termignon 0.93.0, Termius 10.4.1, Reach 0.9.3, Termix 26.12.0, Tabby 1.0.238. ² Install folder on Windows, excluding the WebView2 runtime that Windows 10/11 already ship.
+¹ Committed memory of the app and all its child processes, WebView2 included, on Windows Server 2025 in December 2026, average of two runs. Idle: first-run screen, 90 s after a cold start. 3 SSH tabs: three sessions to a local OpenSSH server, each printing 20,000 lines, read 5 minutes later. The Task Manager figure (private working set) is not used because Windows trims it while an app sits idle. Termius opens no connection without an account, so only its sign-in screen was measured. Termix runs its default plugins, each in its own Node.js process. Versions: Terma 0.93.0, Termius 10.4.1, Reach 0.9.3, Termix 26.12.0, Tabby 1.0.238. ² Install folder on Windows, excluding the WebView2 runtime that Windows 10/11 already ship.
 
 <details>
 <summary>Full comparison (28 more features)</summary>
 
-| Feature | Termignon | Termius | [Reach](https://github.com/alexandrosnt/Reach) | [Termix](https://github.com/Termix-SSH/Termix) | Tabby |
+| Feature | Terma | Termius | [Reach](https://github.com/alexandrosnt/Reach) | [Termix](https://github.com/Termix-SSH/Termix) | Tabby |
 | --- | --- | --- | --- | --- | --- |
 | **Port Forwarding** | ✅ | ✅ | 🟡 Remote forwards only via `~/.ssh/config` | ✅ | ✅ |
 | **SOCKS / HTTP proxy** | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -241,29 +241,29 @@ on macOS and Windows after installation.
 </details>
 
 ## 🛡️ Architecture & Security
-Termignon is built on a **Local-First, Zero-Knowledge** architecture. Your sensitive data (private keys, passwords, and server metadata) is encrypted on your machine before it ever touches a disk or a network.
+Terma is built on a **Local-First, Zero-Knowledge** architecture. Your sensitive data (private keys, passwords, and server metadata) is encrypted on your machine before it ever touches a disk or a network.
 
 ### NetBird SSH
 
-Connect to the peer’s NetBird address using its SSH port and remote username. If the peer requires a JWT, Termignon asks for your administrator’s OIDC issuer, public device-flow client ID, scopes, optional audience and token type. Enter the SSH host key’s SHA256 fingerprint obtained from your administrator through a trusted channel. Open the sign-in page, confirm the displayed code, then return to the same terminal tab.
+Connect to the peer’s NetBird address using its SSH port and remote username. If the peer requires a JWT, Terma asks for your administrator’s OIDC issuer, public device-flow client ID, scopes, optional audience and token type. Enter the SSH host key’s SHA256 fingerprint obtained from your administrator through a trusted channel. Open the sign-in page, confirm the displayed code, then return to the same terminal tab.
 
-The identity provider must advertise device authorization and token endpoints on the issuer’s HTTPS origin and issue a JWT that the NetBird deployment accepts. Termignon remembers the public settings on this device and requests a fresh token for each sign-in.
+The identity provider must advertise device authorization and token endpoints on the issuer’s HTTPS origin and issue a JWT that the NetBird deployment accepts. Terma remembers the public settings on this device and requests a fresh token for each sign-in.
 
 ### Account & Encryption Tiers
 We offer three levels of security to fit your workflow:
 
 - **OS Keychain (No Account)**: Uses your system's native secure storage (macOS Keychain, Windows Credential Manager, or Secret Service via keytar/libsecret). No master password required. Devices on the same network can still be paired by comparing a 6-digit code, then sync directly.
 
-- **Master Password:** Encrypts your vault using a user-defined passphrase. Uses Argon2id for key derivation and XChaCha20-Poly1305 for data encryption. By default Termignon remembers the password in the OS keychain so the vault opens at launch without asking; on Linux and Windows, other programs running as you can read it there. Turn off **Remember master password** in Settings › Account to be asked at every launch.
+- **Master Password:** Encrypts your vault using a user-defined passphrase. Uses Argon2id for key derivation and XChaCha20-Poly1305 for data encryption. By default Terma remembers the password in the OS keychain so the vault opens at launch without asking; on Linux and Windows, other programs running as you can read it there. Turn off **Remember master password** in Settings › Account to be asked at every launch.
 
-- **Termignon Account:** A free account pairs your devices automatically for local network sync and enables My Devices file transfer. Termignon Cloud (Pro) adds E2EE sync through the Termignon server, so your devices stay in sync even when they are never online together, plus an encrypted backup.
+- **Terma Account:** A free account pairs your devices automatically for local network sync and enables My Devices file transfer. Terma Cloud (Pro) adds E2EE sync through the Terma server, so your devices stay in sync even when they are never online together, plus an encrypted backup.
 
 ### Web Portal
 
 Account registration and login at [app.voltius.app](https://app.voltius.app) are also fully E2EE. The same `voltius-crypto` crate is compiled to WebAssembly and runs entirely in your browser — key derivation (Argon2id + HKDF-SHA256) happens client-side before anything touches the network. The server only ever receives an `auth_key`, never your password or encryption key.
 
 ### Zero-Knowledge Synchronization
-Whether your devices sync through Termignon Cloud, directly over the local network, or through a bring-your-own sync plugin (Gist, Cloudflare, S3), we follow a **Zero-Knowledge** protocol. All data leaving the device is strictly ciphertext — the Termignon server (one service handling both auth and sync), GitHub, Cloudflare and your storage provider have zero knowledge of vault contents.
+Whether your devices sync through Terma Cloud, directly over the local network, or through a bring-your-own sync plugin (Gist, Cloudflare, S3), we follow a **Zero-Knowledge** protocol. All data leaving the device is strictly ciphertext — the Terma server (one service handling both auth and sync), GitHub, Cloudflare and your storage provider have zero knowledge of vault contents.
 
 Local network sync never goes through a server. Devices find each other over mDNS (`_voltius._tcp`) or at remembered and Tailscale/VPN addresses, then open a `Noise_NN_25519_ChaChaPoly_BLAKE2s` channel. Inside it, each side proves it holds the vault key (an HMAC-SHA256 over the handshake hash, keyed by HKDF from the vault key, or from the group secret agreed during 6-digit code pairing) and signs the handshake with its Ed25519 device key, which the other side pins. Only then do they exchange the same XChaCha20-Poly1305 blob the cloud would store. Team vaults are not included; they sync through the server only.
 
@@ -300,7 +300,7 @@ flowchart TD
             NativeKDF --> AuthKeyDesktop
         end
 
-        RegServer[("Termignon Server\napi.voltius.app")]:::remote
+        RegServer[("Terma Server\napi.voltius.app")]:::remote
         AuthKeyPortal -->|"email + auth_key + account_id"| RegServer
         AuthKeyDesktop -->|"email + auth_key + account_id\n+ public_key + machine_fingerprint"| RegServer
         RegServer -->|"JWT + account_id"| PortalCreds
@@ -325,7 +325,7 @@ flowchart TD
         OS -->|"retrieves enc_key directly\n(stored after prior login)"| EncKey
         KDF --> EncKey
         KDF --> AuthKey
-        AuthKey -->|"POST /v1/auth/login"| AuthServer[("Termignon Server\napi.voltius.app")]:::remote
+        AuthKey -->|"POST /v1/auth/login"| AuthServer[("Terma Server\napi.voltius.app")]:::remote
         AuthServer -->|"JWT"| Cloud
     end
 
@@ -351,10 +351,10 @@ flowchart TD
             GistAead <==>|"Encrypted app-state blobs"| Gist
         end
 
-        subgraph CloudSync ["Termignon Cloud (Pro/Teams · SSE)"]
+        subgraph CloudSync ["Terma Cloud (Pro/Teams · SSE)"]
             direction TB
             SseAead{"XChaCha20-Poly1305\n(Rust · encrypt_payload)"}:::secure
-            SSE[("Termignon Server\napi.voltius.app · SSE")]:::remote
+            SSE[("Terma Server\napi.voltius.app · SSE")]:::remote
             SseAead <==>|"Encrypted CRDT payloads"| SSE
         end
 
@@ -440,5 +440,5 @@ Other targets from `rustup target list` are untested.
 
 ## 📄 Licensing
 
-Termignon is licensed under the AGPLv3 for the core application and MIT for plugins. This means you can use and modify the core app for free, but if you distribute a modified version, you must also share your changes under the same license. Plugins can be used and shared with more flexibility under the MIT license.
+Terma is licensed under the AGPLv3 for the core application and MIT for plugins. This means you can use and modify the core app for free, but if you distribute a modified version, you must also share your changes under the same license. Plugins can be used and shared with more flexibility under the MIT license.
 Copyright © 2026 Killian Pavy.

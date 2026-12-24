@@ -46,7 +46,7 @@ export default function MobileVaultsScreen() {
     { page: "logs", label: t("mobile.morePages.logs"), icon: "lucide:scroll-text", count: undefined },
   ] as const;
   return <div data-mobile-vaults className="flex-1 flex flex-col overflow-hidden">
-    <header data-vaults-title><div><small>Termignon</small><h1>{t("mobile.navigation.vaults")}</h1></div><HeaderActions /></header>
+    <header data-vaults-title><div><small>Terma</small><h1>{t("mobile.navigation.vaults")}</h1></div><HeaderActions /></header>
     <div className="mobile-nav-scroll flex-1 overflow-y-auto">
       {selected && (entries.length > 1 ? <button data-mobile-vault-card aria-haspopup="dialog" onClick={() => openSheet({ kind: "vault-switcher" })}>
         <MobileVaultIdentity entry={selected}> · {effectiveSyncLabel(t, sync)}</MobileVaultIdentity><Icon icon="lucide:arrow-down-up" width={20} />

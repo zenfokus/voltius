@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Termignon finds your other devices on this network so they can sync directly.</string>
+	<string>Terma finds your other devices on this network so they can sync directly.</string>
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_voltius._tcp</string>

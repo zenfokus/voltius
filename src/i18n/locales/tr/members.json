@@ -116,7 +116,7 @@
     "convert": {
       "title": "\"{{vault}}\" başkalarıyla paylaşılsın mı?",
       "body": "Bu işlem özel kasanızı bir ekip kasasına dönüştürür. İçindeki her şey aktarılır, böylece eklediğiniz kişiler de görebilir.",
-      "offlineWarning": "Yalnızca Termignon eşitleme sunucusuna erişebildiğinde açılır — çevrimdışı erişim yoktur.",
+      "offlineWarning": "Yalnızca Terma eşitleme sunucusuna erişebildiğinde açılır — çevrimdışı erişim yoktur.",
       "keyCustody": "Eklediğiniz herkes kasanın anahtarının bir kopyasını alır. Kişileri sonradan kaldırmak bu kopyayı geri almaz.",
       "change": "Kasayı daha sonra yeniden özel yapabilirsiniz — bu herkesin erişimini kaldırır, ancak kişilerde zaten bulunan kopyaları kaldırmaz.",
       "cancel": "İptal",
@@ -253,7 +253,7 @@
       "copyInviteLink": "Davet bağlantısını kopyala",
       "revoke": "Daveti iptal et",
       "remove": "Kasadan kaldır",
-      "inviteLinkCopied": "Davet bağlantısı kopyalandı — bağlantı, daveti Termignon'da açar."
+      "inviteLinkCopied": "Davet bağlantısı kopyalandı — bağlantı, daveti Terma'da açar."
     },
     "cta": {
       "signInTitle": "Ekip özelliklerini kullanmak için oturum açın",
@@ -328,7 +328,7 @@
     },
     "enrollment": {
       "title": "Cihaz kaydı",
-      "explainer": "Termignon'u Ansible veya MDM ile dağıtmak için şirket genelinde tek bir belirteç. Bunu kullananlar {{team}} ekibine katılmak için istekte bulunur.",
+      "explainer": "Terma'yı Ansible veya MDM ile dağıtmak için şirket genelinde tek bir belirteç. Bunu kullananlar {{team}} ekibine katılmak için istekte bulunur.",
       "domainsLabel": "İzin verilen e-posta alan adları",
       "domainPlaceholder": "Alan adı ekle",
       "removeDomain": "{{domain}} alan adını kaldır",
@@ -395,7 +395,7 @@
         "forbidden": "Cihaz kaydını yönetme izniniz yok."
       },
       "copyLink": "Bağlantıyı kopyala",
-      "copyLinkTitle": "Termignon'u bu kayda açan bir bağlantıyı kopyala"
+      "copyLinkTitle": "Terma'yı bu kayda açan bir bağlantıyı kopyala"
     },
     "offboarding": {
       "removeTitle_one": "{{names}} bu ekipten kaldırılsın mı?",
@@ -428,7 +428,7 @@
       "maxLabel": "En geç şu süre sonra kilitle",
       "forceVault": "\"Kasayı kilitle\" zorunlu olsun",
       "forceVaultDesc": "Üyeler ekran kilidini seçemez, bu yüzden kilitleme kasa anahtarını her zaman bellekten siler.",
-      "immediateVaultWarning": "Hemen ve Kasayı kilitle birlikteyken, üyelerin açık oturumları Termignon'dan her ayrıldıklarında, kısa süreliğine bile olsa kapanır.",
+      "immediateVaultWarning": "Hemen ve Kasayı kilitle birlikteyken, üyelerin açık oturumları Terma'dan her ayrıldıklarında, kısa süreliğine bile olsa kapanır.",
       "appliesToAll": "Siz dahil her üyeye uygulanır.",
       "requireTpm": "Windows Hello için TPM şart koş",
       "requireTpmDesc": "Windows'taki üyeler, kasanın kilidini Windows Hello ile yalnızca Windows Hello anahtarı cihazın TPM'inde tutuluyorsa açabilir. Diğer platformlar etkilenmez.",
@@ -514,7 +514,7 @@
     },
     "devicePolicy": {
       "title": "Cihaz politikası",
-      "empty": "Her üyenin Termignon'unda ayarları kilitleyin. policy.json ile aynı biçimi kullanır.",
+      "empty": "Her üyenin Terma'sında ayarları kilitleyin. policy.json ile aynı biçimi kullanır.",
       "locked_one": "{{count}} kilitli",
       "locked_other": "{{count}} kilitli",
       "limited_one": "{{count}} sınırlı",
@@ -528,7 +528,7 @@
       "export": "Dışa aktar",
       "clear": "Temizle",
       "lapsed": "Politika içe aktarmak için Business gerekir.",
-      "olderVersions": "Eski Termignon sürümleri yalnızca uygulama kilidi ayarlarını uygular.",
+      "olderVersions": "Eski Terma sürümleri yalnızca uygulama kilidi ayarlarını uygular.",
       "loadFailed": "Cihaz politikası yüklenemedi.",
       "rangeMin": "en az {{value}}",
       "rangeMax": "en çok {{value}}",
@@ -537,12 +537,12 @@
       "fixErrors_one": "Dosyadaki {{count}} hatayı düzeltip yeniden içe aktarın. Uyarılar kaydetmeyi engellemez.",
       "fixErrors_other": "Dosyadaki {{count}} hatayı düzeltip yeniden içe aktarın. Uyarılar kaydetmeyi engellemez.",
       "warningsOnly": "Uyarılar kaydetmeyi engellemez.",
-      "replaces": "Kaydetmek, her üyenin Termignon'undaki ekip politikasını değiştirir.",
+      "replaces": "Kaydetmek, her üyenin Terma'sındaki ekip politikasını değiştirir.",
       "save": "Politikayı kaydet",
       "saving": "Ekip politikası kaydediliyor…",
       "saved": "Ekip politikası kaydedildi",
       "clearTitle": "Ekip politikası temizlensin mi?",
-      "clearMessage": "Her üyenin Termignon'u kendi ayarlarına döner. Bu, yukarıdaki uygulama kilidi sınırlarını da kaldırır.",
+      "clearMessage": "Her üyenin Terma'sı kendi ayarlarına döner. Bu, yukarıdaki uygulama kilidi sınırlarını da kaldırır.",
       "clearConfirm": "Politikayı temizle",
       "clearing": "Ekip politikası temizleniyor…",
       "cleared": "Ekip politikası temizlendi",
@@ -552,9 +552,9 @@
         "unknownKey": "bu sürüm tarafından bilinmiyor; daha yeni sürümler kullanabilir",
         "type": "bu ayarın kabul etmediği bir değere sahip",
         "range": "bu ayarın kabul etmediği bir aralığa sahip",
-        "newerVersion": "Bu dosya daha yeni bir Termignon sürümü gerektirir",
+        "newerVersion": "Bu dosya daha yeni bir Terma sürümü gerektirir",
         "file": "Bu dosya geçerli bir policy.json değil",
-        "plainTimeout": "yalnızca yeni Termignon sürümlerinde uygulanır. Eski sürümler bir üst sınır ister: {{example}}"
+        "plainTimeout": "yalnızca yeni Terma sürümlerinde uygulanır. Eski sürümler bir üst sınır ister: {{example}}"
       }
     },
     "joinRequests": {

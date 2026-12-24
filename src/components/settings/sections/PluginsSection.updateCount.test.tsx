@@ -8,7 +8,7 @@ import type { PluginManifest } from "@/plugins/api";
 // there is no row anywhere on Android to offer it through.
 
 const catalogEntry = (id: string, name: string, version = "1.0.0") =>
-  ({ id, name, author: "Termignon", description: "", repo: "", version, tags: [], theme: false, sourceId: "voltius" });
+  ({ id, name, author: "Terma", description: "", repo: "", version, tags: [], theme: false, sourceId: "voltius" });
 
 const manifest = (id: string, extra: Partial<PluginManifest> = {}): PluginManifest =>
   ({ id, name: id, version: "1.0.0", description: "", permissions: [], ...extra } as PluginManifest);
@@ -36,7 +36,7 @@ const marketplaceState = vi.hoisted(() => ({
   appVersion: null as string | null,
   loadAppVersion: vi.fn(async () => {}),
 }));
-const FIRST_PARTY_SOURCE = vi.hoisted(() => ({ id: "voltius", name: "Termignon Marketplace", url: "", enabled: true, deletable: false }));
+const FIRST_PARTY_SOURCE = vi.hoisted(() => ({ id: "voltius", name: "Terma Marketplace", url: "", enabled: true, deletable: false }));
 vi.mock("@/stores/marketplaceStore", () => ({
   useMarketplaceStore: (selector?: (s: typeof marketplaceState) => unknown) =>
     selector ? selector(marketplaceState) : marketplaceState,

@@ -52,7 +52,7 @@
       "inUseByOverflow_many": "Используется пользователем {{name}} + ещё {{count}} человек",
       "inUseByOverflow_other": "Используется пользователем {{name}} + ещё {{count}} человек",
       "filesSuffix": "файлы",
-      "knockProtected": "Защищён стуком. Проверяется только после стука Termignon.",
+      "knockProtected": "Защищён стуком. Проверяется только после стука Terma.",
       "knockWindowOpen": "Окно после стука открыто",
       "knockProtectedShort": "защищён стуком"
     },

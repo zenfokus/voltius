@@ -19,7 +19,7 @@ const MAX_WIRE_NAME: usize = 259;
 const FILETIME_TO_UNIX_SECS: u64 = 11_644_473_600;
 // NAME_MAX is 255 bytes; the temp name adds ".", ".part" and the stem may get " (n)".
 const MOST_NAME_BYTES: usize = 249;
-const UNASKED: &str = "The remote desktop answered a request Termignon did not send";
+const UNASKED: &str = "The remote desktop answered a request Terma did not send";
 const WRONG_AMOUNT: &str = "The remote desktop sent the wrong amount of file data";
 static STREAM_IDS: AtomicU32 = AtomicU32::new(1);
 static UNFINISHED: Mutex<Vec<PathBuf>> = Mutex::new(Vec::new());

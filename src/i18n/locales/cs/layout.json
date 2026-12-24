@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "Ponechá záložní kopii na tomto zařízení",
       "vaultSetAsideToast": "Trezor odložen jako {{file}}",
       "vaultUnreadableRetry": "Zkusit jiné heslo",
-      "chooseHowToUse": "Vyberte, jak chcete Termignon používat",
+      "chooseHowToUse": "Vyberte, jak chcete Terma používat",
       "savedAccounts": "Uložené účty",
       "getStarted": "Začít",
       "getStartedSub": "Bez účtu — spárujte zařízení ve vaší síti",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "Použijte přístupový klíč, nebo zadejte jeden ze záložních kódů.",
       "passkeyWaiting": "Pokračujte v prohlížeči a pak se vraťte sem.",
       "passkeyDoneTitle": "Hotovo",
-      "passkeyDoneBody": "Vraťte se do Termignonu. Tuto kartu můžete zavřít."
+      "passkeyDoneBody": "Vraťte se do aplikace Terma. Tuto kartu můžete zavřít."
     },
     "mainPanel": {
       "noVaultSelectedTitle": "Nejsou vybrány žádné trezory",
@@ -132,7 +132,7 @@
         "errorTitle": "Týmový trezor se nepodařilo načíst",
         "errorBody": "Něco se pokazilo. Zkuste to znovu.",
         "updateRequiredTitle": "Je nutná aktualizace",
-        "updateRequiredBody": "Tento týmový trezor používá funkce, které tato verze aplikace Termignon nepodporuje. Chcete-li trezor otevřít, aktualizujte aplikaci."
+        "updateRequiredBody": "Tento týmový trezor používá funkce, které tato verze aplikace Terma nepodporuje. Chcete-li trezor otevřít, aktualizujte aplikaci."
       },
       "manageSubscription": "Spravovat předplatné →",
       "tryAgain": "Zkusit znovu",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "Připojení nedostupná",
       "sshClient": "SSH klient",
       "vaultUnreadable": "Trezor nelze přečíst",
-      "keychainHint": "Pokud se macOS zeptá na heslo ke klíčence, zadejte přihlašovací heslo k Macu a zvolte „Vždy povolit“. macOS se zeptá jednou po každé aktualizaci Termignon."
+      "keychainHint": "Pokud se macOS zeptá na heslo ke klíčence, zadejte přihlašovací heslo k Macu a zvolte „Vždy povolit“. macOS se zeptá jednou po každé aktualizaci Terma."
     },
     "sync": {
       "title": "Synchronizace",
@@ -211,7 +211,7 @@
       "resume": "Pokračovat v synchronizaci",
       "encryptedBlob": "Šifrovaná data · {{size}}",
       "local": {
-        "intro": "Termignon požádá o nalezení vašich zařízení v této síti, aby se mohla synchronizovat přímo.",
+        "intro": "Terma požádá o nalezení vašich zařízení v této síti, aby se mohla synchronizovat přímo.",
         "introContinue": "Pokračovat",
         "title": "Místní síť",
         "pause": "Pozastavit místní synchronizaci",
@@ -224,9 +224,9 @@
           "syncing": "Synchronizace se zařízením {{name}}…",
           "none": "Žádná zařízení v okolí",
           "paused": "Místní synchronizace pozastavena",
-          "blocked": "Termignon se nemůže připojit k vaší síti. Povolte přístup k místní síti v Nastavení systému › Soukromí a zabezpečení.",
-          "blockedOther": "Termignon se nemůže připojit k vaší síti. Zkontrolujte, zda brána firewall povoluje Termignon v privátních sítích.",
-          "blockedNetwork": "Termignon se nemůže připojit k vaší místní síti. Zkontrolujte, že jste připojeni k Wi-Fi."
+          "blocked": "Terma se nemůže připojit k vaší síti. Povolte přístup k místní síti v Nastavení systému › Soukromí a zabezpečení.",
+          "blockedOther": "Terma se nemůže připojit k vaší síti. Zkontrolujte, zda brána firewall povoluje Terma v privátních sítích.",
+          "blockedNetwork": "Terma se nemůže připojit k vaší místní síti. Zkontrolujte, že jste připojeni k Wi-Fi."
         },
         "openSettings": "Otevřít nastavení",
         "route": {
@@ -251,10 +251,10 @@
           "seenOk": "Naposledy {{when}} · aktuální",
           "paused": "Pozastaveno",
           "keyChanged": "Toto zařízení nelze ověřit · Spárujte ho znovu a ověřte ho",
-          "moved": "Přesunuto na účet Termignon — pro další synchronizaci se tam přihlaste"
+          "moved": "Přesunuto na účet Terma — pro další synchronizaci se tam přihlaste"
         },
         "catchUp": "Změny se k nim dostanou, až budou obě zařízení příště online a navzájem dostupná.",
-        "upsell": "Termignon Cloud udržuje zařízení synchronizovaná, i když nejsou online současně.",
+        "upsell": "Terma Cloud udržuje zařízení synchronizovaná, i když nejsou online současně.",
         "tooltip": "Synchronizace s okolními zařízeními",
         "toast": {
           "lan": "{{name}} je poblíž · Synchronizace přes Wi-Fi",
@@ -264,7 +264,7 @@
         "pair": {
           "title": "Spárovat zařízení",
           "searching": "Otevřete Spárovat zařízení i na druhém zařízení. Obě nechte ve stejné síti.",
-          "signedInHint": "Je druhé zařízení přihlášené k účtu Termignon? Přihlaste se tady raději stejným účtem.",
+          "signedInHint": "Je druhé zařízení přihlášené k účtu Terma? Přihlaste se tady raději stejným účtem.",
           "compare": "Zkontrolujte, že obě obrazovky ukazují tento kód",
           "confirm": "Kódy se shodují",
           "cancel": "Zrušit",
@@ -449,14 +449,14 @@
       "addVault": "Přidat trezor"
     },
     "appLock": {
-      "title": "Termignon je zamčený",
+      "title": "Terma je zamčený",
       "subtitle": "Vaše relace dál běží.",
       "unlockWith": "Odemknout: {{method}}",
       "tryAgain": "Zkusit znovu",
       "systemAuthFailed": "Ověření selhalo.",
       "wrongPassword": "Nesprávné hlavní heslo.",
       "keychainEmpty": "Klíč trezoru už není uložený v systémové klíčence. Zadejte hlavní heslo.",
-      "promptReason": "Odemknout Termignon",
+      "promptReason": "Odemknout Terma",
       "sealReason": "Potvrďte uložení klíče trezoru v tomto zařízení",
       "bindingLost": "Přihlášení k zařízení se změnilo. Zadejte hlavní heslo.",
       "tpmRequired": "Váš tým vyžaduje klíč Windows Hello uložený v TPM. Odemkněte pomocí hlavního hesla."
@@ -475,7 +475,7 @@
     },
     "enroll": {
       "title": "Přihlásit se do {{team}}",
-      "subtitle": "Vytvořte si účet Termignon nebo se přihlaste a připojte se k {{team}}.",
+      "subtitle": "Vytvořte si účet Terma nebo se přihlaste a připojte se k {{team}}.",
       "orgServer": "Server vaší organizace",
       "domainNote": "Použijte svůj e-mail {{domains}}",
       "approvalNote": "Každou žádost schvaluje správce",
@@ -488,7 +488,7 @@
       "resolving": "Kontrola tokenu pro zápis…",
       "confirm": {
         "title": "{{team}} na {{host}}",
-        "body": "Pokračujte, jen pokud vám tento odkaz poslala vaše firma. Termignon odešle vaše přihlášení na {{host}}."
+        "body": "Pokračujte, jen pokud vám tento odkaz poslala vaše firma. Terma odešle vaše přihlášení na {{host}}."
       },
       "error": {
         "title": "Tento token pro zápis nelze použít",
@@ -502,7 +502,7 @@
       "outcome": {
         "member": {
           "title": "Jste v {{team}}",
-          "body": "Týmové trezory se zobrazí, jakmile bude Termignon některého správce online."
+          "body": "Týmové trezory se zobrazí, jakmile bude Terma některého správce online."
         },
         "approval": {
           "title": "Žádost odeslána",

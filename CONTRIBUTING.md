@@ -1,4 +1,4 @@
-# Contributing to Termignon
+# Contributing to Terma
 
 Contributions are welcome — bug fixes, features, and improvements of all sizes.
 
@@ -7,7 +7,7 @@ Everyone taking part in this project is expected to follow the [Code of Conduct]
 ## Reporting issues
 
 - Search existing issues before opening a new one.
-- Include your OS, Termignon version, and steps to reproduce.
+- Include your OS, Terma version, and steps to reproduce.
 - For security vulnerabilities, **do not open a public issue**. See [SECURITY.md](SECURITY.md) for how to report them.
 
 ## Development setup

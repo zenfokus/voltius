@@ -17,7 +17,7 @@
     "bind-address-unavailable": "This computer has no address {{address}}",
     "remote-forward-denied": "The server refused the remote forward — the port may already be in use there, or forwarding is not allowed",
     "ssh-legacy-algorithms-required": "The server only offers older algorithms that are off by default ({{offered}}). Turn on \"Legacy Algorithms\" for this host to connect.",
-    "ssh-no-common-algorithm": "The server only offers algorithms Termignon does not support: {{offered}}.",
+    "ssh-no-common-algorithm": "The server only offers algorithms Terma does not support: {{offered}}.",
     "ssh-key-rejected": "Public key authentication rejected",
     "ssh-key-certificate-mismatch": "Public key authentication rejected — the key's certificate is for another key or can't be read",
     "ssh-key-certificate-expired": "Public key authentication rejected — the key's certificate expired on {{expired}}",
@@ -29,7 +29,7 @@
     "ssh-no-usable-auth-method": "No usable authentication method — the server only accepts: {{methods}}",
     "ssh-netbird-sso-required": "This peer requires NetBird SSH sign-in.",
     "ssh-netbird-settings-invalid": "This host's NetBird settings are incomplete. Enter an HTTPS issuer, a public client ID and a SHA256 host key fingerprint in its NetBird SSH settings.",
-    "ssh-netbird-endpoint-origin": "The identity provider's device or token endpoint isn't on the issuer's HTTPS origin, so Termignon won't sign in through it. Providers like Google can't be used.",
+    "ssh-netbird-endpoint-origin": "The identity provider's device or token endpoint isn't on the issuer's HTTPS origin, so Terma won't sign in through it. Providers like Google can't be used.",
     "ssh-netbird-provider-unreachable": "Couldn't reach the identity provider. Check your connection and the issuer URL.",
     "ssh-netbird-provider-error": "The identity provider sent an unexpected response. Try again later.",
     "ssh-netbird-device-flow-declined": "The identity provider declined device sign-in for this client ID. Ask your administrator to allow the device authorization grant.",
@@ -116,7 +116,7 @@
     "desktop-maybe-gateway": "{{address}} closed the connection. If it is an RD Gateway, enter it in the host's RD Gateway field and use the computer behind it as the host.",
     "pair": {
       "ended": {
-        "accountDevice": "The other device is signed in to a Termignon account. Sign in here with the same account instead.",
+        "accountDevice": "The other device is signed in to a Terma account. Sign in here with the same account instead.",
         "bothGrouped": "Both devices are already paired with other devices. Leave the group on one of them, then pair again.",
         "alreadyPaired": "These devices are already paired.",
         "timedOut": "Pairing timed out.",

@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / 'src/assets/termignon-logo.svg'
+SOURCE = ROOT / 'src/assets/terma-logo.svg'
 ICONS = ROOT / 'src-tauri/icons'
 ANDROID = ROOT / 'src-tauri/gen/android/app/src/main/res'
 

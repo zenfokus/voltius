@@ -1,7 +1,7 @@
 # Android Schritt 7: Termignon
 
-Stand: Etappe 1/1 Umbenennung · nächster Schritt: Android-Build und
-Geräteprüfung durch Nutzer · 2026-12-21
+Stand: Etappe 1/1 Terma · nächster Schritt: Android-Build und
+Geräteprüfung durch Nutzer · 2026-12-24
 
 ## Name und Logo
 
@@ -92,3 +92,37 @@ Quellen ohne Treffer. Verbleibende `Voltius`-Treffer entsprechen obigen
 Kompatibilitätsausnahmen, technischen Bezeichnern oder Quellkommentaren.
 Generierte Android-Buildassets aus älteren Builds sind keine Quellvorlagen;
 sie werden beim nächsten Android-Build neu erzeugt. Kein Android-Build.
+
+## Terma
+
+Sichtbarer App-Name seit 2026-12-24: **Terma**, helles Theme **Terma Light**.
+Aktuelle Oberflächen, Locales, Android-Strings, Plugins, Tests und
+Einstiegsdokumente verwenden diesen Namen. Alle oben dokumentierten
+Kompatibilitätsausnahmen bleiben bestehen; historische Abschnitte behalten
+ihren damaligen Stand. Logo und Icons bleiben unverändert.
+
+Logoquelle jetzt `src/assets/terma-logo.svg`, Generator jetzt
+`scripts/generate-terma-icons.py`; Regeneration bei Bedarf mit
+`python3 scripts/generate-terma-icons.py`. Gist-Bundle wie unter Alltag.
+
+Türkisch: `Terma'ya`, `Terma'yı`, `Terma'nın`, `Terma'da`. Tschechische
+flektierte Kontexte verwenden `aplikace Terma` bzw. `v aplikaci Terma`.
+Russisch bleibt der lateinische Markenname unverändert; portugiesische
+Artikel beziehen sich weiterhin auf die Anwendung (z. B. `do Terma`).
+Android-Build und Geräteprüfung erfolgen durch den Nutzer.
+
+Prüfung Terma: `npx --no-install tsc --noEmit`, JSON-/XML-Syntax und
+`git diff --check` erfolgreich. Logoquelle bytegleich umbenannt; Icons
+unverändert. Snapshots enthalten ausschließlich den Namenswechsel.
+Gist-Bundle neu erzeugt; Bundle und Ressourcenmanifest bleiben unversioniert.
+
+Vitest: Sandbox-Lauf hing; freigegebener Gesamtlauf mit `--maxWorkers=2`
+lieferte 1.390 erfolgreiche Dateien. Zwei Plugin-Buildtests kollidierten
+an Vites Projektsperre. Serieller Nachlauf beider Dateien mit deaktivierter
+pnpm-Auto-Installation (Befehl unter Prüfung) bestand alle 33 Tests. Damit
+1.392 Dateien erfolgreich über Gesamt- und Nachlauf; 14 Tests übersprungen.
+
+Abschließende Suche nach `Termignon|Terminion|Introitus` in aktuellen
+versionierten Quellen ohne Treffer. Reste ausschließlich in historischen
+Dokumenten unter `docs/redesign/`; lokale unversionierte Designentwürfe
+bleiben unberührt. Kein Android-Build.

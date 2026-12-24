@@ -112,7 +112,7 @@
     "convert": {
       "title": "要与他人共享 \"{{vault}}\" 吗？",
       "body": "这会将您的私有保险库转变为团队保险库。其中已有的所有内容都会一并转移，因此您添加的人也能看到。",
-      "offlineWarning": "仅在 Termignon 可连接同步服务器时才能打开——不支持离线访问。",
+      "offlineWarning": "仅在 Terma 可连接同步服务器时才能打开——不支持离线访问。",
       "keyCustody": "您添加的每个人都会获得密钥副本。之后移除也无法收回。",
       "change": "无法再改回私有状态。",
       "cancel": "取消",
@@ -249,7 +249,7 @@
       "copyInviteLink": "复制邀请链接",
       "revoke": "撤销邀请",
       "remove": "从保险库中移除",
-      "inviteLinkCopied": "邀请链接已复制 — 它会在 Termignon 中打开对方的邀请。"
+      "inviteLinkCopied": "邀请链接已复制 — 它会在 Terma 中打开对方的邀请。"
     },
     "cta": {
       "signInTitle": "登录以使用团队功能",
@@ -324,7 +324,7 @@
     },
     "enrollment": {
       "title": "设备注册",
-      "explainer": "一个全公司通用的令牌,用于通过 Ansible 或 MDM 部署 Termignon。使用它的人会申请加入 {{team}}。",
+      "explainer": "一个全公司通用的令牌,用于通过 Ansible 或 MDM 部署 Terma。使用它的人会申请加入 {{team}}。",
       "domainsLabel": "允许的邮箱域名",
       "domainPlaceholder": "添加域名",
       "removeDomain": "移除 {{domain}}",
@@ -391,7 +391,7 @@
         "forbidden": "你没有管理设备注册的权限。"
       },
       "copyLink": "复制链接",
-      "copyLinkTitle": "复制可在此注册上打开 Termignon 的链接"
+      "copyLinkTitle": "复制可在此注册上打开 Terma 的链接"
     },
     "leaveTeam": "退出团队",
     "offboarding": {
@@ -424,7 +424,7 @@
       "maxLabel": "最长锁定时间",
       "forceVault": "要求“锁定保险库”",
       "forceVaultDesc": "成员无法选择锁定屏幕，因此锁定时总会从内存中移除保险库密钥。",
-      "immediateVaultWarning": "同时选择“立即”和“锁定保险库”时，成员每次离开 Termignon（即使很短暂）都会关闭已打开的会话。",
+      "immediateVaultWarning": "同时选择“立即”和“锁定保险库”时，成员每次离开 Terma（即使很短暂）都会关闭已打开的会话。",
       "appliesToAll": "适用于所有成员，包括你。",
       "requireTpm": "要求 Windows Hello 使用 TPM",
       "requireTpmDesc": "Windows 上的成员只有在 Windows Hello 的密钥由设备的 TPM 持有时，才能使用 Windows Hello 解锁保险库。其他平台不受影响。",
@@ -510,7 +510,7 @@
     },
     "devicePolicy": {
       "title": "设备策略",
-      "empty": "在每位成员的 Termignon 上锁定设置。格式与 policy.json 相同。",
+      "empty": "在每位成员的 Terma 上锁定设置。格式与 policy.json 相同。",
       "locked_one": "{{count}} 项锁定",
       "locked_other": "{{count}} 项锁定",
       "limited_one": "{{count}} 项受限",
@@ -524,7 +524,7 @@
       "export": "导出",
       "clear": "清除",
       "lapsed": "导入策略需要 Business 方案。",
-      "olderVersions": "旧版 Termignon 只会应用应用锁设置。",
+      "olderVersions": "旧版 Terma 只会应用应用锁设置。",
       "loadFailed": "无法加载设备策略。",
       "rangeMin": "最小 {{value}}",
       "rangeMax": "最大 {{value}}",
@@ -533,12 +533,12 @@
       "fixErrors_one": "请修正文件中的 {{count}} 个错误后重新导入。警告不会阻止保存。",
       "fixErrors_other": "请修正文件中的 {{count}} 个错误后重新导入。警告不会阻止保存。",
       "warningsOnly": "警告不会阻止保存。",
-      "replaces": "保存后将替换每位成员 Termignon 上的团队策略。",
+      "replaces": "保存后将替换每位成员 Terma 上的团队策略。",
       "save": "保存策略",
       "saving": "正在保存团队策略…",
       "saved": "团队策略已保存",
       "clearTitle": "清除团队策略？",
-      "clearMessage": "每位成员的 Termignon 将恢复为自己的设置。这也会移除上方的应用锁限制。",
+      "clearMessage": "每位成员的 Terma 将恢复为自己的设置。这也会移除上方的应用锁限制。",
       "clearConfirm": "清除策略",
       "clearing": "正在清除团队策略…",
       "cleared": "团队策略已清除",
@@ -548,9 +548,9 @@
         "unknownKey": "此版本无法识别；较新版本可能会使用",
         "type": "的值不被此设置接受",
         "range": "的范围不被此设置接受",
-        "newerVersion": "此文件需要更新版本的 Termignon",
+        "newerVersion": "此文件需要更新版本的 Terma",
         "file": "此文件不是有效的 policy.json",
-        "plainTimeout": "仅在较新版本的 Termignon 中生效。旧版本需要写成最大值：{{example}}"
+        "plainTimeout": "仅在较新版本的 Terma 中生效。旧版本需要写成最大值：{{example}}"
       }
     },
     "joinRequests": {

@@ -112,7 +112,7 @@
     "convert": {
       "title": "„{{vault}}“ mit anderen teilen?",
       "body": "Dadurch wird dein privater Tresor zu einem Team-Tresor. Alles, was schon darin liegt, wird übernommen, sodass die Personen, die du hinzufügst, es ebenfalls sehen.",
-      "offlineWarning": "Öffnet sich nur, solange Termignon den Synchronisierungsserver erreicht. Kein Offline-Zugriff.",
+      "offlineWarning": "Öffnet sich nur, solange Terma den Synchronisierungsserver erreicht. Kein Offline-Zugriff.",
       "keyCustody": "Alle, die du hinzufügst, erhalten eine Kopie seines Schlüssels. Wenn du sie später entfernst, wird diese nicht zurückgenommen.",
       "change": "Du kannst ihn später wieder privat machen. Das entzieht allen den Zugriff, aber nicht die Kopien, die sie schon haben.",
       "cancel": "Abbrechen",
@@ -249,7 +249,7 @@
       "copyInviteLink": "Einladungslink kopieren",
       "revoke": "Einladung widerrufen",
       "remove": "Aus dem Tresor entfernen",
-      "inviteLinkCopied": "Einladungslink kopiert. Er öffnet die Einladung in Termignon."
+      "inviteLinkCopied": "Einladungslink kopiert. Er öffnet die Einladung in Terma."
     },
     "cta": {
       "signInTitle": "Melde dich an, um Team-Funktionen zu nutzen",
@@ -324,7 +324,7 @@
     },
     "enrollment": {
       "title": "Geräteregistrierung",
-      "explainer": "Ein unternehmensweites Token, um Termignon mit Ansible oder MDM zu verteilen. Wer es verwendet, beantragt den Beitritt zu {{team}}.",
+      "explainer": "Ein unternehmensweites Token, um Terma mit Ansible oder MDM zu verteilen. Wer es verwendet, beantragt den Beitritt zu {{team}}.",
       "domainsLabel": "Erlaubte E-Mail-Domains",
       "domainPlaceholder": "Domain hinzufügen",
       "removeDomain": "{{domain}} entfernen",
@@ -391,7 +391,7 @@
         "forbidden": "Du hast keine Berechtigung, die Geräteregistrierung zu verwalten."
       },
       "copyLink": "Link kopieren",
-      "copyLinkTitle": "Einen Link kopieren, der Termignon mit dieser Registrierung öffnet"
+      "copyLinkTitle": "Einen Link kopieren, der Terma mit dieser Registrierung öffnet"
     },
     "offboarding": {
       "removeTitle_one": "{{names}} aus diesem Team entfernen?",
@@ -424,7 +424,7 @@
       "maxLabel": "Sperren nach höchstens",
       "forceVault": "„Tresor sperren“ vorschreiben",
       "forceVaultDesc": "Mitglieder können „Bildschirm sperren“ nicht wählen, daher entfernt das Sperren den Tresorschlüssel immer aus dem Speicher.",
-      "immediateVaultWarning": "Mit „Sofort“ und „Tresor sperren“ schließen sich die offenen Sitzungen der Mitglieder jedes Mal, wenn sie Termignon verlassen, auch nur kurz.",
+      "immediateVaultWarning": "Mit „Sofort“ und „Tresor sperren“ schließen sich die offenen Sitzungen der Mitglieder jedes Mal, wenn sie Terma verlassen, auch nur kurz.",
       "appliesToAll": "Gilt für jedes Mitglied, auch für dich.",
       "requireTpm": "TPM für Windows Hello verlangen",
       "requireTpmDesc": "Mitglieder unter Windows können den Tresor nur dann mit Windows Hello entsperren, wenn der Windows-Hello-Schlüssel im TPM des Geräts liegt. Andere Plattformen sind nicht betroffen.",
@@ -510,7 +510,7 @@
     },
     "devicePolicy": {
       "title": "Geräterichtlinie",
-      "empty": "Sperrt Einstellungen im Termignon jedes Mitglieds. Verwendet dasselbe Format wie policy.json.",
+      "empty": "Sperrt Einstellungen im Terma jedes Mitglieds. Verwendet dasselbe Format wie policy.json.",
       "locked_one": "{{count}} gesperrt",
       "locked_other": "{{count}} gesperrt",
       "limited_one": "{{count}} begrenzt",
@@ -524,7 +524,7 @@
       "export": "Exportieren",
       "clear": "Leeren",
       "lapsed": "Das Importieren einer Richtlinie erfordert Business.",
-      "olderVersions": "Ältere Termignon-Versionen wenden nur die Einstellungen zur App-Sperre an.",
+      "olderVersions": "Ältere Terma-Versionen wenden nur die Einstellungen zur App-Sperre an.",
       "loadFailed": "Die Geräterichtlinie konnte nicht geladen werden.",
       "rangeMin": "min. {{value}}",
       "rangeMax": "max. {{value}}",
@@ -533,12 +533,12 @@
       "fixErrors_one": "Behebe {{count}} Fehler in der Datei und importiere sie erneut. Warnungen verhindern das Speichern nicht.",
       "fixErrors_other": "Behebe {{count}} Fehler in der Datei und importiere sie erneut. Warnungen verhindern das Speichern nicht.",
       "warningsOnly": "Warnungen verhindern das Speichern nicht.",
-      "replaces": "Das Speichern ersetzt die Team-Richtlinie im Termignon jedes Mitglieds.",
+      "replaces": "Das Speichern ersetzt die Team-Richtlinie im Terma jedes Mitglieds.",
       "save": "Richtlinie speichern",
       "saving": "Team-Richtlinie wird gespeichert…",
       "saved": "Team-Richtlinie gespeichert",
       "clearTitle": "Team-Richtlinie leeren?",
-      "clearMessage": "Das Termignon jedes Mitglieds kehrt zu seinen eigenen Einstellungen zurück. Damit werden auch die obigen Grenzen der App-Sperre entfernt.",
+      "clearMessage": "Das Terma jedes Mitglieds kehrt zu seinen eigenen Einstellungen zurück. Damit werden auch die obigen Grenzen der App-Sperre entfernt.",
       "clearConfirm": "Richtlinie leeren",
       "clearing": "Team-Richtlinie wird geleert…",
       "cleared": "Team-Richtlinie geleert",
@@ -548,9 +548,9 @@
         "unknownKey": "ist dieser Version unbekannt; neuere Apps verwenden ihn möglicherweise",
         "type": "hat einen Wert, den diese Einstellung nicht akzeptiert",
         "range": "hat einen Bereich, den diese Einstellung nicht akzeptiert",
-        "newerVersion": "Diese Datei benötigt eine neuere Version von Termignon",
+        "newerVersion": "Diese Datei benötigt eine neuere Version von Terma",
         "file": "Diese Datei ist keine gültige policy.json",
-        "plainTimeout": "gilt nur in neueren Termignon-Versionen. Ältere brauchen ein Maximum: {{example}}"
+        "plainTimeout": "gilt nur in neueren Terma-Versionen. Ältere brauchen ein Maximum: {{example}}"
       }
     },
     "joinRequests": {

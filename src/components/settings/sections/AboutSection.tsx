@@ -71,7 +71,7 @@ export default function AboutSection() {
         >
           <LogoBadge size={10} bare />
           <div>
-            <p className="text-sm font-medium text-(--t-text-primary)">Termignon</p>
+            <p className="text-sm font-medium text-(--t-text-primary)">Terma</p>
             <p className="text-xs mt-0.5 text-(--t-text-dim)">
               {appVersion ? `v${appVersion}` : t("settings.about.loading")}
             </p>

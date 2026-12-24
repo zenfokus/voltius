@@ -83,7 +83,7 @@
         "none": "Žádný tmux ani screen: relace skončí po odpojení.",
         "installing": "Instalace tmux {{version}} do ~/.voltius/bin… {{step}}",
         "installingBare": "Instalace tmux do ~/.voltius/bin… {{step}}",
-        "voltius": "tmux {{version}} · kopie Termignon v ~/.voltius/bin. Platí pro nové relace.",
+        "voltius": "tmux {{version}} · kopie Terma v ~/.voltius/bin. Platí pro nové relace.",
         "system": "tmux {{version}} je nainstalován na hostiteli. Plná podpora.",
         "unsupported": "Tento hostitel není podporován (pouze Linux x86_64 nebo arm64).",
         "connectFirst": "Nejdřív se k tomuto hostiteli připojte",
@@ -91,7 +91,7 @@
         "installPin": "Nainstalovat tmux {{version}}",
         "remove": "Odebrat",
         "removeTitle": "Odebrat tmux?",
-        "removeMessage": "Odebrat tmux od Termignon z tohoto hostitele? Všichni, kdo se přihlašují tímto účtem, o něj pro nové relace přijdou. Běžící relace pokračují."
+        "removeMessage": "Odebrat tmux od Terma z tohoto hostitele? Všichni, kdo se přihlašují tímto účtem, o něj pro nové relace přijdou. Běžící relace pokračují."
       },
       "inheritPersist": "Zdědit ({{state}})",
       "inheritShellIntegration": "Zdědit ({{state}})",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "Pro počítač dostupný jen přes bránu vzdálené plochy, například gateway.corp.example.com (port 443, pokud nepřidáte :port). Nechte prázdné pro přímé připojení.",
       "rdpGatewaySignIn": "Přihlášení k bráně",
       "rdpGatewaySameAsHost": "Stejné jako tento hostitel",
-      "rdpGatewayRouteOff": "Skokové hostitele, proxy a port knocking se nepoužijí: Termignon se připojuje přímo k bráně RD.",
+      "rdpGatewayRouteOff": "Skokové hostitele, proxy a port knocking se nepoužijí: Terma se připojuje přímo k bráně RD.",
       "anonymousLogin": "Anonymní přihlášení",
       "keychainIdentity": "Identita z Klíčenky",
       "passphrase": "Heslo ke klíči",
@@ -269,7 +269,7 @@
       "enable": "Před připojením zaklepat",
       "hint": "Sekvence se odesílá z tohoto zařízení přes proxy nastavenou pro tento host před každým připojením SSH, SFTP nebo připojením pro přesměrování portů.",
       "unavailableViaCommand": "Není k dispozici, dokud se tento hostitel připojuje přes příkaz proxy.",
-      "viaBastion": "Připojení k tomuto hostu vede přes {{name}}. Termignon proto klepe na porty hostu {{name}} podle jeho vlastního nastavení.",
+      "viaBastion": "Připojení k tomuto hostu vede přes {{name}}. Terma proto klepe na porty hostu {{name}} podle jeho vlastního nastavení.",
       "sequence": "Sekvence",
       "reorderHint": "Podržením a přetažením změníte pořadí. Klepnutí se odesílají v uvedeném pořadí.",
       "port": "Port",
@@ -288,7 +288,7 @@
         "udp-system": "Při použití systémové proxy klepnutí přes UDP selžou.",
         "proxy-command": "Klepání na porty nelze posílat přes příkaz proxy. Vypněte klepání nebo pro tento host zvolte jinou proxy."
       },
-      "serverTooOld": "Tento server Termignon je příliš starý na to, aby ukládal sekvence klepání pro hosty v týmovém trezoru. Požádejte jeho správce o aktualizaci serveru, abyste zde mohli klepání na porty používat.",
+      "serverTooOld": "Tento server Terma je příliš starý na to, aby ukládal sekvence klepání pro hosty v týmovém trezoru. Požádejte jeho správce o aktualizaci serveru, abyste zde mohli klepání na porty používat.",
       "sequenceUnavailable": "Sekvence klepání pro tento host není na tomto zařízení k dispozici.",
       "sequenceInvalid": "Sekvence klepání pro tento host je neplatná. Opravte ji v nastavení tohoto hostu v části Klepání na porty."
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "Přihlašovat se přes NetBird",
-      "hint": "Pro protějšky NetBird, které vyžadují JWT. Použijte nastavení od správce NetBird. Termignon otevře přihlášení zařízení u poskytovatele identity a token odešle jen protějšku, jehož klíč hostitele SSH odpovídá otisku.",
+      "hint": "Pro protějšky NetBird, které vyžadují JWT. Použijte nastavení od správce NetBird. Terma otevře přihlášení zařízení u poskytovatele identity a token odešle jen protějšku, jehož klíč hostitele SSH odpovídá otisku.",
       "issuer": "Vydavatel OIDC (HTTPS)",
       "clientId": "ID veřejného klienta",
       "fingerprint": "Klíč hostitele SSH protějšku (SHA256)",
@@ -328,9 +328,9 @@
       "invalid": "Toto není tajný klíč TOTP: použijte klíč Base32 nebo odkaz otpauth://.",
       "currentCode": "Aktuální kód:",
       "autofill": "Vyplňovat kódy automaticky",
-      "autofillHint": "Termignon odpoví na dotaz serveru na ověřovací kód sám. Váš trezor pak obsahuje oba faktory.",
+      "autofillHint": "Terma odpoví na dotaz serveru na ověřovací kód sám. Váš trezor pak obsahuje oba faktory.",
       "autofillNeedsSecret": "Pro zapnutí zadejte výše platný tajný klíč TOTP.",
-      "teamDisabled": "Tajné klíče TOTP zůstávají v osobních trezorech. Když se server zeptá, Termignon se zeptá vás."
+      "teamDisabled": "Tajné klíče TOTP zůstávají v osobních trezorech. Když se server zeptá, Terma se zeptá vás."
     },
     "sudo": {
       "password": "Heslo pro sudo",
@@ -338,7 +338,7 @@
       "hint": "Do terminálu se napíše jen tehdy, když spustíte snippet, který obsahuje pouze <code>{{variable}}</code>.",
       "teamDisabled": "Hesla pro sudo zůstávají v osobních trezorech. Na týmovém hostiteli ho napište sami.",
       "useLogin": "Pro sudo použít přihlašovací heslo",
-      "useLoginHint": "Odešle heslo, kterým se Termignon přihlašuje."
+      "useLoginHint": "Odešle heslo, kterým se Terma přihlašuje."
     }
   }
 }

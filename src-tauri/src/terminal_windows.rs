@@ -112,7 +112,7 @@ pub fn create_main(app: &tauri::App) -> tauri::Result<()> {
                 WebviewUrl::External("about:blank".parse().unwrap()),
             )
             .window_features(features)
-            .title("Termignon")
+            .title("Terma")
             .decorations(false)
             .inner_size(900., 610.)
             .min_inner_size(300., 180.)

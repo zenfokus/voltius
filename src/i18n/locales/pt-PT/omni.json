@@ -149,7 +149,7 @@
       "terminalOutputCopied": "Saída do terminal copiada",
       "databaseTool": "Base de dados: {{tool}}",
       "vaultHistory": "Histórico do cofre",
-      "vaultHistoryNeedsCloud": "O histórico do cofre requer uma conta Termignon Cloud",
+      "vaultHistoryNeedsCloud": "O histórico do cofre requer uma conta Terma Cloud",
       "recentlyDeleted": "Eliminados recentemente"
     },
     "dialogLabel": "Paleta de comandos",

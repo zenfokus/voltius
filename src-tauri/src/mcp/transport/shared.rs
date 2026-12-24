@@ -91,7 +91,7 @@ fn locked_refusal(method: &str, locked: bool, id: &Value) -> Option<Value> {
         protocol::error(
             Some(id.clone()),
             -32001,
-            "locked: Termignon is locked; unlock the app to continue",
+            "locked: Terma is locked; unlock the app to continue",
         )
     })
 }

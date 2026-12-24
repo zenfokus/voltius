@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Sua organização usa {{team}} no Termignon",
+        "invite": "Sua organização usa {{team}} no Terma",
         "signIn": "Entrar",
         "pending": {
           "approval": "Aguardando um administrador de {{team}} aprovar sua solicitação",
@@ -102,9 +102,9 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "{{count}} host encontrado em ~/.ssh/config. Importá-lo para o Termignon? Você pode editá-lo livremente depois.",
-      "message_other": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Termignon? Você pode editá-los livremente depois.",
-      "message_many": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Termignon? Você pode editá-los livremente depois.",
+      "message_one": "{{count}} host encontrado em ~/.ssh/config. Importá-lo para o Terma? Você pode editá-lo livremente depois.",
+      "message_other": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Terma? Você pode editá-los livremente depois.",
+      "message_many": "{{count}} hosts encontrados em ~/.ssh/config. Importá-los para o Terma? Você pode editá-los livremente depois.",
       "import": "Importar…",
       "skip": "Não importar"
     },
@@ -144,11 +144,11 @@
       "failed": {
         "download": "Não foi possível baixar o tmux para {{host}}",
         "checksum": "O download do tmux para {{host}} não correspondeu ao checksum e foi excluído",
-        "noSha256": "Este host não tem sha256sum nem shasum, então o Termignon não consegue verificar o download.",
+        "noSha256": "Este host não tem sha256sum nem shasum, então o Terma não consegue verificar o download.",
         "version": "Não foi possível executar o tmux a partir de ~/.voltius/bin neste host (a pasta pessoal está montada com noexec?)",
-        "unsupported": "{{host}} não é compatível: o Termignon só instala o tmux em Linux x86_64 e arm64",
+        "unsupported": "{{host}} não é compatível: o Terma só instala o tmux em Linux x86_64 e arm64",
         "inside": "Instale o tmux a partir de uma sessão no próprio {{host}}, não dentro de um contêiner",
-        "newer": "{{host}} já tem um tmux mais recente instalado pelo Termignon",
+        "newer": "{{host}} já tem um tmux mais recente instalado pelo Terma",
         "other": "Não foi possível instalar o tmux em {{host}}"
       }
     }

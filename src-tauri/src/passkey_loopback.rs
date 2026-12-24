@@ -197,9 +197,9 @@ mod tests {
 
     #[test]
     fn the_page_escapes_what_it_is_given() {
-        let html = page("Done <b>", "Go back to \"Termignon\" & close this tab");
+        let html = page("Done <b>", "Go back to \"Terma\" & close this tab");
         assert!(html.contains("Done &lt;b&gt;"));
-        assert!(html.contains("&quot;Termignon&quot; &amp; close"));
+        assert!(html.contains("&quot;Terma&quot; &amp; close"));
     }
 
     async fn get(port: u16, target: &str) -> String {

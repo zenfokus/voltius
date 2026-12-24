@@ -2,7 +2,7 @@ use crate::session::{bound_rows, count_value, settled, Driver};
 use crate::{DbError, DbErrorKind, Engine, Value};
 use serde::{Deserialize, Serialize};
 
-pub(crate) const APPLICATION_NAME: &str = "Termignon";
+pub(crate) const APPLICATION_NAME: &str = "Terma";
 
 #[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -801,7 +801,7 @@ mod tests {
             Some("app"),
             Some("shop"),
             Some("10.0.0.2:5123"),
-            Some("Termignon"),
+            Some("Terma"),
             Some("active"),
             None,
             Some("true"),
@@ -819,7 +819,7 @@ mod tests {
         assert_eq!(session.state_detail.as_deref(), Some("active"));
         assert_eq!(session.running_ms, Some(2500));
         assert_eq!(session.transaction_ms, Some(4000));
-        assert_eq!(session.application.as_deref(), Some("Termignon"));
+        assert_eq!(session.application.as_deref(), Some("Terma"));
         assert!(session.blocked_by.is_empty() && !session.current);
 
         let mut sleeping = values([None; 16]);
@@ -848,7 +848,7 @@ mod tests {
         hidden[0] = Value::Int(77);
         hidden[2] = Value::Text("postgres".into());
         hidden[3] = Value::Text("voltius".into());
-        hidden[5] = Value::Text("Termignon".into());
+        hidden[5] = Value::Text("Terma".into());
         hidden[12] = Value::Text(String::new());
         let session = session_row(Server::Postgres, hidden).unwrap();
         assert_eq!(session.state, SessionState::Other);

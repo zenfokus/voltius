@@ -73,7 +73,7 @@ pub(super) fn run_server(
                 ctx.out,
             )?;
             ctx.out
-                .line(format!("Termignon will use {url} at the next sign-in."));
+                .line(format!("Terma will use {url} at the next sign-in."));
             Ok(())
         }
     }
@@ -230,8 +230,8 @@ mod tests {
         );
         assert_eq!(
             text,
-            "Queued: server https://v.acme.com. Applies when Termignon next opens or regains focus.\n\
-             Termignon will use https://v.acme.com at the next sign-in.\n"
+            "Queued: server https://v.acme.com. Applies when Terma next opens or regains focus.\n\
+             Terma will use https://v.acme.com at the next sign-in.\n"
         );
     }
 

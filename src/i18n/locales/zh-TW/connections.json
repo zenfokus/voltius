@@ -83,7 +83,7 @@
         "none": "未安裝 tmux 或 screen：中斷連線時工作階段將會結束。",
         "installing": "正在於 ~/.voltius/bin 安裝 tmux {{version}}…… {{step}}",
         "installingBare": "正在於 ~/.voltius/bin 安裝 tmux…… {{step}}",
-        "voltius": "tmux {{version}} · Termignon 副本位於 ~/.voltius/bin。將套用於新工作階段。",
+        "voltius": "tmux {{version}} · Terma 副本位於 ~/.voltius/bin。將套用於新工作階段。",
         "system": "主機已安裝 tmux {{version}}，提供完整支援。",
         "unsupported": "不支援此主機（僅支援 Linux x86_64 或 arm64）。",
         "connectFirst": "請先連線至此主機",
@@ -91,7 +91,7 @@
         "installPin": "安裝 tmux {{version}}",
         "remove": "移除",
         "removeTitle": "要移除 tmux 嗎？",
-        "removeMessage": "要從此主機移除 Termignon 的 tmux 嗎？所有使用此帳號登入的人員在新工作階段中都將無法使用。執行中的工作階段不受影響。"
+        "removeMessage": "要從此主機移除 Terma 的 tmux 嗎？所有使用此帳號登入的人員在新工作階段中都將無法使用。執行中的工作階段不受影響。"
       },
       "inheritPersist": "繼承（{{state}}）",
       "inheritShellIntegration": "繼承（{{state}}）",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "用於只能透過遠端桌面閘道連線的電腦，例如 gateway.corp.example.com（除非加上 :連接埠，否則使用 443 連接埠）。留空則直接連線。",
       "rdpGatewaySignIn": "閘道登入",
       "rdpGatewaySameAsHost": "與此主機相同",
-      "rdpGatewayRouteOff": "跳板主機、代理伺服器和連接埠敲門不適用：Termignon 會直接連線到 RD 閘道。",
+      "rdpGatewayRouteOff": "跳板主機、代理伺服器和連接埠敲門不適用：Terma 會直接連線到 RD 閘道。",
       "anonymousLogin": "匿名登入",
       "keychainIdentity": "鑰匙圈身分",
       "passphrase": "密碼片語",
@@ -269,7 +269,7 @@
       "enable": "連線前先敲門",
       "hint": "在每次 SSH、SFTP 與連接埠轉送連線前，從此裝置經由此主機的代理伺服器傳送。",
       "unavailableViaCommand": "當此主機經由代理指令連線時無法使用。",
-      "viaBastion": "此主機經由 {{name}} 連線，因此 Termignon 會使用該主機自身的敲門設定對 {{name}} 執行敲門。",
+      "viaBastion": "此主機經由 {{name}} 連線，因此 Terma 會使用該主機自身的敲門設定對 {{name}} 執行敲門。",
       "sequence": "順序",
       "reorderHint": "按住並拖曳以重新排序 · 將依此順序傳送",
       "port": "連接埠",
@@ -288,7 +288,7 @@
         "udp-system": "使用系統代理伺服器時，UDP 敲門將會失敗。",
         "proxy-command": "連接埠敲門無法經由代理指令傳送。請關閉敲門功能，或為此主機選擇其他代理伺服器。"
       },
-      "serverTooOld": "此 Termignon 伺服器版本過舊，無法為團隊保險庫主機儲存敲門順序。請要求管理員更新伺服器以在此使用連接埠敲門。",
+      "serverTooOld": "此 Terma 伺服器版本過舊，無法為團隊保險庫主機儲存敲門順序。請要求管理員更新伺服器以在此使用連接埠敲門。",
       "sequenceUnavailable": "此裝置上無法取得此主機的敲門順序。",
       "sequenceInvalid": "此主機的敲門順序無效。請在主機的「連接埠敲門」設定中修正。"
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "使用 NetBird 登入",
-      "hint": "適用於需要 JWT 的 NetBird 節點。請使用 NetBird 管理員提供的設定。Termignon 會開啟您身分提供者的裝置登入頁面，且僅會在節點的 SSH 主機金鑰符合指紋時傳送權杖。",
+      "hint": "適用於需要 JWT 的 NetBird 節點。請使用 NetBird 管理員提供的設定。Terma 會開啟您身分提供者的裝置登入頁面，且僅會在節點的 SSH 主機金鑰符合指紋時傳送權杖。",
       "issuer": "OIDC 簽發者（HTTPS）",
       "clientId": "公開用戶端 ID",
       "fingerprint": "節點 SSH 主機金鑰（SHA256）",
@@ -328,9 +328,9 @@
       "invalid": "這不是有效的 TOTP 金鑰：請使用 Base32 金鑰或 otpauth:// 連結。",
       "currentCode": "目前驗證碼：",
       "autofill": "自動填入驗證碼",
-      "autofillHint": "Termignon 將自動回覆伺服器的驗證碼。您的保險庫將會同時保存兩項驗證因素。",
+      "autofillHint": "Terma 將自動回覆伺服器的驗證碼。您的保險庫將會同時保存兩項驗證因素。",
       "autofillNeedsSecret": "請先在上方輸入有效的 TOTP 金鑰以開啟此功能。",
-      "teamDisabled": "TOTP 金鑰僅保留於個人保險庫中。當伺服器詢問時，Termignon 會請您輸入驗證碼。"
+      "teamDisabled": "TOTP 金鑰僅保留於個人保險庫中。當伺服器詢問時，Terma 會請您輸入驗證碼。"
     },
     "sudo": {
       "password": "Sudo 密碼",
@@ -338,7 +338,7 @@
       "hint": "僅在執行內容僅為 <code>{{variable}}</code> 的指令片段時，才會輸入至終端機。",
       "teamDisabled": "Sudo 密碼僅保留於個人保險庫中。在團隊主機上請自行輸入。",
       "useLogin": "使用登入密碼作為 sudo 密碼",
-      "useLoginHint": "傳送 Termignon 登入時使用的密碼。"
+      "useLoginHint": "傳送 Terma 登入時使用的密碼。"
     }
   }
 }

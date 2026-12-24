@@ -104,7 +104,7 @@
       "groupNotImported": "インポートされませんでした",
       "viaJump": "{{hosts}} 経由",
       "teamKeysWarning": "これらの秘密鍵は {{team}} のすべてのメンバーに共有されます。",
-      "newerBackup": "このバックアップは新しいバージョンの Termignon で作成されました。このバージョンが認識できない内容は取り込まれません。すべてをインポートするには Termignon を更新してください。",
+      "newerBackup": "このバックアップは新しいバージョンの Terma で作成されました。このバージョンが認識できない内容は取り込まれません。すべてをインポートするには Terma を更新してください。",
       "notice": {
         "pattern": "パターン: 一致するホストに適用されます。単独ではインポートされません",
         "match": "Match ブロック: 未対応のため無視されました",
@@ -123,7 +123,7 @@
     "userData": {
       "import": {
         "openFileLabel": "ファイルを開く…",
-        "placeholder": "Termignon の設定 JSON をここに貼り付けるか、ファイルをドロップ…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "Terma の設定 JSON をここに貼り付けるか、ファイルをドロップ…\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_one": "設定セクションが {{count}} 件見つかりました",
         "foundSections_other": "設定セクションが {{count}} 件見つかりました",
         "applying": "適用中…",
@@ -164,7 +164,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "Termignon の JSON をここに貼り付けるか、.json ファイルをドロップ…\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "Terma の JSON をここに貼り付けるか、.json ファイルをドロップ…\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "スプレッドシート",
@@ -221,7 +221,7 @@
     },
     "passwordManagers": {
       "chip": "パスワードマネージャー",
-      "hint": "Termignon はマネージャー自身の CLI を通じてエントリを一度だけ読み取り、コピーを保管庫に保存します。接続したままにはなりません。",
+      "hint": "Terma はマネージャー自身の CLI を通じてエントリを一度だけ読み取り、コピーを保管庫に保存します。接続したままにはなりません。",
       "loading": "エントリを読み取り中…",
       "missing": "{{cli}} がインストールされていないか、PATH に含まれていません。",
       "signedOut": "ターミナルで一度サインインしてから、もう一度お試しください:",
@@ -234,9 +234,9 @@
       "noEntries": "一致するエントリはありません。",
       "alreadyImported": "インポート済み",
       "importSelected": "選択項目をインポート（{{count}}）",
-      "imported": "{{count}} 件のオブジェクトをインポートしました。{{manager}} 側の以降の変更は Termignon が通知します。",
+      "imported": "{{count}} 件のオブジェクトをインポートしました。{{manager}} 側の以降の変更は Terma が通知します。",
       "pickManager": "パスワードマネージャーを選択して、エントリを読み取ります。",
-      "totpSkipped": "除外された TOTP シークレット: {{count}} 件。Termignon が使用できるのは、Base32 シークレットまたは otpauth://totp リンクのみです。",
+      "totpSkipped": "除外された TOTP シークレット: {{count}} 件。Terma が使用できるのは、Base32 シークレットまたは otpauth://totp リンクのみです。",
       "desktopOnly": "パスワードマネージャーからのインポートにはデスクトップアプリが必要です。マネージャーの CLI（op、bw、pass-cli）を通じてエントリを読み取りますが、スマートフォンにはこれらがありません。",
       "lockedPass": "Proton Pass がロックされているか、接続できません。ターミナルで pass-cli session unlock（または pass-cli info）を実行してから、もう一度お試しください。"
     }

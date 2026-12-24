@@ -8,16 +8,16 @@
     },
     "deleteAccount": {
       "action": "Smazat účet",
-      "actionSub": "Trvale smaže váš cloudový účet Termignon a jeho data",
-      "title": "Smazat váš účet Termignon?",
-      "message": "Tímto trvale smažete svůj cloudový účet, šifrovaný trezor a všechna synchronizovaná data ze serveru Termignon. Zároveň opustíte všechny týmy, jejichž jste členem. Tuto akci nelze vrátit.",
+      "actionSub": "Trvale smaže váš cloudový účet Terma a jeho data",
+      "title": "Smazat váš účet Terma?",
+      "message": "Tímto trvale smažete svůj cloudový účet, šifrovaný trezor a všechna synchronizovaná data ze serveru Terma. Zároveň opustíte všechny týmy, jejichž jste členem. Tuto akci nelze vrátit.",
       "deviceNote": "Toto zařízení se poté odhlásí a jeho místní kopie vašich hostitelů, klíčů a snippetů se vymaže, stejně jako při odhlášení. Kopie na vašich dalších zařízeních se na dálku neodstraní.",
       "subscriptionNote": "Vaše předplatné se zruší spolu s účtem: neobnoví se a nebudou vám účtovány žádné další platby.",
       "typeToConfirm": "Pro potvrzení napište {{target}}",
       "confirm": "Smazat účet",
       "deleting": "Mazání…",
       "deletedTitle": "Účet smazán",
-      "deleted": "Váš účet Termignon byl smazán.",
+      "deleted": "Váš účet Terma byl smazán.",
       "failed": "Účet se nepodařilo smazat (chyba {{status}}). Zkuste to později nebo kontaktujte podporu.",
       "ownsTeamWithMembers": "Jste jediným vlastníkem týmu, který má stále další členy ({{teams}}). Udělejte vlastníkem jiného člena, odeberte členy nebo tým smažte a zkuste to znovu.",
       "subscriptionCancelFailed": "Předplatné se nepodařilo zrušit, proto účet nebyl smazán. Zkuste to za pár minut nebo kontaktujte podporu."
@@ -51,11 +51,11 @@
           "phone": "Telefon",
           "new": "nový",
           "encrypted": "šifrováno",
-          "caption": "Synchronizace v reálném čase přes Termignon Cloud · end-to-end šifrování, bez nastavování"
+          "caption": "Synchronizace v reálném čase přes Terma Cloud · end-to-end šifrování, bez nastavování"
         }
       },
       "teams": {
-        "title": "Přiveďte svůj tým do Termignon",
+        "title": "Přiveďte svůj tým do Terma",
         "titleTeam": "S Teams to můžete sdílet s kolegy",
         "body": "Sdílejte hosty, klíče a živé terminály s kolegy. End-to-end šifrováno, synchronizováno v reálném čase. 14 dní zdarma.",
         "benefits": {
@@ -306,13 +306,13 @@
     },
     "vaultHistory": {
       "title": "Historie trezoru",
-      "subtitle": "Šifrované verze ve Termignon Cloud · posledních 30 dní",
+      "subtitle": "Šifrované verze ve Terma Cloud · posledních 30 dní",
       "settingsSub": "Obnovte smazané nebo změněné hostitele, klíče a snippety z posledních 30 dní",
       "close": "Zavřít",
       "today": "Dnes",
       "yesterday": "Včera",
       "older": "Starší",
-      "mobileSubtitle": "Termignon Cloud · 30 dní",
+      "mobileSubtitle": "Terma Cloud · 30 dní",
       "whenTitle": "{{day}}, {{time}}",
       "spanToToday": "{{day}} v {{time}} → dnes",
       "spanToNow": "{{day}} v {{time}} → teď",
@@ -334,7 +334,7 @@
       "confirmBody": "Všechna vaše zařízení se aktualizují. Vrátit to můžete z historie.",
       "cancel": "Zrušit",
       "restore": "Obnovit",
-      "empty": "Zatím žádné verze. Termignon Cloud jednu uloží při každé synchronizaci trezoru.",
+      "empty": "Zatím žádné verze. Terma Cloud jednu uloží při každé synchronizaci trezoru.",
       "unreadable": "Tato verze byla zašifrována klíčem, který toto zařízení již nemá, a proto ji nelze zobrazit.",
       "noChanges": "Od této verze se nic nezměnilo.",
       "loadFailed": "Historii trezoru se nepodařilo načíst: {{error}}",

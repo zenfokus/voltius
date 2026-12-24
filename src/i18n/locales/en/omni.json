@@ -144,7 +144,7 @@
       "terminalOutputCopied": "Terminal output copied",
       "databaseTool": "Database: {{tool}}",
       "vaultHistory": "Vault History",
-      "vaultHistoryNeedsCloud": "Vault history needs a Termignon Cloud account",
+      "vaultHistoryNeedsCloud": "Vault history needs a Terma Cloud account",
       "recentlyDeleted": "Recently deleted"
     },
     "dialogLabel": "Command palette",

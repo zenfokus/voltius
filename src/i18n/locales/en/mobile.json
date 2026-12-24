@@ -114,7 +114,7 @@
       "upgradeTeamsPlain": "Upgrade to Teams",
       "manageBilling": "Manage billing",
       "viewAllPlans": "View all plans",
-      "signInToSync": "Sign in to Termignon",
+      "signInToSync": "Sign in to Terma",
       "signOutConfirm": "Sign out? Your encrypted vault is removed from this device and re-synced when you sign back in.",
       "signOut": "Sign out"
     },
@@ -388,7 +388,7 @@
       "other": "Other",
       "font": "Terminal font",
       "all": "All settings",
-      "about": "About Termignon",
+      "about": "About Terma",
       "connectionsFiles": "Connections & files"
     },
     "settingsRows": {

@@ -8,16 +8,16 @@
     },
     "deleteAccount": {
       "action": "Supprimer le compte",
-      "actionSub": "Supprime définitivement votre compte cloud Termignon et ses données",
-      "title": "Supprimer votre compte Termignon ?",
-      "message": "Cette action supprime définitivement votre compte cloud, votre coffre chiffré et toutes les données de synchronisation du serveur Termignon. Vous quittez aussi les équipes dont vous êtes membre. Cette action est irréversible.",
+      "actionSub": "Supprime définitivement votre compte cloud Terma et ses données",
+      "title": "Supprimer votre compte Terma ?",
+      "message": "Cette action supprime définitivement votre compte cloud, votre coffre chiffré et toutes les données de synchronisation du serveur Terma. Vous quittez aussi les équipes dont vous êtes membre. Cette action est irréversible.",
       "deviceNote": "Cet appareil est ensuite déconnecté et sa copie locale de vos hôtes, clés et snippets est effacée, comme lors d'une déconnexion. Les copies sur vos autres appareils ne sont pas supprimées à distance.",
       "subscriptionNote": "Votre abonnement est annulé avec votre compte : il ne sera pas renouvelé et vous ne serez plus prélevé.",
       "typeToConfirm": "Saisissez {{target}} pour confirmer",
       "confirm": "Supprimer le compte",
       "deleting": "Suppression…",
       "deletedTitle": "Compte supprimé",
-      "deleted": "Votre compte Termignon a été supprimé.",
+      "deleted": "Votre compte Terma a été supprimé.",
       "failed": "Impossible de supprimer votre compte (erreur {{status}}). Réessayez plus tard ou contactez le support.",
       "ownsTeamWithMembers": "Vous êtes le seul propriétaire d'une équipe qui a encore d'autres membres ({{teams}}). Nommez un autre membre propriétaire, retirez les membres ou supprimez l'équipe, puis réessayez.",
       "subscriptionCancelFailed": "Votre abonnement n'a pas pu être annulé, votre compte n'a donc pas été supprimé. Réessayez dans quelques minutes ou contactez le support."
@@ -51,11 +51,11 @@
           "phone": "Téléphone",
           "new": "nouveau",
           "encrypted": "chiffré",
-          "caption": "Synchronisation en temps réel via Termignon Cloud · chiffrée de bout en bout, sans configuration"
+          "caption": "Synchronisation en temps réel via Terma Cloud · chiffrée de bout en bout, sans configuration"
         }
       },
       "teams": {
-        "title": "Faites entrer votre équipe dans Termignon",
+        "title": "Faites entrer votre équipe dans Terma",
         "titleTeam": "Teams vous permet de partager cela avec vos collègues",
         "body": "Partagez hôtes, clés et terminaux en direct avec vos collègues. Chiffré de bout en bout, synchronisé en temps réel. Gratuit pendant 14 jours.",
         "benefits": {
@@ -300,13 +300,13 @@
     },
     "vaultHistory": {
       "title": "Historique du coffre",
-      "subtitle": "Versions chiffrées sur Termignon Cloud · 30 derniers jours",
+      "subtitle": "Versions chiffrées sur Terma Cloud · 30 derniers jours",
       "settingsSub": "Récupère hôtes, clés et snippets supprimés ou modifiés ces 30 derniers jours",
       "close": "Fermer",
       "today": "Aujourd'hui",
       "yesterday": "Hier",
       "older": "Plus ancien",
-      "mobileSubtitle": "Termignon Cloud · 30 jours",
+      "mobileSubtitle": "Terma Cloud · 30 jours",
       "whenTitle": "{{day}}, {{time}}",
       "spanToToday": "{{day}} à {{time}} → aujourd'hui",
       "spanToNow": "{{day}} à {{time}} → maintenant",
@@ -328,7 +328,7 @@
       "confirmBody": "Tous tes appareils se mettent à jour. Tu peux annuler depuis l'historique.",
       "cancel": "Annuler",
       "restore": "Restaurer",
-      "empty": "Aucune version pour l'instant. Termignon Cloud en garde une à chaque synchronisation du coffre.",
+      "empty": "Aucune version pour l'instant. Terma Cloud en garde une à chaque synchronisation du coffre.",
       "unreadable": "Cette version a été chiffrée avec une clé que cet appareil n'a plus : elle ne peut pas être affichée.",
       "noChanges": "Rien n'a changé depuis cette version.",
       "loadFailed": "Impossible de charger l'historique du coffre : {{error}}",

@@ -1,4 +1,4 @@
-//! Which Termignon object came from which password manager entry: kept on this
+//! Which Terma object came from which password manager entry: kept on this
 //! device only, in `config_dir/local`, and holding checksums, never secrets.
 
 use serde_json::{json, Value};

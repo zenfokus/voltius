@@ -83,7 +83,7 @@
         "none": "No tmux or screen: sessions end when you disconnect.",
         "installing": "Installing tmux {{version}} in ~/.voltius/bin… {{step}}",
         "installingBare": "Installing tmux in ~/.voltius/bin… {{step}}",
-        "voltius": "tmux {{version}} · Termignon copy in ~/.voltius/bin. Applies to new sessions.",
+        "voltius": "tmux {{version}} · Terma copy in ~/.voltius/bin. Applies to new sessions.",
         "system": "tmux {{version}} installed on the host. Full support.",
         "unsupported": "This host isn't supported (Linux x86_64 or arm64 only).",
         "connectFirst": "Connect to this host first",
@@ -91,7 +91,7 @@
         "installPin": "Install tmux {{version}}",
         "remove": "Remove",
         "removeTitle": "Remove tmux?",
-        "removeMessage": "Remove Termignon's tmux from this host? Everyone who signs in with this account loses it for new sessions. Running sessions keep going."
+        "removeMessage": "Remove Terma's tmux from this host? Everyone who signs in with this account loses it for new sessions. Running sessions keep going."
       },
       "inheritPersist": "Inherit ({{state}})",
       "inheritShellIntegration": "Inherit ({{state}})",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "For a computer reachable only through a Remote Desktop Gateway, such as gateway.corp.example.com (port 443 unless you add :port). Leave empty to connect directly.",
       "rdpGatewaySignIn": "Gateway sign-in",
       "rdpGatewaySameAsHost": "Same as this host",
-      "rdpGatewayRouteOff": "Jump hosts, proxy and port knocking don't apply: Termignon connects to the RD Gateway directly.",
+      "rdpGatewayRouteOff": "Jump hosts, proxy and port knocking don't apply: Terma connects to the RD Gateway directly.",
       "anonymousLogin": "Anonymous login",
       "keychainIdentity": "Keychain Identity",
       "passphrase": "Passphrase",
@@ -269,7 +269,7 @@
       "enable": "Knock before connecting",
       "hint": "Sent from this device, through this host's proxy, before every SSH, SFTP and port-forward connection.",
       "unavailableViaCommand": "Not available while this host connects through a proxy command.",
-      "viaBastion": "This host connects through {{name}}, so Termignon knocks {{name}} using that host's own knock settings.",
+      "viaBastion": "This host connects through {{name}}, so Terma knocks {{name}} using that host's own knock settings.",
       "sequence": "Sequence",
       "reorderHint": "Hold and drag to reorder · Sent in this order",
       "port": "Port",
@@ -288,7 +288,7 @@
         "udp-system": "UDP knocks fail if the system proxy is in use.",
         "proxy-command": "Port knocks can't go through a proxy command. Turn knocking off or choose another proxy for this host."
       },
-      "serverTooOld": "This Termignon server is too old to store knock sequences for team vault hosts. Ask its administrator to update the server to use port knocking here.",
+      "serverTooOld": "This Terma server is too old to store knock sequences for team vault hosts. Ask its administrator to update the server to use port knocking here.",
       "sequenceUnavailable": "The knock sequence for this host isn't available on this device.",
       "sequenceInvalid": "This host's knock sequence is invalid. Fix it in the host's Port Knocking settings."
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "Sign in with NetBird",
-      "hint": "For NetBird peers that require a JWT. Use the settings from your NetBird administrator. Termignon opens your identity provider's device sign-in and sends the token only to a peer whose SSH host key matches the fingerprint.",
+      "hint": "For NetBird peers that require a JWT. Use the settings from your NetBird administrator. Terma opens your identity provider's device sign-in and sends the token only to a peer whose SSH host key matches the fingerprint.",
       "issuer": "OIDC issuer (HTTPS)",
       "clientId": "Public client ID",
       "fingerprint": "Peer SSH host key (SHA256)",
@@ -328,9 +328,9 @@
       "invalid": "This is not a TOTP secret: use the Base32 key or the otpauth:// link.",
       "currentCode": "Current code:",
       "autofill": "Fill codes automatically",
-      "autofillHint": "Termignon answers the server's verification code itself. Your vault then holds both factors.",
+      "autofillHint": "Terma answers the server's verification code itself. Your vault then holds both factors.",
       "autofillNeedsSecret": "Enter a valid TOTP secret above to turn this on.",
-      "teamDisabled": "TOTP secrets stay in personal vaults. When the server asks, Termignon asks you for the code."
+      "teamDisabled": "TOTP secrets stay in personal vaults. When the server asks, Terma asks you for the code."
     },
     "sudo": {
       "password": "Sudo password",
@@ -338,7 +338,7 @@
       "hint": "Typed into a terminal only when you run a snippet that is just <code>{{variable}}</code>.",
       "teamDisabled": "Sudo passwords stay in personal vaults. On a team host, type it yourself.",
       "useLogin": "Use the login password for sudo",
-      "useLoginHint": "Sends the password Termignon logs in with."
+      "useLoginHint": "Sends the password Terma logs in with."
     }
   }
 }

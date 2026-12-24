@@ -178,7 +178,7 @@ impl Store {
 
 impl CredentialStoreApi for Store {
     fn vendor(&self) -> String {
-        format!("Termignon chunked values over {}", self.inner.vendor())
+        format!("Terma chunked values over {}", self.inner.vendor())
     }
 
     fn id(&self) -> String {

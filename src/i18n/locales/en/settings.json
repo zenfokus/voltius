@@ -340,13 +340,13 @@
           "desc": "Opens your vault at launch without asking for it. While this is on, the password is stored in this device's system keychain, where on Linux and Windows other programs running as you can read it. Turn it off to type it at every launch.",
           "enableTitle": "Remember your master password",
           "enableBody": "Enter your master password to store it in this device's system keychain.",
-          "systemAuthNeedsIt": "Needs Remember master password on this device. Without it, Termignon asks for your master password at launch and after the vault locks; only the lock screen opens with system authentication.",
+          "systemAuthNeedsIt": "Needs Remember master password on this device. Without it, Terma asks for your master password at launch and after the vault locks; only the lock screen opens with system authentication.",
           "removeFailed": "The stored master password could not be removed from the system keychain.",
           "storeFailed": "The master password could not be stored in the system keychain."
         },
         "title": "Session Security",
         "autoLockLabel": "Auto-lock after inactivity",
-        "autoLockDesc": "Locks Termignon after this much inactivity, or as soon as you leave the app.",
+        "autoLockDesc": "Locks Terma after this much inactivity, or as soon as you leave the app.",
         "timeout": {
           "never": "Never",
           "5min": "5 minutes",
@@ -362,8 +362,8 @@
           "label": "When locking",
           "vault": "Lock vault (close sessions)",
           "screen": "Lock screen (keep sessions running)",
-          "vaultDesc": "Removes your vault key from memory. Open sessions close and Termignon reloads.",
-          "screenDesc": "Covers Termignon while sessions, port forwards and transfers keep running."
+          "vaultDesc": "Removes your vault key from memory. Open sessions close and Terma reloads.",
+          "screenDesc": "Covers Terma while sessions, port forwards and transfers keep running."
         },
         "systemAuth": {
           "toggle": "Unlock with system authentication",
@@ -378,7 +378,7 @@
           "keyProtection": {
             "hardware": "Bound to this device's TPM.",
             "software": "Bound to Windows Hello. This device has no usable TPM, so Windows keeps the key in software.",
-            "unknown": "Bound to Windows Hello. Termignon couldn't check whether the TPM holds the key."
+            "unknown": "Bound to Windows Hello. Terma couldn't check whether the TPM holds the key."
           },
           "bindNow": "Bind now",
           "tpmRequired": "Your team requires a TPM-backed Windows Hello key; this device's key is kept in software.",
@@ -397,10 +397,10 @@
           }
         },
         "needsSystemAuth": "Turn on system authentication to lock an account without a master password.",
-        "immediateVaultWarning": "With Lock vault, leaving Termignon even briefly closes your open sessions. Lock screen keeps them running.",
+        "immediateVaultWarning": "With Lock vault, leaving Terma even briefly closes your open sessions. Lock screen keeps them running.",
         "policy": {
           "timeout": "Set by {{teams}}: at most {{duration}}.",
-          "timeoutImmediately": "Set by {{teams}}: lock as soon as you leave Termignon.",
+          "timeoutImmediately": "Set by {{teams}}: lock as soon as you leave Terma.",
           "vault": "Set by {{teams}}: Lock vault is required."
         }
       },
@@ -460,7 +460,7 @@
         "errorSamePassword": "New password must differ from the current one",
         "successMsg": "Password changed successfully.",
         "successNote": "You are still logged in. Your vault entries are unchanged.",
-        "deviceUnlockDropped": "{{method}} can no longer unlock Termignon on this device: it could not store the new password. Unlock once with your master password to turn it back on.",
+        "deviceUnlockDropped": "{{method}} can no longer unlock Terma on this device: it could not store the new password. Unlock once with your master password to turn it back on.",
         "done": "Done",
         "changing": "Changing…",
         "changeBtn": "Change password"
@@ -509,7 +509,7 @@
         "subOff": "Ask for a code or a passkey when signing in on a new device",
         "subOn": "On. Signing in on a new device asks for a second step",
         "intro": "After your master password, signing in on a new device will ask for a second step. Pick one; you can add the other later.",
-        "introDevices": "Turning this on signs out your other devices. They need a recent version of Termignon to sign back in.",
+        "introDevices": "Turning this on signs out your other devices. They need a recent version of Terma to sign back in.",
         "continue": "Continue",
         "scan": "Scan this with your authenticator app, or type the key below into it.",
         "qrLabel": "QR code for your authenticator app",
@@ -537,7 +537,7 @@
         "passkey": "Passkey",
         "passkeys": "Passkeys",
         "passkeySub": "Fingerprint, face or a security key, through your browser",
-        "passkeyIntro": "Termignon opens your browser to create the passkey, then brings you back here.",
+        "passkeyIntro": "Terma opens your browser to create the passkey, then brings you back here.",
         "passkeyName": "Name, for example Laptop",
         "passkeyCreate": "Continue in browser",
         "passkeyAdd": "Add a passkey",
@@ -557,7 +557,7 @@
       },
       "lockVault": {
         "label": "Lock now",
-        "sub": "Locks Termignon with the action chosen above"
+        "sub": "Locks Terma with the action chosen above"
       },
       "signOut": {
         "label": "Sign out of cloud account",
@@ -630,7 +630,7 @@
           "mdm": "Managed configuration (MDM)",
           "auditLogs": "Local audit logs",
           "cloudSync": "Cloud sync, even when your devices are never online together",
-          "cloudBackup": "Encrypted backup on Termignon Cloud",
+          "cloudBackup": "Encrypted backup on Terma Cloud",
           "crossDeviceSessions": "Cross-device sessions",
           "unlimitedVaults": "Unlimited private vaults",
           "terminalSharing_one": "Terminal sharing: 1 session, 1 guest",
@@ -664,10 +664,10 @@
       }
     },
     "diagnostics": {
-      "intro": "Trouble with Termignon? Create a report and send it to the developer — it helps track down bugs that are hard to reproduce.",
+      "intro": "Trouble with Terma? Create a report and send it to the developer — it helps track down bugs that are hard to reproduce.",
       "troubleshootingTitle": "Troubleshooting",
       "verboseLabel": "Verbose logging (this session)",
-      "verboseSub": "Records extra detail to help diagnose issues. Resets to normal when you restart Termignon.",
+      "verboseSub": "Records extra detail to help diagnose issues. Resets to normal when you restart Terma.",
       "verboseHint": "Verbose logging is on. To capture the problem:\n1. Reproduce the issue now\n2. Come back and create a bug report",
       "reportTitle": "Bug report",
       "createButton": "Create bug report",
@@ -675,7 +675,7 @@
       "createdButton": "Report saved",
       "reportSub": "Includes app logs and system info. Never includes your passwords, keys, or terminal contents.",
       "whatsIncluded": "What's included?",
-      "includedBody": "Included:\n• App logs (what Termignon was doing, with sensitive values removed)\n• App version, operating system, and active plugins\nNOT included:\n• Passwords, vault contents, or private keys\n• Terminal output or anything you typed\nThe report is saved to your computer. Nothing is sent automatically — you choose where to share it.",
+      "includedBody": "Included:\n• App logs (what Terma was doing, with sensitive values removed)\n• App version, operating system, and active plugins\nNOT included:\n• Passwords, vault contents, or private keys\n• Terminal output or anything you typed\nThe report is saved to your computer. Nothing is sent automatically — you choose where to share it.",
       "toastSaved": "Report saved — {{name}}",
       "toastError": "Couldn't create report: {{reason}}",
       "toastGenericError": "Something went wrong."
@@ -683,8 +683,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "Desktop only: MCP clients reach Termignon through a local socket on your computer.",
-        "sub": "Lets local MCP clients (like Claude Code) run commands, read, write and delete files on every host in your vault and on this computer, create, change or delete saved connections, keys and identities, run your saved snippets on those hosts, authorise SSH host keys, read the commands you have typed, see, cancel or retry your file transfers, see which of your saved hosts are reachable, rearrange your terminal tabs and split panes, manage your team's membership and invitations, share your terminal sessions with your team or hand off control of them, read and change every setting in this app, and read your subscription, over a private socket. Approval happens in that client, not in Termignon. Off by default. It can also install, update and remove plugins, and export or import your saved objects.",
+        "desktopOnly": "Desktop only: MCP clients reach Terma through a local socket on your computer.",
+        "sub": "Lets local MCP clients (like Claude Code) run commands, read, write and delete files on every host in your vault and on this computer, create, change or delete saved connections, keys and identities, run your saved snippets on those hosts, authorise SSH host keys, read the commands you have typed, see, cancel or retry your file transfers, see which of your saved hosts are reachable, rearrange your terminal tabs and split panes, manage your team's membership and invitations, share your terminal sessions with your team or hand off control of them, read and change every setting in this app, and read your subscription, over a private socket. Approval happens in that client, not in Terma. Off by default. It can also install, update and remove plugins, and export or import your saved objects.",
         "running": "Running",
         "quickSetup": {
           "title": "Quick setup",
@@ -704,7 +704,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "Run this once to register Termignon with Claude Code. The server must be enabled above for a client to connect.",
+            "claudeCode": "Run this once to register Terma with Claude Code. The server must be enabled above for a client to connect.",
             "mcpServers": "Add this block to claude_desktop_config.json (Claude Desktop) or .cursor/mcp.json (Cursor, Cline, Windsurf). The server must be enabled above for a client to connect.",
             "vscode": "Add this block to .vscode/mcp.json. VS Code uses \"servers\", not \"mcpServers\" — pasting a Cursor-style block here silently loads nothing.",
             "opencode": "Add this block to opencode.json (project) or ~/.config/opencode/opencode.json (global)."
@@ -746,8 +746,8 @@
           "apply": "Apply",
           "later": "Later",
           "applyFailed": "Could not take over {{count}} entries. They stay in the list.",
-          "removed": "Removed from {{manager}}. Unlink it? The Termignon copy stays.",
-          "conflict": "Changed in Termignon too",
+          "removed": "Removed from {{manager}}. Unlink it? The Terma copy stays.",
+          "conflict": "Changed in Terma too",
           "fields": {
             "username": "Username",
             "password": "Password",
@@ -766,7 +766,7 @@
         "pluginInstallReview": "Turns off the consent screen shown before installing a plugin. A plugin that asks for a sensitive permission still shows it.",
         "sessionTimeout": "Turns off or lengthens the automatic lock.",
         "lockAction": "Switches locking to a screen lock that keeps your vault key in memory.",
-        "systemAuthUnlock": "Lets the device login unlock Termignon, keeping your vault key in the system keychain while locked."
+        "systemAuthUnlock": "Lets the device login unlock Terma, keeping your vault key in the system keychain while locked."
       }
     },
     "about": {
@@ -786,7 +786,7 @@
       },
       "autoDownload": {
         "title": "Auto-download updates",
-        "desc": "Download new versions in the background. Termignon checks for them either way."
+        "desc": "Download new versions in the background. Terma checks for them either way."
       },
       "whatsNew": {
         "title": "Show what's new after updates",
@@ -803,7 +803,7 @@
       "reportBug": "Report a bug"
     },
     "sync": {
-      "voltiusCloud": "Termignon Cloud",
+      "voltiusCloud": "Terma Cloud",
       "local": {
         "pairSub": "Sync with another device on your network without an account.",
         "title": "Local sync",
@@ -832,7 +832,7 @@
       },
       "notConnected": {
         "title": "Not signed in",
-        "sub": "Termignon Cloud keeps your devices in sync even when they're not online together, with an encrypted backup. With a free account, your devices pair automatically.",
+        "sub": "Terma Cloud keeps your devices in sync even when they're not online together, with an encrypted backup. With a free account, your devices pair automatically.",
         "signIn": "Sign in"
       },
       "providersTitle": "Sync plugins",
@@ -910,9 +910,9 @@
           "unreadable": "Its copy is damaged and can't be read"
         },
         "hint": {
-          "unavailable": "Usually temporary. Termignon tries again on the next sync.",
-          "undecryptable": "That device may still use an older vault key. Open Termignon on it so it uploads a new copy, or remove it here if you no longer use it.",
-          "unreadable": "Open Termignon on that device so it uploads a new copy, or remove it here if you no longer use it."
+          "unavailable": "Usually temporary. Terma tries again on the next sync.",
+          "undecryptable": "That device may still use an older vault key. Open Terma on it so it uploads a new copy, or remove it here if you no longer use it.",
+          "unreadable": "Open Terma on that device so it uploads a new copy, or remove it here if you no longer use it."
         },
         "changed": "Changed {{time}}",
         "lastSynced": "Last read {{time}}",
@@ -1096,11 +1096,11 @@
       },
       "deepLinkInstall": {
         "title": "Install this plugin?",
-        "body": "This link installs a plugin. A plugin runs code inside Termignon with the permissions listed below.",
+        "body": "This link installs a plugin. A plugin runs code inside Terma with the permissions listed below.",
         "summary": "{{name}} {{version}} by {{author}}",
         "source": "From the {{source}} catalogue.",
         "action": "Install",
-        "failed": "This link does not name a plugin Termignon can install"
+        "failed": "This link does not name a plugin Terma can install"
       },
       "permissionModal": {
         "installTitle": "Install {{name}}?",
@@ -1134,7 +1134,7 @@
           "hostExec": { "label": "Run any command on your hosts", "description": "Run any command, as you, on any host you have open and on this computer, and read its output. This is full shell access: it can read secrets, change configuration and permanently destroy data." },
           "audit": { "label": "Record audit events", "description": "Add entries to your audit log describing what it did. For a host in a team vault, these entries are also sent to that team's server." },
           "auditRead": { "label": "Read the activity log", "description": "Read this device's activity log, including which hosts were reached, which files were touched and what other plugins did. When a team is named, it also reads that team's server-side log — every member's activity." },
-          "mcpContribute": { "label": "Expose tools to external AI agents", "description": "Lets this plugin add its own commands to the Termignon MCP server, so any external AI agent you have connected can run them — using this plugin's own permissions." },
+          "mcpContribute": { "label": "Expose tools to external AI agents", "description": "Lets this plugin add its own commands to the Terma MCP server, so any external AI agent you have connected can run them — using this plugin's own permissions." },
           "vaultsRead": { "label": "See your vaults", "description": "See the names of your vaults, including team vaults, and how they are organized." },
           "vaultsWrite": { "label": "Create and delete vaults", "description": "Create, rename and delete your vaults. Deleting a vault can delete everything filed in it." },
           "foldersRead": { "label": "See your folders", "description": "See the folders you organize hosts, keys, port forwards and snippets into." },
@@ -1171,7 +1171,7 @@
           "settingsRead": { "label": "Read app settings", "description": "See every setting in this app and its current value." },
           "settingsWrite": { "label": "Change app settings", "description": "Change any setting in this app, including ones that turn off a safeguard." },
           "accountRead": { "label": "Read your subscription", "description": "See your plan, trial status, seats and billing state." },
-          "pluginsManage": { "label": "Manage plugins", "description": "Install, update, remove, enable and disable plugins, and add marketplace sources. An installed plugin runs code inside Termignon with the permissions it declares." },
+          "pluginsManage": { "label": "Manage plugins", "description": "Install, update, remove, enable and disable plugins, and add marketplace sources. An installed plugin runs code inside Terma with the permissions it declares." },
           "importExportRead": { "label": "Export your data", "description": "Export connections, identities, SSH keys, snippets and port-forwarding rules. Bundles containing passwords or private keys can only be exported encrypted." },
           "importExportWrite": { "label": "Import data", "description": "Import connections, identities, SSH keys, snippets and port-forwarding rules into a vault. Existing items are never overwritten." },
           "databaseRead": { "label": "See your open databases", "description": "List the database tabs you have open and read their schemas: tables, views and column types. Never reads table data." },
@@ -1194,7 +1194,7 @@
     "devices": {
       "fileAccess": {
         "title": "File access",
-        "enable": { "title": "Let my devices open files on this computer", "desc": "Your other Termignon devices can browse the folders below from SFTP. Off by default." },
+        "enable": { "title": "Let my devices open files on this computer", "desc": "Your other Terma devices can browse the folders below from SFTP. Off by default." },
         "folders": "Shared folders",
         "addFolder": "Add folder",
         "noFolders": "Add a folder to share it with your devices.",
@@ -1268,9 +1268,9 @@
     "hosts": {
       "sshLinks": {
         "title": "ssh:// links",
-        "toggle": "Open ssh:// links with Termignon",
-        "desc": "Links like ssh://user@host:22 open the quick-connect prompt, filled in; you still press Connect. Turning it off removes Termignon as the handler for your user account.",
-        "overridden": "Windows sends ssh:// links to another app you picked in Settings › Apps › Default apps. Reset that choice there to let Termignon open them.",
+        "toggle": "Open ssh:// links with Terma",
+        "desc": "Links like ssh://user@host:22 open the quick-connect prompt, filled in; you still press Connect. Turning it off removes Terma as the handler for your user account.",
+        "overridden": "Windows sends ssh:// links to another app you picked in Settings › Apps › Default apps. Reset that choice there to let Terma open them.",
         "unsupported": {
           "store": "The Microsoft Store version can't take ssh:// links: Windows keeps Store apps out of these settings. The installer from voltius.app can.",
           "platform": "Not available on macOS."
@@ -1341,14 +1341,14 @@
       },
       "persistentSessions": {
         "title": "Persistent sessions",
-        "desc": "Keep your shell and running processes alive across disconnects by wrapping the remote shell in tmux (falls back to screen). Requires tmux or screen on the host. Can be overridden per host, under Advanced in the connection's settings. If the host has no tmux, Termignon can install its own (no root needed) from the host's settings."
+        "desc": "Keep your shell and running processes alive across disconnects by wrapping the remote shell in tmux (falls back to screen). Requires tmux or screen on the host. Can be overridden per host, under Advanced in the connection's settings. If the host has no tmux, Terma can install its own (no root needed) from the host's settings."
       },
       "tmuxAutoUpdate": {
-        "title": "Update Termignon's tmux automatically",
-        "desc": "On hosts where Termignon installed tmux, install new versions when you connect. Running sessions keep their version until they end. Each download is checked against the checksum shipped with this Termignon release. Turn off to update only from the host's settings."
+        "title": "Update Terma's tmux automatically",
+        "desc": "On hosts where Terma installed tmux, install new versions when you connect. Running sessions keep their version until they end. Each download is checked against the checksum shipped with this Terma release. Turn off to update only from the host's settings."
       },
       "voltiusTmux": {
-        "title": "tmux installed by Termignon",
+        "title": "tmux installed by Terma",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "{{pin}} available",
         "stillUsed_one": "{{old}} still used by {{count}} session, removed when it ends",
@@ -1378,7 +1378,7 @@
       "sshConfig": {
         "switch": {
           "title": "Sync continuously from ~/.ssh/config",
-          "desc": "Hosts in your config are created and kept up to date in Termignon, on all your computers. Useful when a tool writes the config (gcloud, MDM…)."
+          "desc": "Hosts in your config are created and kept up to date in Terma, on all your computers. Useful when a tool writes the config (gcloud, MDM…)."
         },
         "vault": {
           "title": "Vault",
@@ -1394,8 +1394,8 @@
         },
         "off": {
           "title": "Turn off continuous sync?",
-          "message_one": "The managed host stays in Termignon and becomes a normal host: it no longer follows ~/.ssh/config, on any of your computers.",
-          "message_other": "The {{count}} managed hosts stay in Termignon and become normal hosts: they no longer follow ~/.ssh/config, on any of your computers.",
+          "message_one": "The managed host stays in Terma and becomes a normal host: it no longer follows ~/.ssh/config, on any of your computers.",
+          "message_other": "The {{count}} managed hosts stay in Terma and become normal hosts: they no longer follow ~/.ssh/config, on any of your computers.",
           "confirm": "Turn off"
         },
         "dialog": {
@@ -1513,7 +1513,7 @@
         "label": "Persistent sessions"
       },
       "tmuxAutoUpdate": {
-        "label": "Update Termignon's tmux automatically"
+        "label": "Update Terma's tmux automatically"
       },
       "detachedSessionTtl": {
         "label": "Close idle detached sessions"

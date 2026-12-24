@@ -291,7 +291,7 @@ export default function SplashScreen({ onReady }: Props) {
     >
       <div className="mb-10 text-center">
         <LogoBadge size={14} className="mb-4" bare />
-        <h1 className="text-xl font-bold tracking-wide text-(--t-text-bright)">Termignon</h1>
+        <h1 className="text-xl font-bold tracking-wide text-(--t-text-bright)">Terma</h1>
         <p className="text-xs mt-1 text-(--t-text-secondary)">{t("layout.splash.sshClient")}</p>
       </div>
 

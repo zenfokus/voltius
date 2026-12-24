@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "Bu cihazda bir yedek kopya saklanır",
       "vaultSetAsideToast": "Kasa kenara ayrıldı: {{file}}",
       "vaultUnreadableRetry": "Başka bir parola deneyin",
-      "chooseHowToUse": "Termignon'u nasıl kullanmak istediğinizi seçin",
+      "chooseHowToUse": "Terma'yı nasıl kullanmak istediğinizi seçin",
       "savedAccounts": "Kayıtlı hesaplar",
       "getStarted": "Başlayın",
       "getStartedSub": "Hesap gerekmez — ağınızdaki cihazları eşleyin",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "Geçiş anahtarınızı kullanın veya kurtarma kodlarınızdan birini girin.",
       "passkeyWaiting": "Tarayıcınızda devam edin, sonra buraya dönün.",
       "passkeyDoneTitle": "Tamam",
-      "passkeyDoneBody": "Termignon'a dönün. Bu sekmeyi kapatabilirsiniz."
+      "passkeyDoneBody": "Terma'ya dönün. Bu sekmeyi kapatabilirsiniz."
     },
     "mainPanel": {
       "noVaultSelectedTitle": "Seçili kasa yok",
@@ -132,7 +132,7 @@
         "errorTitle": "Ekip kasası yüklenemedi",
         "errorBody": "Bir sorun oluştu. Tekrar deneyin.",
         "updateRequiredTitle": "Güncelleme gerekli",
-        "updateRequiredBody": "Bu ekip kasası, bu Termignon sürümünün desteklemediği özellikler kullanıyor. Açmak için Termignon'u güncelleyin."
+        "updateRequiredBody": "Bu ekip kasası, bu Terma sürümünün desteklemediği özellikler kullanıyor. Açmak için Terma'yı güncelleyin."
       },
       "manageSubscription": "Aboneliği yönet →",
       "tryAgain": "Tekrar deneyin",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "Bağlantılar kullanılamıyor",
       "sshClient": "SSH istemcisi",
       "vaultUnreadable": "Kasa okunamıyor",
-      "keychainHint": "macOS anahtar zinciri parolanızı sorarsa Mac giriş parolanızı girip \"Her Zaman İzin Ver\"i seçin. macOS bunu her Termignon güncellemesinden sonra bir kez sorar."
+      "keychainHint": "macOS anahtar zinciri parolanızı sorarsa Mac giriş parolanızı girip \"Her Zaman İzin Ver\"i seçin. macOS bunu her Terma güncellemesinden sonra bir kez sorar."
     },
     "sync": {
       "title": "Eşitleme",
@@ -211,7 +211,7 @@
       "resume": "Eşitlemeyi sürdür",
       "encryptedBlob": "Şifreli veri · {{size}}",
       "local": {
-        "intro": "Termignon, cihazlarınızın doğrudan eşitlenebilmesi için bu ağdaki cihazlarınızı bulma izni isteyecek.",
+        "intro": "Terma, cihazlarınızın doğrudan eşitlenebilmesi için bu ağdaki cihazlarınızı bulma izni isteyecek.",
         "introContinue": "Devam",
         "title": "Yerel ağ",
         "pause": "Yerel eşitlemeyi duraklat",
@@ -222,9 +222,9 @@
           "syncing": "{{name}} ile eşitleniyor…",
           "none": "Yakında cihaz yok",
           "paused": "Yerel eşitleme duraklatıldı",
-          "blocked": "Termignon ağınıza erişemiyor. Sistem Ayarları › Gizlilik ve Güvenlik bölümünden Yerel Ağ erişimine izin verin.",
-          "blockedOther": "Termignon ağınıza erişemiyor. Güvenlik duvarınızın özel ağlarda Termignon'a izin verdiğini kontrol edin.",
-          "blockedNetwork": "Termignon yerel ağınıza erişemiyor. Wi-Fi'ye bağlı olduğunuzu kontrol edin."
+          "blocked": "Terma ağınıza erişemiyor. Sistem Ayarları › Gizlilik ve Güvenlik bölümünden Yerel Ağ erişimine izin verin.",
+          "blockedOther": "Terma ağınıza erişemiyor. Güvenlik duvarınızın özel ağlarda Terma'ya izin verdiğini kontrol edin.",
+          "blockedNetwork": "Terma yerel ağınıza erişemiyor. Wi-Fi'ye bağlı olduğunuzu kontrol edin."
         },
         "openSettings": "Ayarları aç",
         "route": {
@@ -243,10 +243,10 @@
           "seenOk": "Son görülme {{when}} · güncel",
           "paused": "Duraklatıldı",
           "keyChanged": "Bu cihaz doğrulanamıyor · Doğrulamak için yeniden eşleyin",
-          "moved": "Bir Termignon hesabına taşındı — eşitlemeye devam etmek için orada oturum açın"
+          "moved": "Bir Terma hesabına taşındı — eşitlemeye devam etmek için orada oturum açın"
         },
         "catchUp": "Değişiklikler, iki cihaz bir sonraki sefer çevrimiçi olup birbirine ulaşabildiğinde onlara ulaşır.",
-        "upsell": "Termignon Cloud, cihazlar aynı anda çevrimiçi olmasa bile onları eşitlenmiş tutar.",
+        "upsell": "Terma Cloud, cihazlar aynı anda çevrimiçi olmasa bile onları eşitlenmiş tutar.",
         "tooltip": "Yakındaki cihazlarla senkronize ediliyor",
         "toast": {
           "lan": "{{name}} yakında · Wi-Fi üzerinden senkronize ediliyor",
@@ -256,7 +256,7 @@
         "pair": {
           "title": "Cihaz eşle",
           "searching": "Diğer cihazınızda da Cihaz eşle ekranını açın. İkisini de aynı ağda tutun.",
-          "signedInHint": "Diğer cihaz bir Termignon hesabına giriş yapmış mı? O zaman burada aynı hesapla giriş yapın.",
+          "signedInHint": "Diğer cihaz bir Terma hesabına giriş yapmış mı? O zaman burada aynı hesapla giriş yapın.",
           "compare": "İki ekranda da bu kodun göründüğünü kontrol edin",
           "confirm": "Kodlar eşleşiyor",
           "cancel": "İptal",
@@ -427,14 +427,14 @@
       "addVault": "Kasa ekle"
     },
     "appLock": {
-      "title": "Termignon kilitli",
+      "title": "Terma kilitli",
       "subtitle": "Oturumlarınız çalışmaya devam ediyor.",
       "unlockWith": "{{method}} ile kilidi aç",
       "tryAgain": "Tekrar dene",
       "systemAuthFailed": "Kimlik doğrulama başarısız.",
       "wrongPassword": "Ana parola yanlış.",
       "keychainEmpty": "Kasa anahtarınız artık sistem anahtarlığında değil. Ana parolanızı girin.",
-      "promptReason": "Termignon'un kilidini aç",
+      "promptReason": "Terma'nın kilidini aç",
       "sealReason": "Kasa anahtarını bu cihazda tutmak için onaylayın",
       "bindingLost": "Cihaz girişiniz değişti. Ana parolanızı girin.",
       "tpmRequired": "Ekibiniz TPM destekli bir Windows Hello anahtarı gerektiriyor. Ana parolanızla kilidi açın."
@@ -453,7 +453,7 @@
     },
     "enroll": {
       "title": "{{team}} için oturum aç",
-      "subtitle": "{{team}} ekibine katılmak için Termignon hesabı oluşturun veya oturum açın.",
+      "subtitle": "{{team}} ekibine katılmak için Terma hesabı oluşturun veya oturum açın.",
       "orgServer": "Kuruluşunuzun sunucusu",
       "domainNote": "{{domains}} e-postanızı kullanın",
       "approvalNote": "Her isteği bir yönetici onaylar",
@@ -466,7 +466,7 @@
       "resolving": "Kayıt belirteci denetleniyor…",
       "confirm": {
         "title": "{{host}} üzerinde {{team}}",
-        "body": "Yalnızca bu bağlantıyı şirketiniz gönderdiyse devam edin. Termignon oturum açma bilgilerinizi {{host}} adresine gönderecek."
+        "body": "Yalnızca bu bağlantıyı şirketiniz gönderdiyse devam edin. Terma oturum açma bilgilerinizi {{host}} adresine gönderecek."
       },
       "error": {
         "title": "Bu kayıt belirteci kullanılamıyor",
@@ -480,7 +480,7 @@
       "outcome": {
         "member": {
           "title": "{{team}} ekibindesiniz",
-          "body": "Ekip kasaları, bir yöneticinin Termignon'u çevrimiçi olduğunda görünür."
+          "body": "Ekip kasaları, bir yöneticinin Terma'yı çevrimiçi olduğunda görünür."
         },
         "approval": {
           "title": "İstek gönderildi",

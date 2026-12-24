@@ -91,7 +91,7 @@
       "groupNotImported": "未匯入",
       "viaJump": "經由 {{hosts}}",
       "teamKeysWarning": "這些私鑰將會與 {{team}} 的所有成員共用。",
-      "newerBackup": "此備份由較新版本的 Terminion 建立。此版本無法辨識的內容將被略過。請更新 Terminion 以匯入全部內容。",
+      "newerBackup": "此備份由較新版本的 Terma 建立。此版本無法辨識的內容將被略過。請更新 Terma 以匯入全部內容。",
       "notice": {
         "pattern": "模式：已套用至相符的主機，不會單獨匯入",
         "match": "Match 區塊：不支援，已忽略",
@@ -110,7 +110,7 @@
     "userData": {
       "import": {
         "openFileLabel": "開啟檔案……",
-        "placeholder": "在此貼上 Terminion 設定 JSON，或拖放檔案……\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
+        "placeholder": "在此貼上 Terma 設定 JSON，或拖放檔案……\n\n{ \"type\": \"voltius-user-data\", \"version\": 2, \"sections\": { ... } }",
         "foundSections_other": "找到 {{count}} 個設定區段",
         "applying": "套用中……",
         "applyButton_other": "套用 {{count}} 個區段",
@@ -143,7 +143,7 @@
     "importers": {
       "voltius": {
         "sub": "JSON",
-        "placeholder": "在此貼上 Terminion JSON，或拖放 .json 檔案……\n\n{ \"version\": 1, \"connections\": [...] }"
+        "placeholder": "在此貼上 Terma JSON，或拖放 .json 檔案……\n\n{ \"version\": 1, \"connections\": [...] }"
       },
       "csv": {
         "sub": "試算表",
@@ -200,7 +200,7 @@
     },
     "passwordManagers": {
       "chip": "密碼管理工具",
-      "hint": "Terminion 會透過該密碼管理工具本身的 CLI 讀取一次項目，並在您的保險庫中保留一份副本，不會維持持續連線。",
+      "hint": "Terma 會透過該密碼管理工具本身的 CLI 讀取一次項目，並在您的保險庫中保留一份副本，不會維持持續連線。",
       "loading": "正在讀取項目……",
       "missing": "尚未安裝 {{cli}}，或未加入 PATH 環境變數。",
       "signedOut": "請先在終端機中登入一次，然後再試一次：",
@@ -213,9 +213,9 @@
       "noEntries": "沒有符合條件的項目。",
       "alreadyImported": "已匯入",
       "importSelected": "匯入已選項目（{{count}}）",
-      "imported": "已匯入 {{count}} 個物件。Terminion 會在 {{manager}} 有後續變更時通知您。",
+      "imported": "已匯入 {{count}} 個物件。Terma 會在 {{manager}} 有後續變更時通知您。",
       "pickManager": "選擇密碼管理工具以讀取其項目。",
-      "totpSkipped": "已略過 {{count}} 個 TOTP 金鑰。Terminion 僅支援 Base32 金鑰或 otpauth://totp 連結。",
+      "totpSkipped": "已略過 {{count}} 個 TOTP 金鑰。Terma 僅支援 Base32 金鑰或 otpauth://totp 連結。",
       "desktopOnly": "從密碼管理工具匯入需要使用桌面版應用程式：此功能會透過管理工具的 CLI（op、bw 或 pass-cli）讀取項目，手機端無法使用。",
       "lockedPass": "Proton Pass 已鎖定或無法連線。請在終端機中執行 pass-cli session unlock（或 pass-cli info），然後再試一次。"
     }

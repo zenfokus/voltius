@@ -206,7 +206,7 @@ impl Store {
 impl CredentialStoreApi for Store {
     fn vendor(&self) -> String {
         format!(
-            "Voltius single-item bundle over {}",
+            "Terma single-item bundle over {}",
             self.shared.inner.vendor()
         )
     }

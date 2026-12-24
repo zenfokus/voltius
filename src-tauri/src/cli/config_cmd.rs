@@ -97,7 +97,7 @@ fn get(key: &str, machine: Option<&Path>, dir: &Path, out: &mut Output) -> Resul
         return Err(plain(IssueKind::UnknownKey, unknown_key_message(key)));
     }
     let row = effective_row(&machine_doc(machine), dir, key)
-        .ok_or_else(|| CliError::io("Terminion has not run yet for this user"))?;
+        .ok_or_else(|| CliError::io("Terma has not run yet for this user"))?;
     print_row(key, &row, out);
     Ok(())
 }

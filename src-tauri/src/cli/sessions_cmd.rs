@@ -9,7 +9,7 @@ use serde_json::{json, Value};
 const LOCAL_ACCOUNT: &str = "This is a local account; it has no server sign-ins.";
 const UNSUPPORTED: &str = "Your server doesn't support managing signed-in devices yet.";
 const ENDED: &str =
-    "This device is signed out. Sign in again from the Terminion app; its data here was kept.";
+    "This device is signed out. Sign in again from the Terma app; its data here was kept.";
 const OTHERS_DONE: &str = "Signed out every other device.";
 const GONE: &str = "That device is already signed out.";
 const ALL_QUESTION: &str =

@@ -36,7 +36,7 @@ pub struct RestorePreview {
     pub manages_transactions: Option<u32>,
     pub uses_database: Option<u32>,
     pub drops: u32,
-    /// From a Voltius dump's header.
+    /// From a Terma dump's header.
     pub dump_engine: Option<Engine>,
     pub dump_database: Option<String>,
     pub encoding: String,

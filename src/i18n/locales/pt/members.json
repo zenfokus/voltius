@@ -112,7 +112,7 @@
     "convert": {
       "title": "Compartilhar \"{{vault}}\" com outras pessoas?",
       "body": "Isto transforma seu cofre privado em um cofre de equipe. Tudo já nele move-se para lá, então as pessoas que você adicionar veem também.",
-      "offlineWarning": "Abre apenas enquanto o Terminion puder alcançar o servidor de sincronização — sem acesso off-line.",
+      "offlineWarning": "Abre apenas enquanto o Terma puder alcançar o servidor de sincronização — sem acesso off-line.",
       "keyCustody": "Todos que você adiciona recebem uma cópia de sua chave. Removê-los depois não tira de volta.",
       "change": "Você pode torná-lo privado novamente depois — isto remove o acesso de todos, mas não as cópias que já têm.",
       "cancel": "Cancelar",
@@ -251,7 +251,7 @@
       "copyInviteLink": "Copiar link de convite",
       "revoke": "Revogar convite",
       "remove": "Remover do cofre",
-      "inviteLinkCopied": "Link de convite copiado — ele abre o convite deles no Terminion."
+      "inviteLinkCopied": "Link de convite copiado — ele abre o convite deles no Terma."
     },
     "cta": {
       "signInTitle": "Entre para usar recursos de equipe",
@@ -330,7 +330,7 @@
     },
     "enrollment": {
       "title": "Inscrição de dispositivos",
-      "explainer": "Um token único para toda a empresa, para implantar o Terminion com Ansible ou MDM. Quem o usar pede para entrar em {{team}}.",
+      "explainer": "Um token único para toda a empresa, para implantar o Terma com Ansible ou MDM. Quem o usar pede para entrar em {{team}}.",
       "domainsLabel": "Domínios de e-mail permitidos",
       "domainPlaceholder": "Adicionar um domínio",
       "removeDomain": "Remover {{domain}}",
@@ -397,7 +397,7 @@
         "forbidden": "Não tem permissão para gerir a inscrição de dispositivos."
       },
       "copyLink": "Copiar link",
-      "copyLinkTitle": "Copiar um link que abre o Terminion nesta inscrição"
+      "copyLinkTitle": "Copiar um link que abre o Terma nesta inscrição"
     },
     "offboarding": {
       "removeTitle_one": "Remover {{names}} desta equipe?",
@@ -432,7 +432,7 @@
       "maxLabel": "Bloquear após no máximo",
       "forceVault": "Exigir Bloqueio de cofre",
       "forceVaultDesc": "Membros não podem escolher Bloquear tela, então o bloqueio sempre remove a chave do cofre da memória.",
-      "immediateVaultWarning": "Com Imediatamente e Bloqueio de cofre, as sessões abertas dos membros fecham sempre que eles saem do Terminion, mesmo que brevemente.",
+      "immediateVaultWarning": "Com Imediatamente e Bloqueio de cofre, as sessões abertas dos membros fecham sempre que eles saem do Terma, mesmo que brevemente.",
       "appliesToAll": "Aplica-se a todos os membros, você incluído.",
       "requireTpm": "Exigir o TPM para o Windows Hello",
       "requireTpmDesc": "Os membros no Windows só podem desbloquear o cofre com o Windows Hello se a chave do Windows Hello estiver no TPM do dispositivo. Outras plataformas não são afetadas.",
@@ -523,7 +523,7 @@
     },
     "devicePolicy": {
       "title": "Política de dispositivos",
-      "empty": "Bloqueie configurações no Terminion de cada membro. Usa o mesmo formato do policy.json.",
+      "empty": "Bloqueie configurações no Terma de cada membro. Usa o mesmo formato do policy.json.",
       "locked_one": "{{count}} bloqueada",
       "locked_many": "{{count}} bloqueadas",
       "locked_other": "{{count}} bloqueadas",
@@ -540,7 +540,7 @@
       "export": "Exportar",
       "clear": "Limpar",
       "lapsed": "Importar uma política requer o plano Business.",
-      "olderVersions": "Versões mais antigas do Terminion só aplicam as configurações de bloqueio do app.",
+      "olderVersions": "Versões mais antigas do Terma só aplicam as configurações de bloqueio do app.",
       "loadFailed": "Não foi possível carregar a política de dispositivos.",
       "rangeMin": "mín. {{value}}",
       "rangeMax": "máx. {{value}}",
@@ -550,12 +550,12 @@
       "fixErrors_many": "Corrija {{count}} erros no arquivo e importe-o novamente. Avisos não impedem o salvamento.",
       "fixErrors_other": "Corrija {{count}} erros no arquivo e importe-o novamente. Avisos não impedem o salvamento.",
       "warningsOnly": "Avisos não impedem o salvamento.",
-      "replaces": "Salvar substitui a política da equipe no Terminion de cada membro.",
+      "replaces": "Salvar substitui a política da equipe no Terma de cada membro.",
       "save": "Salvar política",
       "saving": "Salvando política da equipe…",
       "saved": "Política da equipe salva",
       "clearTitle": "Limpar a política da equipe?",
-      "clearMessage": "O Terminion de cada membro volta às próprias configurações. Isso também remove os limites de bloqueio do app acima.",
+      "clearMessage": "O Terma de cada membro volta às próprias configurações. Isso também remove os limites de bloqueio do app acima.",
       "clearConfirm": "Limpar política",
       "clearing": "Limpando política da equipe…",
       "cleared": "Política da equipe limpa",
@@ -565,9 +565,9 @@
         "unknownKey": "é desconhecido para esta versão; versões mais novas podem usá-lo",
         "type": "tem um valor que esta configuração não aceita",
         "range": "tem um intervalo que esta configuração não aceita",
-        "newerVersion": "Este arquivo precisa de uma versão mais nova do Terminion",
+        "newerVersion": "Este arquivo precisa de uma versão mais nova do Terma",
         "file": "Este arquivo não é um policy.json válido",
-        "plainTimeout": "só se aplica em versões mais novas do Terminion. As antigas precisam de um máximo: {{example}}"
+        "plainTimeout": "só se aplica em versões mais novas do Terma. As antigas precisam de um máximo: {{example}}"
       }
     },
     "joinRequests": {

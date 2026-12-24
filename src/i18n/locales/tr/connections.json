@@ -83,7 +83,7 @@
         "none": "tmux de screen de yok: oturumlar bağlantı kesilince sona erer.",
         "installing": "tmux {{version}} ~/.voltius/bin içine kuruluyor… {{step}}",
         "installingBare": "tmux ~/.voltius/bin içine kuruluyor… {{step}}",
-        "voltius": "tmux {{version}} · ~/.voltius/bin içindeki Terminion kopyası. Yeni oturumlar için geçerlidir.",
+        "voltius": "tmux {{version}} · ~/.voltius/bin içindeki Terma kopyası. Yeni oturumlar için geçerlidir.",
         "system": "tmux {{version}} ana makinede kurulu. Tam destek.",
         "unsupported": "Bu ana makine desteklenmiyor (yalnızca Linux x86_64 veya arm64).",
         "connectFirst": "Önce bu ana makineye bağlanın",
@@ -91,7 +91,7 @@
         "installPin": "tmux {{version}} kur",
         "remove": "Kaldır",
         "removeTitle": "tmux kaldırılsın mı?",
-        "removeMessage": "Terminion'un tmux'u bu ana makineden kaldırılsın mı? Bu hesapla oturum açan herkes yeni oturumlar için onu kaybeder. Çalışan oturumlar devam eder."
+        "removeMessage": "Terma'nın tmux'u bu ana makineden kaldırılsın mı? Bu hesapla oturum açan herkes yeni oturumlar için onu kaybeder. Çalışan oturumlar devam eder."
       },
       "inheritPersist": "Devral ({{state}})",
       "inheritShellIntegration": "Devral ({{state}})",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "Yalnızca Uzak Masaüstü Ağ Geçidi üzerinden erişilebilen bir bilgisayar için, örneğin gateway.corp.example.com (:port eklemezseniz port 443). Doğrudan bağlanmak için boş bırakın.",
       "rdpGatewaySignIn": "Ağ geçidi oturum açma",
       "rdpGatewaySameAsHost": "Bu sunucuyla aynı",
-      "rdpGatewayRouteOff": "Atlama sunucuları, proxy ve port knocking uygulanmaz: Terminion RD Ağ Geçidi'ne doğrudan bağlanır.",
+      "rdpGatewayRouteOff": "Atlama sunucuları, proxy ve port knocking uygulanmaz: Terma RD Ağ Geçidi'ne doğrudan bağlanır.",
       "anonymousLogin": "Anonim oturum açma",
       "keychainIdentity": "Anahtar zinciri kimliği",
       "passphrase": "Parola ifadesi",
@@ -269,7 +269,7 @@
       "enable": "Bağlanmadan önce vuruş yap",
       "hint": "Her SSH, SFTP ve port yönlendirme bağlantısından önce bu cihazdan, bu sunucunun proxy'si üzerinden gönderilir.",
       "unavailableViaCommand": "Bu sunucu bir proxy komutu üzerinden bağlanırken kullanılamaz.",
-      "viaBastion": "Bu sunucu {{name}} üzerinden bağlanır, bu yüzden Terminion {{name}} sunucusuna onun kendi vuruş ayarlarıyla vuruş yapar.",
+      "viaBastion": "Bu sunucu {{name}} üzerinden bağlanır, bu yüzden Terma {{name}} sunucusuna onun kendi vuruş ayarlarıyla vuruş yapar.",
       "sequence": "Dizi",
       "reorderHint": "Sıralamak için basılı tutup sürükleyin · Bu sırayla gönderilir",
       "port": "Port",
@@ -288,7 +288,7 @@
         "udp-system": "Sistem proxy'si kullanılıyorsa UDP vuruşları başarısız olur.",
         "proxy-command": "Port vuruşları bir proxy komutu üzerinden gönderilemez. Port vuruşunu kapatın veya bu sunucu için başka bir proxy seçin."
       },
-      "serverTooOld": "Bu Terminion sunucusu, ekip kasasındaki sunucuların port vuruşu dizilerini saklamak için çok eski. Burada port vuruşunu kullanmak için yöneticisinden Terminion sunucusunu güncellemesini isteyin.",
+      "serverTooOld": "Bu Terma sunucusu, ekip kasasındaki sunucuların port vuruşu dizilerini saklamak için çok eski. Burada port vuruşunu kullanmak için yöneticisinden Terma sunucusunu güncellemesini isteyin.",
       "sequenceUnavailable": "Bu sunucunun vuruş dizisi bu cihazda kullanılamıyor.",
       "sequenceInvalid": "Bu sunucunun vuruş dizisi geçersiz. Sunucunun Port vuruşu ayarlarından düzeltin."
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "NetBird ile oturum aç",
-      "hint": "JWT isteyen NetBird eşleri için. NetBird yöneticinizden aldığınız ayarları kullanın. Terminion kimlik sağlayıcınızın cihaz oturum açma sayfasını açar ve belirteci yalnızca SSH ana bilgisayar anahtarı parmak iziyle eşleşen bir eşe gönderir.",
+      "hint": "JWT isteyen NetBird eşleri için. NetBird yöneticinizden aldığınız ayarları kullanın. Terma kimlik sağlayıcınızın cihaz oturum açma sayfasını açar ve belirteci yalnızca SSH ana bilgisayar anahtarı parmak iziyle eşleşen bir eşe gönderir.",
       "issuer": "OIDC sağlayıcısı (HTTPS)",
       "clientId": "Genel istemci kimliği",
       "fingerprint": "Eşin SSH ana bilgisayar anahtarı (SHA256)",
@@ -328,9 +328,9 @@
       "invalid": "Bu bir TOTP gizli anahtarı değil: Base32 anahtarı veya otpauth:// bağlantısını kullanın.",
       "currentCode": "Geçerli kod:",
       "autofill": "Kodları otomatik doldur",
-      "autofillHint": "Terminion sunucunun doğrulama kodu sorusunu kendisi yanıtlar. Kasanız o zaman iki faktörü de tutar.",
+      "autofillHint": "Terma sunucunun doğrulama kodu sorusunu kendisi yanıtlar. Kasanız o zaman iki faktörü de tutar.",
       "autofillNeedsSecret": "Açmak için yukarıya geçerli bir TOTP gizli anahtarı girin.",
-      "teamDisabled": "TOTP gizli anahtarları kişisel kasalarda kalır. Sunucu sorduğunda Terminion kodu size sorar."
+      "teamDisabled": "TOTP gizli anahtarları kişisel kasalarda kalır. Sunucu sorduğunda Terma kodu size sorar."
     },
     "sudo": {
       "password": "Sudo parolası",
@@ -338,7 +338,7 @@
       "hint": "Yalnızca sadece <code>{{variable}}</code> içeren bir snippet çalıştırdığınızda terminale yazılır.",
       "teamDisabled": "Sudo parolaları kişisel kasalarda kalır. Ekip ana bilgisayarında parolayı kendiniz yazın.",
       "useLogin": "Sudo için giriş parolasını kullan",
-      "useLoginHint": "Terminion'un oturum açtığı parolayı gönderir."
+      "useLoginHint": "Terma'nın oturum açtığı parolayı gönderir."
     }
   }
 }

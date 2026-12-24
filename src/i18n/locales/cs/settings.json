@@ -342,13 +342,13 @@
           "desc": "Otevře trezor při spuštění bez ptaní. Dokud je volba zapnutá, heslo je uložené v systémové klíčence tohoto zařízení, kde ho v Linuxu a Windows mohou přečíst jiné programy spuštěné pod vaším účtem. Vypněte ji, chcete-li heslo zadávat při každém spuštění.",
           "enableTitle": "Zapamatovat hlavní heslo",
           "enableBody": "Zadejte hlavní heslo, aby se uložilo do systémové klíčenky tohoto zařízení.",
-          "systemAuthNeedsIt": "Vyžaduje volbu „Pamatovat si hlavní heslo“ na tomto zařízení. Bez ní se Terminion ptá na hlavní heslo při spuštění a po zamčení trezoru; systémovým ověřením se odemyká jen zamykací obrazovka.",
+          "systemAuthNeedsIt": "Vyžaduje volbu „Pamatovat si hlavní heslo“ na tomto zařízení. Bez ní se Terma ptá na hlavní heslo při spuštění a po zamčení trezoru; systémovým ověřením se odemyká jen zamykací obrazovka.",
           "removeFailed": "Uložené hlavní heslo se nepodařilo odebrat ze systémové klíčenky.",
           "storeFailed": "Hlavní heslo se nepodařilo uložit do systémové klíčenky."
         },
         "title": "Zabezpečení relace",
         "autoLockLabel": "Automaticky zamknout po nečinnosti",
-        "autoLockDesc": "Zamkne Terminion po zvolené době nečinnosti nebo ihned při opuštění aplikace.",
+        "autoLockDesc": "Zamkne Terma po zvolené době nečinnosti nebo ihned při opuštění aplikace.",
         "timeout": {
           "never": "Nikdy",
           "5min": "5 minut",
@@ -363,18 +363,18 @@
           "immediately": "Okamžitě"
         },
         "needsSystemAuth": "Pro zamykání účtu bez hlavního hesla zapněte systémové ověření.",
-        "immediateVaultWarning": "Při volbě Zamknout trezor se otevřené relace zavřou, i když Terminion opustíte jen na chvíli. Volba Zamknout obrazovku je nechá dál běžet.",
+        "immediateVaultWarning": "Při volbě Zamknout trezor se otevřené relace zavřou, i když Terma opustíte jen na chvíli. Volba Zamknout obrazovku je nechá dál běžet.",
         "policy": {
           "timeout": "Určuje {{teams}}: nejvýše {{duration}}.",
-          "timeoutImmediately": "Určuje {{teams}}: zamknout ihned po opuštění Terminion.",
+          "timeoutImmediately": "Určuje {{teams}}: zamknout ihned po opuštění Terma.",
           "vault": "Určuje {{teams}}: je vyžadováno „Zamknout trezor“."
         },
         "lockAction": {
           "label": "Při zamknutí",
           "vault": "Zamknout trezor (zavřít relace)",
           "screen": "Zamknout obrazovku (relace běží dál)",
-          "vaultDesc": "Odstraní klíč trezoru z paměti, zavře otevřené relace a znovu načte Terminion.",
-          "screenDesc": "Zakryje rozhraní Terminionu. Relace, přesměrování portů a přenosy souborů dál běží."
+          "vaultDesc": "Odstraní klíč trezoru z paměti, zavře otevřené relace a znovu načte Terma.",
+          "screenDesc": "Zakryje rozhraní aplikace Terma. Relace, přesměrování portů a přenosy souborů dál běží."
         },
         "systemAuth": {
           "toggle": "Odemykat systémovým ověřením",
@@ -389,7 +389,7 @@
           "keyProtection": {
             "hardware": "Vázáno na TPM tohoto zařízení.",
             "software": "Vázáno na Windows Hello. Toto zařízení nemá použitelný TPM, takže Windows uchovává klíč softwarově.",
-            "unknown": "Vázáno na Windows Hello. Terminion nemohl ověřit, zda klíč drží TPM."
+            "unknown": "Vázáno na Windows Hello. Terma nemohl ověřit, zda klíč drží TPM."
           },
           "bindNow": "Svázat nyní",
           "tpmRequired": "Váš tým vyžaduje klíč Windows Hello uložený v TPM; klíč tohoto zařízení je uložen softwarově.",
@@ -398,7 +398,7 @@
           "enableTitle": "Svázat klíč trezoru s tímto zařízením",
           "enableBody": "Zadejte hlavní heslo. Budete ho potřebovat, pokud se přihlášení k zařízení změní.",
           "disableTitle": "Vypnout systémové ověření",
-          "disableBody": "Zadejte hlavní heslo, aby se Terminion při spuštění dál odemykal bez výzvy.",
+          "disableBody": "Zadejte hlavní heslo, aby se Terma při spuštění dál odemykal bez výzvy.",
           "method": {
             "windows": "Windows Hello",
             "macos": "Touch ID nebo heslo k Macu",
@@ -464,7 +464,7 @@
         "errorSamePassword": "Nové heslo se musí lišit od aktuálního",
         "successMsg": "Heslo bylo úspěšně změněno.",
         "successNote": "Zůstáváte přihlášeni. Položky trezoru se nezměnily.",
-        "deviceUnlockDropped": "{{method}} už na tomto zařízení Terminion neodemkne: nové heslo se nepodařilo uložit. Jednou odemkněte hlavním heslem a znovu se zapne.",
+        "deviceUnlockDropped": "{{method}} už na tomto zařízení Terma neodemkne: nové heslo se nepodařilo uložit. Jednou odemkněte hlavním heslem a znovu se zapne.",
         "done": "Hotovo",
         "changing": "Změna…",
         "changeBtn": "Změnit heslo"
@@ -513,7 +513,7 @@
         "subOff": "Při přihlášení na novém zařízení vyžadovat kód nebo přístupový klíč",
         "subOn": "Zapnuto. Přihlášení na novém zařízení vyžaduje druhý krok",
         "intro": "Po hlavním hesle bude přihlášení na novém zařízení vyžadovat druhý krok. Vyberte jeden způsob, druhý můžete přidat později.",
-        "introDevices": "Zapnutím odhlásíte svá ostatní zařízení. K opětovnému přihlášení potřebují aktuální verzi Terminionu.",
+        "introDevices": "Zapnutím odhlásíte svá ostatní zařízení. K opětovnému přihlášení potřebují aktuální verzi aplikace Terma.",
         "continue": "Pokračovat",
         "scan": "Naskenujte kód ověřovací aplikací, nebo do ní opište klíč níže.",
         "qrLabel": "QR kód pro ověřovací aplikaci",
@@ -541,7 +541,7 @@
         "passkey": "Přístupový klíč",
         "passkeys": "Přístupové klíče",
         "passkeySub": "Otisk prstu, obličej nebo bezpečnostní klíč přes prohlížeč",
-        "passkeyIntro": "Terminion otevře prohlížeč, kde přístupový klíč vytvoříte, a pak vás vrátí sem.",
+        "passkeyIntro": "Terma otevře prohlížeč, kde přístupový klíč vytvoříte, a pak vás vrátí sem.",
         "passkeyName": "Název, například Notebook",
         "passkeyCreate": "Pokračovat v prohlížeči",
         "passkeyAdd": "Přidat přístupový klíč",
@@ -561,7 +561,7 @@
       },
       "lockVault": {
         "label": "Zamknout nyní",
-        "sub": "Zamkne Terminion způsobem zvoleným výše"
+        "sub": "Zamkne Terma způsobem zvoleným výše"
       },
       "signOut": {
         "label": "Odhlásit se z cloudového účtu",
@@ -634,7 +634,7 @@
           "mdm": "Spravovaná konfigurace (MDM)",
           "auditLogs": "Místní auditní logy",
           "cloudSync": "Synchronizace s cloudem, i když vaše zařízení nikdy nejsou online současně",
-          "cloudBackup": "Šifrovaná záloha ve Terminion Cloud",
+          "cloudBackup": "Šifrovaná záloha ve Terma Cloud",
           "crossDeviceSessions": "Relace napříč zařízeními",
           "unlimitedVaults": "Neomezeně soukromých trezorů",
           "terminalSharing_one": "Sdílení terminálu: 1 relace, 1 host",
@@ -677,7 +677,7 @@
       "intro": "Máte s Introitem potíže? Vytvořte hlášení a pošlete ho vývojáři — pomůže to dohledat chyby, které se těžko reprodukují.",
       "troubleshootingTitle": "Řešení potíží",
       "verboseLabel": "Podrobné logování (tato relace)",
-      "verboseSub": "Zaznamenává více podrobností pro diagnostiku potíží. Po restartu Terminionu se obnoví běžná úroveň logování.",
+      "verboseSub": "Zaznamenává více podrobností pro diagnostiku potíží. Po restartu aplikace Terma se obnoví běžná úroveň logování.",
       "verboseHint": "Podrobné logování je zapnuté. Pro zachycení problému:\n1. Nyní problém zopakujte\n2. Vraťte se a vytvořte hlášení chyby",
       "reportTitle": "Hlášení chyby",
       "createButton": "Vytvořit hlášení chyby",
@@ -685,7 +685,7 @@
       "createdButton": "Hlášení uloženo",
       "reportSub": "Obsahuje logy aplikace a informace o systému. Nikdy neobsahuje vaše hesla, klíče ani obsah terminálu.",
       "whatsIncluded": "Co obsahuje?",
-      "includedBody": "Obsahuje:\n• Logy aplikace (co Terminion dělal, s odstraněnými citlivými hodnotami)\n• Verzi aplikace, operační systém a aktivní pluginy\nNEOBSAHUJE:\n• Hesla, obsah trezoru ani soukromé klíče\n• Výstup terminálu ani nic, co jste napsali\nHlášení se uloží do vašeho počítače. Nic se neodesílá automaticky — sami se rozhodnete, kde ho sdílet.",
+      "includedBody": "Obsahuje:\n• Logy aplikace (co Terma dělal, s odstraněnými citlivými hodnotami)\n• Verzi aplikace, operační systém a aktivní pluginy\nNEOBSAHUJE:\n• Hesla, obsah trezoru ani soukromé klíče\n• Výstup terminálu ani nic, co jste napsali\nHlášení se uloží do vašeho počítače. Nic se neodesílá automaticky — sami se rozhodnete, kde ho sdílet.",
       "toastSaved": "Hlášení uloženo — {{name}}",
       "toastError": "Hlášení se nepodařilo vytvořit: {{reason}}",
       "toastGenericError": "Něco se pokazilo."
@@ -693,8 +693,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "Jen na počítači: klienti MCP se k Terminionu připojují přes místní soket na vašem počítači.",
-        "sub": "Umožní lokálním MCP klientům (například Claude Code) přes soukromý socket spouštět příkazy, číst, zapisovat a mazat soubory na všech hostech ve vašem trezoru i na tomto počítači, vytvářet, měnit nebo mazat uložená připojení, klíče a identity, spouštět vaše uložené úryvky na těchto hostech, schvalovat klíče SSH hostů, číst příkazy, které jste napsali, zobrazovat, rušit nebo opakovat vaše přenosy souborů, zjišťovat, které z uložených hostů jsou dostupné, přeskupovat karty terminálu a rozdělené panely, spravovat členství a pozvánky vašeho týmu, sdílet terminálové relace s týmem nebo předávat jejich ovládání, číst a měnit všechna nastavení této aplikace a číst vaše předplatné. Schválení probíhá v daném klientovi, ne ve Terminion. Ve výchozím stavu vypnuto. Může také instalovat, aktualizovat a odebírat pluginy a exportovat či importovat vaše uložené objekty.",
+        "desktopOnly": "Jen na počítači: klienti MCP se k aplikaci Terma připojují přes místní soket na vašem počítači.",
+        "sub": "Umožní lokálním MCP klientům (například Claude Code) přes soukromý socket spouštět příkazy, číst, zapisovat a mazat soubory na všech hostech ve vašem trezoru i na tomto počítači, vytvářet, měnit nebo mazat uložená připojení, klíče a identity, spouštět vaše uložené úryvky na těchto hostech, schvalovat klíče SSH hostů, číst příkazy, které jste napsali, zobrazovat, rušit nebo opakovat vaše přenosy souborů, zjišťovat, které z uložených hostů jsou dostupné, přeskupovat karty terminálu a rozdělené panely, spravovat členství a pozvánky vašeho týmu, sdílet terminálové relace s týmem nebo předávat jejich ovládání, číst a měnit všechna nastavení této aplikace a číst vaše předplatné. Schválení probíhá v daném klientovi, ne ve Terma. Ve výchozím stavu vypnuto. Může také instalovat, aktualizovat a odebírat pluginy a exportovat či importovat vaše uložené objekty.",
         "running": "Běží",
         "quickSetup": {
           "title": "Rychlé nastavení",
@@ -714,7 +714,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "Spusťte jednou pro registraci Terminion v Claude Code. Aby se klient mohl připojit, musí být server výše zapnutý.",
+            "claudeCode": "Spusťte jednou pro registraci Terma v Claude Code. Aby se klient mohl připojit, musí být server výše zapnutý.",
             "mcpServers": "Přidejte tento blok do claude_desktop_config.json (Claude Desktop) nebo .cursor/mcp.json (Cursor, Cline, Windsurf). Aby se klient mohl připojit, musí být server výše zapnutý.",
             "vscode": "Přidejte tento blok do .vscode/mcp.json. VS Code používá \"servers\", ne \"mcpServers\" — vložený blok ve stylu Cursoru se tiše nenačte.",
             "opencode": "Přidejte tento blok do opencode.json (projekt) nebo ~/.config/opencode/opencode.json (globálně)."
@@ -758,8 +758,8 @@
           "apply": "Použít",
           "later": "Později",
           "applyFailed": "Nepodařilo se převzít položky: {{count}}. Zůstávají v seznamu.",
-          "removed": "Odstraněno z {{manager}}. Zrušit propojení? Kopie ve Terminionu zůstane.",
-          "conflict": "Změněno i ve Terminionu",
+          "removed": "Odstraněno z {{manager}}. Zrušit propojení? Kopie v aplikaci Terma zůstane.",
+          "conflict": "Změněno i v aplikaci Terma",
           "fields": {
             "username": "Uživatelské jméno",
             "password": "Heslo",
@@ -778,7 +778,7 @@
         "pluginInstallReview": "Vypne obrazovku se souhlasem před instalací pluginu. Plugin žádající o citlivé oprávnění ji stále zobrazí.",
         "sessionTimeout": "Vypne automatické zamykání nebo prodlouží dobu do zamknutí.",
         "lockAction": "Přepne na zamykání obrazovky, při kterém klíč trezoru zůstává v paměti.",
-        "systemAuthUnlock": "Umožní odemknout Terminion ověřením používaným při přihlášení k zařízení. Klíč trezoru během zamknutí zůstává v systémové klíčence."
+        "systemAuthUnlock": "Umožní odemknout Terma ověřením používaným při přihlášení k zařízení. Klíč trezoru během zamknutí zůstává v systémové klíčence."
       }
     },
     "about": {
@@ -798,7 +798,7 @@
       },
       "autoDownload": {
         "title": "Automaticky stahovat aktualizace",
-        "desc": "Stahovat nové verze na pozadí. Terminion kontroluje aktualizace i při vypnutí této volby."
+        "desc": "Stahovat nové verze na pozadí. Terma kontroluje aktualizace i při vypnutí této volby."
       },
       "whatsNew": {
         "title": "Po aktualizaci zobrazit novinky",
@@ -815,7 +815,7 @@
       "reportBug": "Nahlásit chybu"
     },
     "sync": {
-      "voltiusCloud": "Terminion Cloud",
+      "voltiusCloud": "Terma Cloud",
       "local": {
         "pairSub": "Synchronizujte s dalším zařízením ve vaší síti bez účtu.",
         "title": "Místní synchronizace",
@@ -844,7 +844,7 @@
       },
       "notConnected": {
         "title": "Nepřihlášeno",
-        "sub": "Terminion Cloud udržuje vaše zařízení synchronizovaná, i když nejsou online současně, a uchovává šifrovanou zálohu. S bezplatným účtem se vaše zařízení spárují automaticky.",
+        "sub": "Terma Cloud udržuje vaše zařízení synchronizovaná, i když nejsou online současně, a uchovává šifrovanou zálohu. S bezplatným účtem se vaše zařízení spárují automaticky.",
         "signIn": "Přihlásit se"
       },
       "providersTitle": "Pluginy synchronizace",
@@ -940,9 +940,9 @@
           "unreadable": "Kopie je poškozená a nelze ji přečíst"
         },
         "hint": {
-          "unavailable": "Obvykle dočasné. Terminion to zkusí znovu při další synchronizaci.",
-          "undecryptable": "To zařízení možná stále používá starší klíč trezoru. Otevřete na něm Terminion, aby nahrálo novou kopii, nebo ho zde odeberte, pokud ho už nepoužíváte.",
-          "unreadable": "Otevřete na tom zařízení Terminion, aby nahrálo novou kopii, nebo ho zde odeberte, pokud ho už nepoužíváte."
+          "unavailable": "Obvykle dočasné. Terma to zkusí znovu při další synchronizaci.",
+          "undecryptable": "To zařízení možná stále používá starší klíč trezoru. Otevřete na něm Terma, aby nahrálo novou kopii, nebo ho zde odeberte, pokud ho už nepoužíváte.",
+          "unreadable": "Otevřete na tom zařízení Terma, aby nahrálo novou kopii, nebo ho zde odeberte, pokud ho už nepoužíváte."
         },
         "changed": "Změněno {{time}}",
         "lastSynced": "Přečteno {{time}}",
@@ -1132,11 +1132,11 @@
       },
       "deepLinkInstall": {
         "title": "Nainstalovat tento plugin?",
-        "body": "Tento odkaz instaluje plugin. Plugin spouští kód uvnitř Terminionu s oprávněními uvedenými níže.",
+        "body": "Tento odkaz instaluje plugin. Plugin spouští kód uvnitř aplikace Terma s oprávněními uvedenými níže.",
         "summary": "{{name}} {{version}} od {{author}}",
         "source": "Z katalogu {{source}}.",
         "action": "Nainstalovat",
-        "failed": "Tento odkaz neoznačuje plugin, který by Terminion mohl nainstalovat"
+        "failed": "Tento odkaz neoznačuje plugin, který by Terma mohl nainstalovat"
       },
       "permissionModal": {
         "installTitle": "Nainstalovat {{name}}?",
@@ -1223,7 +1223,7 @@
           },
           "mcpContribute": {
             "label": "Zpřístupnit nástroje externím AI agentům",
-            "description": "Umožní tomuto pluginu přidat vlastní příkazy do MCP serveru Terminion, takže je může spouštět jakýkoli připojený externí AI agent — s oprávněními tohoto pluginu."
+            "description": "Umožní tomuto pluginu přidat vlastní příkazy do MCP serveru Terma, takže je může spouštět jakýkoli připojený externí AI agent — s oprávněními tohoto pluginu."
           },
           "vaultsRead": {
             "label": "Vidět vaše trezory",
@@ -1371,7 +1371,7 @@
           },
           "pluginsManage": {
             "label": "Spravovat pluginy",
-            "description": "Instalovat, aktualizovat, odebírat, zapínat a vypínat pluginy a přidávat zdroje marketplace. Nainstalovaný plugin spouští kód uvnitř Terminionu s oprávněními, která deklaruje."
+            "description": "Instalovat, aktualizovat, odebírat, zapínat a vypínat pluginy a přidávat zdroje marketplace. Nainstalovaný plugin spouští kód uvnitř aplikace Terma s oprávněními, která deklaruje."
           },
           "importExportRead": {
             "label": "Exportovat vaše data",
@@ -1443,7 +1443,7 @@
     "devices": {
       "fileAccess": {
         "title": "Přístup k souborům",
-        "enable": { "title": "Povolit mým zařízením otevírat soubory v tomto počítači", "desc": "Vaše další zařízení Terminion mohou procházet níže uvedené složky přes SFTP. Ve výchozím stavu vypnuto." },
+        "enable": { "title": "Povolit mým zařízením otevírat soubory v tomto počítači", "desc": "Vaše další zařízení Terma mohou procházet níže uvedené složky přes SFTP. Ve výchozím stavu vypnuto." },
         "folders": "Sdílené složky",
         "addFolder": "Přidat složku",
         "noFolders": "Přidejte složku, abyste ji mohli sdílet se svými zařízeními.",
@@ -1518,8 +1518,8 @@
       "sshLinks": {
         "title": "Odkazy ssh://",
         "toggle": "Otevírat odkazy ssh:// ve Voltiu",
-        "desc": "Odkazy jako ssh://user@host:22 otevřou vyplněné rychlé připojení; připojení stále potvrzujete sami. Vypnutím přestane být Terminion obslužnou aplikací pro váš uživatelský účet.",
-        "overridden": "Windows posílá odkazy ssh:// jiné aplikaci, kterou jste vybrali v Nastavení › Aplikace › Výchozí aplikace. Aby je otevíral Terminion, tuto volbu tam zrušte.",
+        "desc": "Odkazy jako ssh://user@host:22 otevřou vyplněné rychlé připojení; připojení stále potvrzujete sami. Vypnutím přestane být Terma obslužnou aplikací pro váš uživatelský účet.",
+        "overridden": "Windows posílá odkazy ssh:// jiné aplikaci, kterou jste vybrali v Nastavení › Aplikace › Výchozí aplikace. Aby je otevíral Terma, tuto volbu tam zrušte.",
         "unsupported": {
           "store": "Verze z Microsoft Store nemůže převzít odkazy ssh://: Windows aplikacím ze Storu tato nastavení nepovoluje. Instalátor z voltius.app to umí.",
           "platform": "Na macOS není k dispozici."
@@ -1590,11 +1590,11 @@
       },
       "persistentSessions": {
         "title": "Trvalé relace",
-        "desc": "Zachovat shell a běžící procesy i při odpojení spuštěním vzdáleného shellu v tmux (případně ve screen). Vyžaduje tmux nebo screen na hostu. Pro jednotlivé hosty lze nastavit jinou volbu v sekci Pokročilé v nastavení připojení. Pokud host tmux nemá, Terminion může nainstalovat vlastní (bez oprávnění root) z nastavení hostu."
+        "desc": "Zachovat shell a běžící procesy i při odpojení spuštěním vzdáleného shellu v tmux (případně ve screen). Vyžaduje tmux nebo screen na hostu. Pro jednotlivé hosty lze nastavit jinou volbu v sekci Pokročilé v nastavení připojení. Pokud host tmux nemá, Terma může nainstalovat vlastní (bez oprávnění root) z nastavení hostu."
       },
       "tmuxAutoUpdate": {
-        "title": "Automaticky aktualizovat tmux od Terminion",
-        "desc": "Na hostech, kam Terminion nainstaloval tmux, nainstaluje při připojení nové verze. Běžící relace si ponechají svou verzi, dokud neskončí. Každé stažení se ověřuje kontrolním součtem dodaným s tímto vydáním Terminion. Po vypnutí lze aktualizovat jen z nastavení hostu."
+        "title": "Automaticky aktualizovat tmux od Terma",
+        "desc": "Na hostech, kam Terma nainstaloval tmux, nainstaluje při připojení nové verze. Běžící relace si ponechají svou verzi, dokud neskončí. Každé stažení se ověřuje kontrolním součtem dodaným s tímto vydáním Terma. Po vypnutí lze aktualizovat jen z nastavení hostu."
       },
       "voltiusTmux": {
         "title": "tmux nainstalovaný Introitem",
@@ -1633,7 +1633,7 @@
       "sshConfig": {
         "switch": {
           "title": "Průběžně synchronizovat z ~/.ssh/config",
-          "desc": "Hosty z vaší konfigurace aplikace Terminion vytváří a udržuje aktuální na všech vašich počítačích. Hodí se, když konfiguraci zapisuje nástroj (gcloud, MDM…)."
+          "desc": "Hosty z vaší konfigurace aplikace Terma vytváří a udržuje aktuální na všech vašich počítačích. Hodí se, když konfiguraci zapisuje nástroj (gcloud, MDM…)."
         },
         "vault": {
           "title": "Trezor",
@@ -1770,7 +1770,7 @@
         "label": "Trvalé relace"
       },
       "tmuxAutoUpdate": {
-        "label": "Automaticky aktualizovat tmux od Terminion"
+        "label": "Automaticky aktualizovat tmux od Terma"
       },
       "detachedSessionTtl": {
         "label": "Zavírat nečinné odpojené relace"

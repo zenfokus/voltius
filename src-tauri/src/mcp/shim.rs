@@ -17,7 +17,7 @@ const RECONNECT_EVERY: Duration = Duration::from_secs(2);
 /// Answers still owed when stdin closes get this long, so a stray id cannot keep the process alive.
 const EOF_DRAIN_LIMIT: Duration = Duration::from_secs(super::transport::CALL_TIMEOUT.as_secs() + 5);
 const REPLAY_ID: &str = "voltius-mcp-shim-replay";
-const OFFLINE: &str = "Terminion is not running, or its MCP server is off. Open Terminion, turn on the MCP server in Settings, then try again.";
+const OFFLINE: &str = "Terma is not running, or its MCP server is off. Open Terma, turn on the MCP server in Settings, then try again.";
 
 pub fn run_shim() -> io::Result<()> {
     use std::io::{BufRead, Write};
@@ -302,7 +302,7 @@ async fn went_offline(
     for (_, id) in owed.drain() {
         emit(
             stdout,
-            &protocol::error(Some(id), -32603, "Terminion closed before answering"),
+            &protocol::error(Some(id), -32603, "Terma closed before answering"),
         );
     }
     if initialized {

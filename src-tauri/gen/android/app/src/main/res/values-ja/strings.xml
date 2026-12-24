@@ -5,7 +5,7 @@
         <item quantity="one">%d 個のポートを転送中</item>
         <item quantity="other">%d 個のポートを転送中</item>
     </plurals>
-    <string name="session_notification_text">タップして Introitus に戻る</string>
+    <string name="session_notification_text">タップして Terma に戻る</string>
     <plurals name="session_notification_title">
         <item quantity="one">SSH セッション %d 件が接続中</item>
         <item quantity="other">SSH セッション %d 件が接続中</item>

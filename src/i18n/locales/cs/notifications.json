@@ -89,7 +89,7 @@
         "dismiss": "OK"
       },
       "enroll": {
-        "invite": "Vaše organizace používá {{team}} ve Terminionu",
+        "invite": "Vaše organizace používá {{team}} v aplikaci Terma",
         "signIn": "Přihlásit se",
         "pending": {
           "approval": "Čeká se, až správce týmu {{team}} schválí vaši žádost",
@@ -102,10 +102,10 @@
       }
     },
     "sshConfigOffer": {
-      "message_one": "V ~/.ssh/config byl nalezen {{count}} host. Importovat ho do aplikace Terminion? Potom ho můžete libovolně upravovat.",
-      "message_few": "V ~/.ssh/config byly nalezeny {{count}} hosty. Importovat je do aplikace Terminion? Potom je můžete libovolně upravovat.",
-      "message_many": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Terminion? Potom je můžete libovolně upravovat.",
-      "message_other": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Terminion? Potom je můžete libovolně upravovat.",
+      "message_one": "V ~/.ssh/config byl nalezen {{count}} host. Importovat ho do aplikace Terma? Potom ho můžete libovolně upravovat.",
+      "message_few": "V ~/.ssh/config byly nalezeny {{count}} hosty. Importovat je do aplikace Terma? Potom je můžete libovolně upravovat.",
+      "message_many": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Terma? Potom je můžete libovolně upravovat.",
+      "message_other": "V ~/.ssh/config bylo nalezeno {{count}} hostů. Importovat je do aplikace Terma? Potom je můžete libovolně upravovat.",
       "import": "Importovat…",
       "skip": "Neimportovat"
     },
@@ -148,11 +148,11 @@
       "failed": {
         "download": "tmux pro {{host}} se nepodařilo stáhnout",
         "checksum": "Stažený tmux pro {{host}} neodpovídal kontrolnímu součtu a byl smazán",
-        "noSha256": "Tento hostitel nemá sha256sum ani shasum, takže Terminion nemůže stažený soubor ověřit.",
+        "noSha256": "Tento hostitel nemá sha256sum ani shasum, takže Terma nemůže stažený soubor ověřit.",
         "version": "tmux se na tomto hostiteli nepodařilo spustit z ~/.voltius/bin (není domovská složka připojená s noexec?)",
-        "unsupported": "{{host}} není podporován: Terminion instaluje tmux jen na Linux x86_64 a arm64",
+        "unsupported": "{{host}} není podporován: Terma instaluje tmux jen na Linux x86_64 a arm64",
         "inside": "Nainstalujte tmux z relace přímo na hostu {{host}}, ne uvnitř kontejneru",
-        "newer": "{{host}} už má novější tmux od Terminion",
+        "newer": "{{host}} už má novější tmux od Terma",
         "other": "tmux se na {{host}} nepodařilo nainstalovat"
       }
     }

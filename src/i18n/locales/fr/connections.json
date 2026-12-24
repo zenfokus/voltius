@@ -83,7 +83,7 @@
         "none": "Ni tmux ni screen : les sessions se terminent à la déconnexion.",
         "installing": "Installation de tmux {{version}} dans ~/.voltius/bin… {{step}}",
         "installingBare": "Installation de tmux dans ~/.voltius/bin… {{step}}",
-        "voltius": "tmux {{version}} · copie Terminion dans ~/.voltius/bin. S'applique aux nouvelles sessions.",
+        "voltius": "tmux {{version}} · copie Terma dans ~/.voltius/bin. S'applique aux nouvelles sessions.",
         "system": "tmux {{version}} installé sur l'hôte. Prise en charge complète.",
         "unsupported": "Cet hôte n'est pas pris en charge (Linux x86_64 ou arm64 uniquement).",
         "connectFirst": "Connectez-vous d'abord à cet hôte",
@@ -91,7 +91,7 @@
         "installPin": "Installer tmux {{version}}",
         "remove": "Supprimer",
         "removeTitle": "Supprimer tmux ?",
-        "removeMessage": "Supprimer le tmux de Terminion de cet hôte ? Toute personne qui se connecte avec ce compte le perd pour les nouvelles sessions. Les sessions en cours continuent."
+        "removeMessage": "Supprimer le tmux de Terma de cet hôte ? Toute personne qui se connecte avec ce compte le perd pour les nouvelles sessions. Les sessions en cours continuent."
       },
       "inheritPersist": "Hérite ({{state}})",
       "inheritShellIntegration": "Hérite ({{state}})",
@@ -108,7 +108,7 @@
       "rdpGatewayHint": "Pour un ordinateur joignable seulement via une passerelle Bureau à distance, par exemple gateway.corp.example.com (port 443 sauf si vous ajoutez :port). Laissez vide pour vous connecter directement.",
       "rdpGatewaySignIn": "Connexion à la passerelle",
       "rdpGatewaySameAsHost": "Identique à cet hôte",
-      "rdpGatewayRouteOff": "Les hôtes de rebond, le proxy et le port knocking ne s'appliquent pas : Terminion se connecte directement à la passerelle RD.",
+      "rdpGatewayRouteOff": "Les hôtes de rebond, le proxy et le port knocking ne s'appliquent pas : Terma se connecte directement à la passerelle RD.",
       "anonymousLogin": "Connexion anonyme",
       "keychainIdentity": "Identité du trousseau",
       "passphrase": "Phrase secrète",
@@ -269,7 +269,7 @@
       "enable": "Envoyer un knock avant la connexion",
       "hint": "Envoyé depuis cet appareil, via le proxy de cet hôte, avant chaque connexion SSH, SFTP et redirection de port.",
       "unavailableViaCommand": "Indisponible tant que cet hôte se connecte via une commande de proxy.",
-      "viaBastion": "Cet hôte se connecte via {{name}} : Terminion envoie donc le knock à {{name}} avec les réglages de knock de cet hôte-là.",
+      "viaBastion": "Cet hôte se connecte via {{name}} : Terma envoie donc le knock à {{name}} avec les réglages de knock de cet hôte-là.",
       "sequence": "Séquence",
       "reorderHint": "Maintenez et glissez pour réordonner · Envoyés dans cet ordre",
       "port": "Port",
@@ -288,7 +288,7 @@
         "udp-system": "Les knocks UDP échouent si le proxy système est utilisé.",
         "proxy-command": "Les knocks ne passent pas par une commande de proxy. Désactivez le port knocking ou choisissez un autre proxy pour cet hôte."
       },
-      "serverTooOld": "Ce serveur Terminion est trop ancien pour stocker les séquences de port knocking des hôtes d'un coffre d'équipe. Demandez à son administrateur de mettre le serveur à jour pour utiliser le port knocking ici.",
+      "serverTooOld": "Ce serveur Terma est trop ancien pour stocker les séquences de port knocking des hôtes d'un coffre d'équipe. Demandez à son administrateur de mettre le serveur à jour pour utiliser le port knocking ici.",
       "sequenceUnavailable": "La séquence de knock de cet hôte n'est pas disponible sur cet appareil.",
       "sequenceInvalid": "La séquence de knock de cet hôte n'est pas valide. Corrigez-la dans les réglages Port knocking de l'hôte."
     },
@@ -312,7 +312,7 @@
     "netbird": {
       "title": "NetBird SSH",
       "enable": "Se connecter avec NetBird",
-      "hint": "Pour les pairs NetBird qui exigent un JWT. Utilisez les paramètres fournis par votre administrateur NetBird. Terminion ouvre la connexion par appareil de votre fournisseur d’identité et n’envoie le jeton qu’à un pair dont la clé d’hôte SSH correspond à l’empreinte.",
+      "hint": "Pour les pairs NetBird qui exigent un JWT. Utilisez les paramètres fournis par votre administrateur NetBird. Terma ouvre la connexion par appareil de votre fournisseur d’identité et n’envoie le jeton qu’à un pair dont la clé d’hôte SSH correspond à l’empreinte.",
       "issuer": "Émetteur OIDC (HTTPS)",
       "clientId": "Identifiant du client public",
       "fingerprint": "Clé d’hôte SSH du pair (SHA256)",
@@ -328,9 +328,9 @@
       "invalid": "Ce n'est pas un secret TOTP : utilisez la clé Base32 ou le lien otpauth://.",
       "currentCode": "Code actuel :",
       "autofill": "Remplir les codes automatiquement",
-      "autofillHint": "Terminion répond lui-même au code de vérification du serveur. Votre coffre contient alors les deux facteurs.",
+      "autofillHint": "Terma répond lui-même au code de vérification du serveur. Votre coffre contient alors les deux facteurs.",
       "autofillNeedsSecret": "Saisissez un secret TOTP valide ci-dessus pour l'activer.",
-      "teamDisabled": "Les secrets TOTP restent dans les coffres personnels. Quand le serveur le demande, Terminion vous demande le code."
+      "teamDisabled": "Les secrets TOTP restent dans les coffres personnels. Quand le serveur le demande, Terma vous demande le code."
     },
     "sudo": {
       "password": "Mot de passe sudo",
@@ -338,7 +338,7 @@
       "hint": "Saisi dans un terminal uniquement quand vous lancez un snippet qui contient seulement <code>{{variable}}</code>.",
       "teamDisabled": "Les mots de passe sudo restent dans les coffres personnels. Sur un hôte d'équipe, saisissez-le vous-même.",
       "useLogin": "Utiliser le mot de passe de connexion pour sudo",
-      "useLoginHint": "Envoie le mot de passe avec lequel Terminion se connecte."
+      "useLoginHint": "Envoie le mot de passe avec lequel Terma se connecte."
     }
   }
 }

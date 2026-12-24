@@ -185,7 +185,7 @@ pub async fn download_dir_get(app: AppHandle) -> Result<Option<DownloadDirInfo>,
         let dir = ios_downloads_dir(&app)?;
         Ok(Some(DownloadDirInfo {
             uri: dir.to_string_lossy().into_owned(),
-            display_name: Some("Files \u{203a} Terminion SSH".into()),
+            display_name: Some("Files \u{203a} Terma SSH".into()),
         }))
     }
     #[cfg(not(target_os = "ios"))]

@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "Behält eine Sicherungskopie auf diesem Gerät",
       "vaultSetAsideToast": "Tresor als {{file}} beiseitegelegt",
       "vaultUnreadableRetry": "Anderes Passwort versuchen",
-      "chooseHowToUse": "Wähle, wie du Terminion nutzen möchtest",
+      "chooseHowToUse": "Wähle, wie du Terma nutzen möchtest",
       "savedAccounts": "Gespeicherte Konten",
       "getStarted": "Loslegen",
       "getStartedSub": "Kein Konto nötig: Kopple Geräte in deinem Netzwerk",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "Verwende deinen Passkey oder gib einen deiner Wiederherstellungscodes ein.",
       "passkeyWaiting": "Fahre in deinem Browser fort und komm dann hierher zurück.",
       "passkeyDoneTitle": "Fertig",
-      "passkeyDoneBody": "Kehre zu Terminion zurück. Du kannst diesen Tab schließen."
+      "passkeyDoneBody": "Kehre zu Terma zurück. Du kannst diesen Tab schließen."
     },
     "mainPanel": {
       "noVaultSelectedTitle": "Keine Tresore ausgewählt",
@@ -132,7 +132,7 @@
         "errorTitle": "Team-Tresor konnte nicht geladen werden",
         "errorBody": "Etwas ist schiefgelaufen. Versuche es erneut.",
         "updateRequiredTitle": "Update erforderlich",
-        "updateRequiredBody": "Dieser Team-Tresor nutzt Funktionen, die diese Version von Terminion nicht unterstützt. Aktualisiere Terminion, um ihn zu öffnen."
+        "updateRequiredBody": "Dieser Team-Tresor nutzt Funktionen, die diese Version von Terma nicht unterstützt. Aktualisiere Terma, um ihn zu öffnen."
       },
       "manageSubscription": "Abo verwalten →",
       "tryAgain": "Erneut versuchen",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "Verbindungen nicht verfügbar",
       "sshClient": "SSH-Client",
       "vaultUnreadable": "Tresor nicht lesbar",
-      "keychainHint": "Wenn macOS nach deinem Schlüsselbund-Passwort fragt, gib dein Mac-Anmeldepasswort ein und wähle „Immer erlauben“. macOS fragt nach jedem Terminion-Update einmal."
+      "keychainHint": "Wenn macOS nach deinem Schlüsselbund-Passwort fragt, gib dein Mac-Anmeldepasswort ein und wähle „Immer erlauben“. macOS fragt nach jedem Terma-Update einmal."
     },
     "sync": {
       "title": "Synchronisierung",
@@ -211,7 +211,7 @@
       "resume": "Synchronisierung fortsetzen",
       "encryptedBlob": "Verschlüsselter Blob · {{size}}",
       "local": {
-        "intro": "Terminion fragt nach der Erlaubnis, deine Geräte in diesem Netzwerk zu finden, damit sie direkt synchronisieren können.",
+        "intro": "Terma fragt nach der Erlaubnis, deine Geräte in diesem Netzwerk zu finden, damit sie direkt synchronisieren können.",
         "introContinue": "Weiter",
         "title": "Lokales Netzwerk",
         "pause": "Lokale Synchronisierung pausieren",
@@ -222,9 +222,9 @@
           "syncing": "Synchronisiert mit {{name}}…",
           "none": "Keine Geräte in der Nähe",
           "paused": "Lokale Synchronisierung pausiert",
-          "blocked": "Terminion erreicht dein Netzwerk nicht. Erlaube den Zugriff auf das lokale Netzwerk unter Systemeinstellungen › Datenschutz & Sicherheit.",
-          "blockedOther": "Terminion erreicht dein Netzwerk nicht. Prüfe, ob deine Firewall Terminion in privaten Netzwerken zulässt.",
-          "blockedNetwork": "Terminion erreicht dein lokales Netzwerk nicht. Prüfe, ob du mit dem WLAN verbunden bist."
+          "blocked": "Terma erreicht dein Netzwerk nicht. Erlaube den Zugriff auf das lokale Netzwerk unter Systemeinstellungen › Datenschutz & Sicherheit.",
+          "blockedOther": "Terma erreicht dein Netzwerk nicht. Prüfe, ob deine Firewall Terma in privaten Netzwerken zulässt.",
+          "blockedNetwork": "Terma erreicht dein lokales Netzwerk nicht. Prüfe, ob du mit dem WLAN verbunden bist."
         },
         "openSettings": "Einstellungen öffnen",
         "route": {
@@ -243,10 +243,10 @@
           "seenOk": "Gesehen {{when}} · auf dem neuesten Stand",
           "paused": "Pausiert",
           "keyChanged": "Dieses Gerät kann nicht verifiziert werden · Kopple es erneut, um es zu verifizieren",
-          "moved": "Zu einem Terminion-Konto gewechselt: Melde dich dort an, um weiter zu synchronisieren"
+          "moved": "Zu einem Terma-Konto gewechselt: Melde dich dort an, um weiter zu synchronisieren"
         },
         "catchUp": "Änderungen erreichen sie, sobald beide Geräte das nächste Mal online sind und sich gegenseitig erreichen.",
-        "upsell": "Terminion Cloud hält Geräte synchron, auch wenn sie nicht gleichzeitig online sind.",
+        "upsell": "Terma Cloud hält Geräte synchron, auch wenn sie nicht gleichzeitig online sind.",
         "tooltip": "Synchronisiert mit Geräten in der Nähe",
         "toast": {
           "lan": "{{name}} ist in der Nähe · Synchronisiert über WLAN",
@@ -256,7 +256,7 @@
         "pair": {
           "title": "Gerät koppeln",
           "searching": "Öffne „Gerät koppeln“ auch auf deinem anderen Gerät. Lass beide im selben Netzwerk.",
-          "signedInHint": "Ist das andere Gerät bei einem Terminion-Konto angemeldet? Melde dich stattdessen hier mit demselben Konto an.",
+          "signedInHint": "Ist das andere Gerät bei einem Terma-Konto angemeldet? Melde dich stattdessen hier mit demselben Konto an.",
           "compare": "Prüfe, ob beide Bildschirme diesen Code zeigen",
           "confirm": "Codes stimmen überein",
           "cancel": "Abbrechen",
@@ -427,14 +427,14 @@
       "addVault": "Tresor hinzufügen"
     },
     "appLock": {
-      "title": "Terminion ist gesperrt",
+      "title": "Terma ist gesperrt",
       "subtitle": "Deine Sitzungen laufen weiter.",
       "unlockWith": "Mit {{method}} entsperren",
       "tryAgain": "Erneut versuchen",
       "systemAuthFailed": "Authentifizierung fehlgeschlagen.",
       "wrongPassword": "Falsches Masterpasswort.",
       "keychainEmpty": "Dein Tresorschlüssel ist nicht mehr im Schlüsselbund des Systems. Gib dein Masterpasswort ein.",
-      "promptReason": "Terminion entsperren",
+      "promptReason": "Terma entsperren",
       "sealReason": "Bestätige, um deinen Tresorschlüssel auf diesem Gerät zu behalten",
       "bindingLost": "Deine Geräteanmeldung hat sich geändert. Gib dein Masterpasswort ein.",
       "tpmRequired": "Dein Team verlangt einen TPM-gestützten Windows-Hello-Schlüssel. Entsperre mit deinem Master-Passwort."
@@ -453,7 +453,7 @@
     },
     "enroll": {
       "title": "Bei {{team}} anmelden",
-      "subtitle": "Erstelle dein Terminion-Konto oder melde dich an, um {{team}} beizutreten.",
+      "subtitle": "Erstelle dein Terma-Konto oder melde dich an, um {{team}} beizutreten.",
       "orgServer": "Server deiner Organisation",
       "domainNote": "Verwende deine E-Mail-Adresse unter {{domains}}",
       "approvalNote": "Ein Admin genehmigt jede Anfrage",
@@ -466,7 +466,7 @@
       "resolving": "Registrierungstoken wird geprüft…",
       "confirm": {
         "title": "{{team}} auf {{host}}",
-        "body": "Fahre nur fort, wenn deine Firma dir diesen Link geschickt hat. Terminion sendet deine Anmeldung an {{host}}."
+        "body": "Fahre nur fort, wenn deine Firma dir diesen Link geschickt hat. Terma sendet deine Anmeldung an {{host}}."
       },
       "error": {
         "title": "Dieses Registrierungstoken kann nicht verwendet werden",
@@ -480,7 +480,7 @@
       "outcome": {
         "member": {
           "title": "Du bist jetzt in {{team}}",
-          "body": "Team-Tresore erscheinen, sobald das Terminion eines Admins online ist."
+          "body": "Team-Tresore erscheinen, sobald das Terma eines Admins online ist."
         },
         "approval": {
           "title": "Anfrage gesendet",

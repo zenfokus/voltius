@@ -15,7 +15,7 @@ vi.mock("react-i18next", () => ({
   initReactI18next: { type: "3rdParty", init: () => {} },
 }));
 vi.mock("@iconify/react", () => ({ Icon: ({ icon }: { icon: string }) => <i data-icon={icon} /> }));
-vi.mock("/logo.svg?react", () => ({ default: () => <svg data-logo /> }));
+vi.mock("@/assets/terma-logo.svg?react", () => ({ default: () => <svg data-logo /> }));
 vi.mock("@/services/vault", () => ({ getSecret: vi.fn(async () => null), storeSecret: vi.fn(), deleteSecret: vi.fn() }));
 
 import TerminalSection from "./TerminalSection";

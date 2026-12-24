@@ -149,7 +149,7 @@
       "terminalOutputCopied": "Sortie du terminal copiée",
       "databaseTool": "Base de données : {{tool}}",
       "vaultHistory": "Historique du coffre",
-      "vaultHistoryNeedsCloud": "L'historique du coffre nécessite un compte Terminion Cloud",
+      "vaultHistoryNeedsCloud": "L'historique du coffre nécessite un compte Terma Cloud",
       "recentlyDeleted": "Supprimés récemment"
     },
     "dialogLabel": "Palette de commandes",

@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "在本设备保留备份副本",
       "vaultSetAsideToast": "保险库已搁置为 {{file}}",
       "vaultUnreadableRetry": "尝试其他密码",
-      "chooseHowToUse": "选择您想如何使用 Terminion",
+      "chooseHowToUse": "选择您想如何使用 Terma",
       "savedAccounts": "已保存的账户",
       "getStarted": "开始使用",
       "getStartedSub": "无需账户——可与同一网络中的设备配对",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "请使用通行密钥，或输入一个恢复码。",
       "passkeyWaiting": "请在浏览器中继续，然后回到这里。",
       "passkeyDoneTitle": "完成",
-      "passkeyDoneBody": "请返回 Terminion。您可以关闭此标签页。"
+      "passkeyDoneBody": "请返回 Terma。您可以关闭此标签页。"
     },
     "mainPanel": {
       "noVaultSelectedTitle": "未选择保险库",
@@ -132,7 +132,7 @@
         "errorTitle": "无法加载团队保险库",
         "errorBody": "出错了。请重试。",
         "updateRequiredTitle": "需要更新",
-        "updateRequiredBody": "此团队保险库使用了当前版本 Terminion 不支持的功能。请更新 Terminion 后打开。"
+        "updateRequiredBody": "此团队保险库使用了当前版本 Terma 不支持的功能。请更新 Terma 后打开。"
       },
       "manageSubscription": "管理订阅 →",
       "tryAgain": "重试",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "连接不可用",
       "sshClient": "SSH 客户端",
       "vaultUnreadable": "保管库无法读取",
-      "keychainHint": "如果 macOS 要求输入钥匙串密码，请输入 Mac 登录密码并选择“始终允许”。每次 Terminion 更新后 macOS 会询问一次。"
+      "keychainHint": "如果 macOS 要求输入钥匙串密码，请输入 Mac 登录密码并选择“始终允许”。每次 Terma 更新后 macOS 会询问一次。"
     },
     "sync": {
       "title": "同步",
@@ -211,7 +211,7 @@
       "resume": "继续同步",
       "encryptedBlob": "加密数据块 · {{size}}",
       "local": {
-        "intro": "Terminion 将请求在此网络上查找您的设备，以便它们直接同步。",
+        "intro": "Terma 将请求在此网络上查找您的设备，以便它们直接同步。",
         "introContinue": "继续",
         "title": "本地网络",
         "pause": "暂停本地同步",
@@ -221,9 +221,9 @@
           "syncing": "正在与 {{name}} 同步…",
           "none": "附近没有设备",
           "paused": "本地同步已暂停",
-          "blocked": "Terminion 无法访问您的网络。请在“系统设置 › 隐私与安全性”中允许“本地网络”访问。",
-          "blockedOther": "Terminion 无法访问您的网络。请检查防火墙是否允许 Terminion 访问专用网络。",
-          "blockedNetwork": "Terminion 无法访问您的本地网络。请检查是否已连接 Wi-Fi。"
+          "blocked": "Terma 无法访问您的网络。请在“系统设置 › 隐私与安全性”中允许“本地网络”访问。",
+          "blockedOther": "Terma 无法访问您的网络。请检查防火墙是否允许 Terma 访问专用网络。",
+          "blockedNetwork": "Terma 无法访问您的本地网络。请检查是否已连接 Wi-Fi。"
         },
         "openSettings": "打开设置",
         "route": {
@@ -239,10 +239,10 @@
           "seenOk": "上次在线 {{when}} · 已是最新",
           "paused": "已暂停",
           "keyChanged": "无法验证此设备 · 重新配对以验证",
-          "moved": "已迁移到 Terminion 账号 — 请在那里登录以继续同步"
+          "moved": "已迁移到 Terma 账号 — 请在那里登录以继续同步"
         },
         "catchUp": "下次两台设备都在线并能互相连接时，更改就会同步过去。",
-        "upsell": "即使设备不同时在线，Terminion Cloud 也能让它们保持同步。",
+        "upsell": "即使设备不同时在线，Terma Cloud 也能让它们保持同步。",
         "tooltip": "正在与附近设备同步",
         "toast": {
           "lan": "{{name}} 就在附近 · 通过 Wi-Fi 同步",
@@ -252,7 +252,7 @@
         "pair": {
           "title": "配对设备",
           "searching": "在另一台设备上也打开“配对设备”。请让两台设备保持在同一网络。",
-          "signedInHint": "另一台设备已登录 Terminion 账号吗？请改在这里用同一账号登录。",
+          "signedInHint": "另一台设备已登录 Terma 账号吗？请改在这里用同一账号登录。",
           "compare": "请确认两个屏幕显示的是同一个代码",
           "confirm": "代码一致",
           "cancel": "取消",
@@ -421,14 +421,14 @@
       "addVault": "添加保险库"
     },
     "appLock": {
-      "title": "Terminion 已锁定",
+      "title": "Terma 已锁定",
       "subtitle": "你的会话仍在运行。",
       "unlockWith": "使用{{method}}解锁",
       "tryAgain": "重试",
       "systemAuthFailed": "身份验证失败。",
       "wrongPassword": "主密码错误。",
       "keychainEmpty": "系统钥匙串中已没有保险库密钥。请输入主密码。",
-      "promptReason": "解锁 Terminion",
+      "promptReason": "解锁 Terma",
       "sealReason": "确认以将保险库密钥保存在此设备上",
       "bindingLost": "设备登录方式已更改。请输入主密码。",
       "tpmRequired": "你的团队要求使用由 TPM 保护的 Windows Hello 密钥。请使用主密码解锁。"
@@ -447,7 +447,7 @@
     },
     "enroll": {
       "title": "登录 {{team}}",
-      "subtitle": "创建 Terminion 账户或登录以加入 {{team}}。",
+      "subtitle": "创建 Terma 账户或登录以加入 {{team}}。",
       "orgServer": "您所在组织的服务器",
       "domainNote": "请使用您的 {{domains}} 邮箱",
       "approvalNote": "每个申请都需管理员批准",
@@ -460,7 +460,7 @@
       "resolving": "正在检查注册令牌…",
       "confirm": {
         "title": "{{host}} 上的 {{team}}",
-        "body": "仅当此链接由您的公司发送时才继续。Terminion 会将您的登录信息发送到 {{host}}。"
+        "body": "仅当此链接由您的公司发送时才继续。Terma 会将您的登录信息发送到 {{host}}。"
       },
       "error": {
         "title": "无法使用此注册令牌",
@@ -474,7 +474,7 @@
       "outcome": {
         "member": {
           "title": "您已加入 {{team}}",
-          "body": "管理员的 Terminion 上线后，团队保险库就会出现。"
+          "body": "管理员的 Terma 上线后，团队保险库就会出现。"
         },
         "approval": {
           "title": "申请已发送",

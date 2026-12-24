@@ -42,7 +42,7 @@ export function terminalWindowMenu(key: string, ownerId?: string): ContextMenuIt
       ...windows.filter((w) => w.id !== ownerId).map((w) => {
         const active = sessions.find((s) => s.id === w.activeSessionId);
         return target(i18n.t("layout.terminalWindows.windowName", {
-          number: windows.indexOf(w) + 1, title: active ? sessionLabel(active) : "Terminion",
+          number: windows.indexOf(w) + 1, title: active ? sessionLabel(active) : "Terma",
         }), w.id);
       }),
     ],

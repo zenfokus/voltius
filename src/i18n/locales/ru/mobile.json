@@ -114,7 +114,7 @@
       "upgradeTeamsPlain": "Перейти на Teams",
       "manageBilling": "Управление оплатой",
       "viewAllPlans": "Посмотреть все тарифы",
-      "signInToSync": "Войти в Terminion",
+      "signInToSync": "Войти в Terma",
       "signOutConfirm": "Выйти из аккаунта? Зашифрованное хранилище будет удалено с этого устройства и повторно синхронизировано при следующем входе.",
       "signOut": "Выйти"
     },
@@ -396,7 +396,7 @@
       "other": "Прочее",
       "font": "Шрифт терминала",
       "all": "Все настройки",
-      "about": "Об Terminion",
+      "about": "Об Terma",
       "connectionsFiles": "Подключения и файлы"
     },
     "settingsRows": {

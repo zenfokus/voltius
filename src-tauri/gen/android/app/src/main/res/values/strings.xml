@@ -1,13 +1,13 @@
 <resources>
-    <string name="app_name">Introitus</string>
-    <string name="main_activity_title">Introitus</string>
+    <string name="app_name">Terma</string>
+    <string name="main_activity_title">Terma</string>
     <string name="tunnel_channel_name">Background connections</string>
     <string name="tunnel_notification_text">Tap to manage port forwarding</string>
     <plurals name="tunnel_notification_title">
         <item quantity="one">%d port forwarded</item>
         <item quantity="other">%d ports forwarded</item>
     </plurals>
-    <string name="session_notification_text">Tap to return to Introitus</string>
+    <string name="session_notification_text">Tap to return to Terma</string>
     <plurals name="session_notification_title">
         <item quantity="one">%d SSH session connected</item>
         <item quantity="other">%d SSH sessions connected</item>
@@ -21,7 +21,7 @@
     <string name="restriction_enrollment_token_title" translatable="false">Enrollment token</string>
     <string name="restriction_enrollment_token_description" translatable="false">Signs the app in to your organization on first launch (enrollment.token).</string>
     <string name="restriction_server_url_title" translatable="false">Server URL</string>
-    <string name="restriction_server_url_description" translatable="false">Introitus server the app uses (server.url). Applies at the next app launch.</string>
+    <string name="restriction_server_url_description" translatable="false">Terma server the app uses (server.url). Applies at the next app launch.</string>
     <string name="restriction_server_allow_other_title" translatable="false">Allow other servers</string>
     <string name="restriction_server_allow_other_description" translatable="false">Whether users may switch to another server (server.allowOther). Applies at the next app launch.</string>
     <string-array name="restriction_server_allow_other_entries" translatable="false">
@@ -35,5 +35,5 @@
         <item>false</item>
     </string-array>
     <string name="restriction_policy_title" translatable="false">Policy document</string>
-    <string name="restriction_policy_description" translatable="false">A Introitus policy JSON document in the policy.json format. The fields above override the same keys in it.</string>
+    <string name="restriction_policy_description" translatable="false">A Terma policy JSON document in the policy.json format. The fields above override the same keys in it.</string>
 </resources>

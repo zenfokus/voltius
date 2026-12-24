@@ -8,16 +8,16 @@
     },
     "deleteAccount": {
       "action": "刪除帳號",
-      "actionSub": "永久刪除您的 Terminion 雲端帳號與所有資料",
-      "title": "要刪除您的 Terminion 帳號嗎？",
-      "message": "這會從 Terminion 伺服器上永久刪除您的雲端帳號、加密保險庫與所有雲端同步資料，您也會一併退出所有加入的團隊。此操作無法復原。",
+      "actionSub": "永久刪除您的 Terma 雲端帳號與所有資料",
+      "title": "要刪除您的 Terma 帳號嗎？",
+      "message": "這會從 Terma 伺服器上永久刪除您的雲端帳號、加密保險庫與所有雲端同步資料，您也會一併退出所有加入的團隊。此操作無法復原。",
       "deviceNote": "接著此裝置會登出，並清除本機儲存的主機、金鑰與指令片段副本，效果與登出相同。您其他裝置上的副本不會被遠端移除。",
       "subscriptionNote": "您的訂閱也會隨帳號一併取消，不會自動續訂，也不會再向您收費。",
       "typeToConfirm": "請輸入 {{target}} 以確認",
       "confirm": "刪除帳號",
       "deleting": "正在刪除……",
       "deletedTitle": "帳號已刪除",
-      "deleted": "您的 Terminion 帳號已刪除。",
+      "deleted": "您的 Terma 帳號已刪除。",
       "failed": "無法刪除您的帳號（錯誤 {{status}}）。請稍後再試，或聯絡支援團隊。",
       "ownsTeamWithMembers": "您是仍有其他成員的團隊（{{teams}}）的唯一擁有者。請先將其他成員設為擁有者、移除所有成員或刪除團隊，然後再試一次。",
       "subscriptionCancelFailed": "無法取消您的訂閱，因此尚未刪除您的帳號。請幾分鐘後再試，或聯絡支援團隊。"
@@ -51,11 +51,11 @@
           "phone": "手機",
           "new": "新增",
           "encrypted": "已加密",
-          "caption": "經由 Terminion Cloud 即時同步 · 端對端加密、免設定"
+          "caption": "經由 Terma Cloud 即時同步 · 端對端加密、免設定"
         }
       },
       "teams": {
-        "title": "邀請您的團隊一起使用 Terminion",
+        "title": "邀請您的團隊一起使用 Terma",
         "titleTeam": "Teams 方案讓您能與同事共用",
         "body": "與同事共用主機、金鑰與即時終端機。全程端對端加密、即時同步。免費試用 14 天。",
         "benefits": {
@@ -288,13 +288,13 @@
     },
     "vaultHistory": {
       "title": "保險庫歷史",
-      "subtitle": "Terminion Cloud 上的加密版本 · 最近 30 天",
+      "subtitle": "Terma Cloud 上的加密版本 · 最近 30 天",
       "settingsSub": "復原最近 30 天內刪除或變更的主機、金鑰和程式碼片段",
       "close": "關閉",
       "today": "今天",
       "yesterday": "昨天",
       "older": "更早",
-      "mobileSubtitle": "Terminion Cloud · 30 天",
+      "mobileSubtitle": "Terma Cloud · 30 天",
       "whenTitle": "{{day}} {{time}}",
       "spanToToday": "{{day}} {{time}} → 今天",
       "spanToNow": "{{day}} {{time}} → 現在",
@@ -316,7 +316,7 @@
       "confirmBody": "你的所有裝置都會更新。可以從歷史中撤銷。",
       "cancel": "取消",
       "restore": "復原",
-      "empty": "還沒有版本。每次同步此保險庫時，Terminion Cloud 都會保存一個版本。",
+      "empty": "還沒有版本。每次同步此保險庫時，Terma Cloud 都會保存一個版本。",
       "unreadable": "此版本使用本裝置已不再擁有的金鑰加密，因此無法顯示。",
       "noChanges": "自此版本以來沒有任何變更。",
       "loadFailed": "無法載入保險庫歷史：{{error}}",

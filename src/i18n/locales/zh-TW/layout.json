@@ -28,7 +28,7 @@
       "vaultSetAsideSub": "會在此裝置上保留備份副本",
       "vaultSetAsideToast": "已將保險庫移至一旁並存為 {{file}}",
       "vaultUnreadableRetry": "嘗試其他密碼",
-      "chooseHowToUse": "選擇您想使用 Terminion 的方式",
+      "chooseHowToUse": "選擇您想使用 Terma 的方式",
       "savedAccounts": "已儲存的帳號",
       "getStarted": "立即開始",
       "getStartedSub": "無須帳號，直接在您的網路上配對裝置",
@@ -107,7 +107,7 @@
       "passkeyOrRecoveryPrompt": "請使用通行金鑰，或輸入您的其中一組復原碼。",
       "passkeyWaiting": "請在瀏覽器中繼續操作，完成後再回到這裡。",
       "passkeyDoneTitle": "完成",
-      "passkeyDoneBody": "請返回 Terminion。您現在可以關閉此分頁。"
+      "passkeyDoneBody": "請返回 Terma。您現在可以關閉此分頁。"
     },
     "mainPanel": {
       "noVaultSelectedTitle": "未選取任何保險庫",
@@ -132,7 +132,7 @@
         "errorTitle": "無法載入團隊保險庫",
         "errorBody": "發生錯誤，請再試一次。",
         "updateRequiredTitle": "需要更新",
-        "updateRequiredBody": "此團隊保險庫使用了目前 Terminion 版本尚未支援的功能。請更新 Terminion 以開啟。"
+        "updateRequiredBody": "此團隊保險庫使用了目前 Terma 版本尚未支援的功能。請更新 Terma 以開啟。"
       },
       "manageSubscription": "管理訂閱 →",
       "tryAgain": "再試一次",
@@ -192,7 +192,7 @@
       "connectionsUnavailable": "無法取得連線",
       "sshClient": "SSH 用戶端",
       "vaultUnreadable": "無法讀取保險庫",
-      "keychainHint": "如果 macOS 詢問您的鑰匙圈密碼，請輸入您的 Mac 登入密碼並選擇「永遠允許」。每次更新 Terminion 後，macOS 都會詢問一次。"
+      "keychainHint": "如果 macOS 詢問您的鑰匙圈密碼，請輸入您的 Mac 登入密碼並選擇「永遠允許」。每次更新 Terma 後，macOS 都會詢問一次。"
     },
     "sync": {
       "title": "同步",
@@ -211,7 +211,7 @@
       "resume": "繼續同步",
       "encryptedBlob": "加密資料塊 · {{size}}",
       "local": {
-        "intro": "Terminion 將會請求在此網路上尋找您的裝置，以便彼此直接同步。",
+        "intro": "Terma 將會請求在此網路上尋找您的裝置，以便彼此直接同步。",
         "introContinue": "繼續",
         "title": "區域網路",
         "pause": "暫停本機同步",
@@ -221,9 +221,9 @@
           "syncing": "正在與 {{name}} 同步……",
           "none": "附近沒有裝置",
           "paused": "本機同步已暫停",
-          "blocked": "Terminion 無法存取您的網路。請前往「系統設定 › 隱私權與安全性」允許區域網路存取權。",
-          "blockedOther": "Terminion 無法存取您的網路。請檢查防火牆是否允許 Terminion 使用私人網路。",
-          "blockedNetwork": "Terminion 無法存取您的區域網路。請確認您已連上 Wi-Fi。"
+          "blocked": "Terma 無法存取您的網路。請前往「系統設定 › 隱私權與安全性」允許區域網路存取權。",
+          "blockedOther": "Terma 無法存取您的網路。請檢查防火牆是否允許 Terma 使用私人網路。",
+          "blockedNetwork": "Terma 無法存取您的區域網路。請確認您已連上 Wi-Fi。"
         },
         "openSettings": "開啟設定",
         "route": {
@@ -239,10 +239,10 @@
           "seenOk": "上次出現：{{when}} · 已是最新狀態",
           "paused": "已暫停",
           "keyChanged": "無法驗證此裝置 · 請重新配對以驗證",
-          "moved": "已移至 Terminion 帳號，請登入該帳號以繼續同步"
+          "moved": "已移至 Terma 帳號，請登入該帳號以繼續同步"
         },
         "catchUp": "下次兩臺裝置同時上線且可互通時，變更就會同步至對方。",
-        "upsell": "即使裝置未同時上線，Terminion Cloud 也能讓所有裝置保持同步。",
+        "upsell": "即使裝置未同時上線，Terma Cloud 也能讓所有裝置保持同步。",
         "tooltip": "正在與附近裝置同步",
         "toast": {
           "lan": "{{name}} 在附近 · 經由 Wi-Fi 同步中",
@@ -252,7 +252,7 @@
         "pair": {
           "title": "配對裝置",
           "searching": "請在另一臺裝置上也開啟「配對裝置」，並確保兩臺裝置位於同一個網路。",
-          "signedInHint": "另一臺裝置已登入 Terminion 帳號嗎？請改為在這裡登入相同帳號。",
+          "signedInHint": "另一臺裝置已登入 Terma 帳號嗎？請改為在這裡登入相同帳號。",
           "compare": "請確認兩個畫面顯示相同的配對碼",
           "confirm": "配對碼相符",
           "cancel": "取消",
@@ -416,14 +416,14 @@
       "addVault": "新增保險庫"
     },
     "appLock": {
-      "title": "Terminion 已鎖定",
+      "title": "Terma 已鎖定",
       "subtitle": "您的工作階段仍在執行中。",
       "unlockWith": "使用 {{method}} 解鎖",
       "tryAgain": "再試一次",
       "systemAuthFailed": "驗證失敗。",
       "wrongPassword": "主密碼錯誤。",
       "keychainEmpty": "系統鑰匙圈中已找不到您的保險庫金鑰。請輸入您的主密碼。",
-      "promptReason": "解鎖 Terminion",
+      "promptReason": "解鎖 Terma",
       "sealReason": "請確認要將您的保險庫金鑰保存在此裝置上",
       "bindingLost": "您的裝置登入狀態已變更。請輸入您的主密碼。",
       "tpmRequired": "你的團隊要求使用由 TPM 保護的 Windows Hello 金鑰。請使用主密碼解鎖。"
@@ -442,7 +442,7 @@
     },
     "enroll": {
       "title": "登入 {{team}}",
-      "subtitle": "建立您的 Terminion 帳號或登入以加入 {{team}}。",
+      "subtitle": "建立您的 Terma 帳號或登入以加入 {{team}}。",
       "orgServer": "您組織的伺服器",
       "domainNote": "請使用您的 {{domains}} 電子郵件",
       "approvalNote": "每項要求皆須由管理員核准",
@@ -455,7 +455,7 @@
       "resolving": "正在檢查註冊權杖……",
       "confirm": {
         "title": "位於 {{host}} 的 {{team}}",
-        "body": "僅在貴公司提供此連結時才繼續操作。Terminion 將會把您的登入資訊傳送至 {{host}}。"
+        "body": "僅在貴公司提供此連結時才繼續操作。Terma 將會把您的登入資訊傳送至 {{host}}。"
       },
       "error": {
         "title": "無法使用此註冊權杖",
@@ -469,7 +469,7 @@
       "outcome": {
         "member": {
           "title": "您已加入 {{team}}",
-          "body": "待管理員的 Terminion 上線後，團隊保險庫就會顯示。"
+          "body": "待管理員的 Terma 上線後，團隊保險庫就會顯示。"
         },
         "approval": {
           "title": "已送出要求",

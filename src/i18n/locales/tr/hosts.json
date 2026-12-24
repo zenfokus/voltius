@@ -50,7 +50,7 @@
       "inUseByOverflow_one": "{{name}} ve {{count}} kişi daha tarafından kullanılıyor",
       "inUseByOverflow_other": "{{name}} ve {{count}} kişi daha tarafından kullanılıyor",
       "filesSuffix": "dosyalar",
-      "knockProtected": "Port vuruşuyla korunuyor. Yalnızca Terminion vuruş yaptıktan sonra yoklanır.",
+      "knockProtected": "Port vuruşuyla korunuyor. Yalnızca Terma vuruş yaptıktan sonra yoklanır.",
       "knockWindowOpen": "Vuruş penceresi açık",
       "knockProtectedShort": "vuruşla korunuyor"
     },

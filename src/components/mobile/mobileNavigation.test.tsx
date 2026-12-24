@@ -95,7 +95,7 @@ test("recent hosts use shared ordering, selected vault scope, and host opening",
 
 test("Vault categories open existing pages through the navigation stack", () => {
   const view = render(<MobileVaultsScreen />);
-  expect(view.container.textContent).toContain("Terminion");
+  expect(view.container.textContent).toContain("Terma");
   const categories = view.container.querySelector("[data-mobile-vault-list]")!;
   const pages = ["groups", "hosts", "snippets", "keychain", "port-forwarding", "known-hosts", "logs"];
   expect(categories.querySelectorAll("button")).toHaveLength(7);

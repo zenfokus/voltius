@@ -8,16 +8,16 @@
     },
     "deleteAccount": {
       "action": "Konto löschen",
-      "actionSub": "Dein Terminion-Cloud-Konto und seine Daten endgültig löschen",
-      "title": "Dein Terminion-Konto löschen?",
-      "message": "Damit werden dein Cloud-Konto, dein verschlüsselter Tresor und alle Daten der Cloud-Synchronisierung endgültig vom Terminion-Server gelöscht. Außerdem verlässt du alle Teams, in denen du Mitglied bist. Das lässt sich nicht rückgängig machen.",
+      "actionSub": "Dein Terma-Cloud-Konto und seine Daten endgültig löschen",
+      "title": "Dein Terma-Konto löschen?",
+      "message": "Damit werden dein Cloud-Konto, dein verschlüsselter Tresor und alle Daten der Cloud-Synchronisierung endgültig vom Terma-Server gelöscht. Außerdem verlässt du alle Teams, in denen du Mitglied bist. Das lässt sich nicht rückgängig machen.",
       "deviceNote": "Danach wird dieses Gerät abgemeldet und seine lokale Kopie deiner Hosts, Schlüssel und Snippets gelöscht, wie beim Abmelden. Kopien auf deinen anderen Geräten werden nicht aus der Ferne entfernt.",
       "subscriptionNote": "Dein Abo wird zusammen mit deinem Konto gekündigt: es verlängert sich nicht, und dir wird nichts mehr berechnet.",
       "typeToConfirm": "Gib {{target}} zur Bestätigung ein",
       "confirm": "Konto löschen",
       "deleting": "Wird gelöscht…",
       "deletedTitle": "Konto gelöscht",
-      "deleted": "Dein Terminion-Konto wurde gelöscht.",
+      "deleted": "Dein Terma-Konto wurde gelöscht.",
       "failed": "Dein Konto konnte nicht gelöscht werden (Fehler {{status}}). Versuche es später erneut oder wende dich an den Support.",
       "ownsTeamWithMembers": "Du bist der einzige Inhaber eines Teams, das noch andere Mitglieder hat ({{teams}}). Mach ein anderes Mitglied zum Inhaber, entferne die Mitglieder oder lösche das Team und versuche es dann erneut.",
       "subscriptionCancelFailed": "Dein Abo konnte nicht gekündigt werden, deshalb wurde dein Konto nicht gelöscht. Versuche es in ein paar Minuten erneut oder wende dich an den Support."
@@ -51,11 +51,11 @@
           "phone": "Telefon",
           "new": "neu",
           "encrypted": "verschlüsselt",
-          "caption": "Synchronisierung in Echtzeit über Terminion Cloud · Ende-zu-Ende-verschlüsselt, ohne Einrichtung"
+          "caption": "Synchronisierung in Echtzeit über Terma Cloud · Ende-zu-Ende-verschlüsselt, ohne Einrichtung"
         }
       },
       "teams": {
-        "title": "Hol dein Team zu Terminion",
+        "title": "Hol dein Team zu Terma",
         "titleTeam": "Mit Teams teilst du das mit Kollegen",
         "body": "Teile Hosts, Schlüssel und Live-Terminals mit deinen Kollegen. Ende-zu-Ende-verschlüsselt, in Echtzeit synchronisiert. 14 Tage kostenlos.",
         "benefits": {
@@ -294,13 +294,13 @@
     },
     "vaultHistory": {
       "title": "Tresorverlauf",
-      "subtitle": "Verschlüsselte Versionen in Terminion Cloud · letzte 30 Tage",
+      "subtitle": "Verschlüsselte Versionen in Terma Cloud · letzte 30 Tage",
       "settingsSub": "Gelöschte oder geänderte Hosts, Schlüssel und Snippets der letzten 30 Tage wiederherstellen",
       "close": "Schließen",
       "today": "Heute",
       "yesterday": "Gestern",
       "older": "Älter",
-      "mobileSubtitle": "Terminion Cloud · 30 Tage",
+      "mobileSubtitle": "Terma Cloud · 30 Tage",
       "whenTitle": "{{day}}, {{time}}",
       "spanToToday": "{{day}} um {{time}} → heute",
       "spanToNow": "{{day}} um {{time}} → jetzt",
@@ -322,7 +322,7 @@
       "confirmBody": "Alle deine Geräte werden aktualisiert. Du kannst es im Verlauf rückgängig machen.",
       "cancel": "Abbrechen",
       "restore": "Wiederherstellen",
-      "empty": "Noch keine Versionen. Terminion Cloud speichert bei jeder Synchronisierung des Tresors eine.",
+      "empty": "Noch keine Versionen. Terma Cloud speichert bei jeder Synchronisierung des Tresors eine.",
       "unreadable": "Diese Version wurde mit einem Schlüssel verschlüsselt, den dieses Gerät nicht mehr hat, und kann daher nicht angezeigt werden.",
       "noChanges": "Seit dieser Version hat sich nichts geändert.",
       "loadFailed": "Tresorverlauf konnte nicht geladen werden: {{error}}",

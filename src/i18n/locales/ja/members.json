@@ -112,7 +112,7 @@
     "convert": {
       "title": "「{{vault}}」を他のユーザーと共有しますか？",
       "body": "プライベート保管庫がチーム保管庫に変わります。中身はすべてそのまま移行されるため、追加したユーザーにも表示されます。",
-      "offlineWarning": "Terminion が同期サーバーに接続できる間のみ開けます。オフラインでは利用できません。",
+      "offlineWarning": "Terma が同期サーバーに接続できる間のみ開けます。オフラインでは利用できません。",
       "keyCustody": "追加した全員に鍵のコピーが渡されます。後から削除しても、渡した鍵は取り戻せません。",
       "change": "後からプライベートに戻すこともできます。その場合、全員のアクセスは失われますが、すでに渡されたコピーは取り戻せません。",
       "cancel": "キャンセル",
@@ -249,7 +249,7 @@
       "copyInviteLink": "招待リンクをコピー",
       "revoke": "招待を取り消す",
       "remove": "保管庫から削除",
-      "inviteLinkCopied": "招待リンクをコピーしました — Terminion で招待が開きます。"
+      "inviteLinkCopied": "招待リンクをコピーしました — Terma で招待が開きます。"
     },
     "cta": {
       "signInTitle": "Teams 機能を使うにはサインインしてください",
@@ -324,7 +324,7 @@
     },
     "enrollment": {
       "title": "デバイス登録",
-      "explainer": "Ansible や MDM で Terminion を展開するための、会社共通のトークンです。これを使った人は {{team}} への参加を申請します。",
+      "explainer": "Ansible や MDM で Terma を展開するための、会社共通のトークンです。これを使った人は {{team}} への参加を申請します。",
       "domainsLabel": "許可するメールドメイン",
       "domainPlaceholder": "ドメインを追加",
       "removeDomain": "{{domain}} を削除",
@@ -391,7 +391,7 @@
         "forbidden": "デバイス登録を管理する権限がありません。"
       },
       "copyLink": "リンクをコピー",
-      "copyLinkTitle": "この登録を Terminion で開くリンクをコピー"
+      "copyLinkTitle": "この登録を Terma で開くリンクをコピー"
     },
     "offboarding": {
       "removeTitle_one": "{{names}} をこのチームから削除しますか？",
@@ -424,7 +424,7 @@
       "maxLabel": "ロックまでの最長時間",
       "forceVault": "「保管庫をロック」を必須にする",
       "forceVaultDesc": "メンバーは「画面をロック」を選べないため、ロック時には必ずメモリから保管庫の鍵が削除されます。",
-      "immediateVaultWarning": "「すぐに」と「保管庫をロック」の組み合わせでは、メンバーが Terminion を少しでも離れるたびに、開いているセッションが閉じられます。",
+      "immediateVaultWarning": "「すぐに」と「保管庫をロック」の組み合わせでは、メンバーが Terma を少しでも離れるたびに、開いているセッションが閉じられます。",
       "appliesToAll": "あなたを含むすべてのメンバーに適用されます。",
       "requireTpm": "Windows Hello に TPM を必須にする",
       "requireTpmDesc": "Windows のメンバーは、Windows Hello のキーがデバイスの TPM に保持されている場合にのみ、Windows Hello で保管庫のロックを解除できます。他のプラットフォームには影響しません。",
@@ -510,7 +510,7 @@
     },
     "devicePolicy": {
       "title": "デバイスポリシー",
-      "empty": "全メンバーの Terminion の設定をロックします。policy.json と同じ形式を使用します。",
+      "empty": "全メンバーの Terma の設定をロックします。policy.json と同じ形式を使用します。",
       "locked_one": "{{count}} 件ロック",
       "locked_other": "{{count}} 件ロック",
       "limited_one": "{{count}} 件制限",
@@ -524,7 +524,7 @@
       "export": "エクスポート",
       "clear": "クリア",
       "lapsed": "ポリシーのインポートには Business が必要です。",
-      "olderVersions": "古いバージョンの Terminion では、アプリロックの設定のみ適用されます。",
+      "olderVersions": "古いバージョンの Terma では、アプリロックの設定のみ適用されます。",
       "loadFailed": "デバイスポリシーを読み込めませんでした。",
       "rangeMin": "最小 {{value}}",
       "rangeMax": "最大 {{value}}",
@@ -533,12 +533,12 @@
       "fixErrors_one": "ファイル内の {{count}} 件のエラーを修正して、もう一度インポートしてください。警告があっても保存はできます。",
       "fixErrors_other": "ファイル内の {{count}} 件のエラーを修正して、もう一度インポートしてください。警告があっても保存はできます。",
       "warningsOnly": "警告があっても保存はできます。",
-      "replaces": "保存すると、全メンバーの Terminion のチームポリシーが置き換えられます。",
+      "replaces": "保存すると、全メンバーの Terma のチームポリシーが置き換えられます。",
       "save": "ポリシーを保存",
       "saving": "チームポリシーを保存しています…",
       "saved": "チームポリシーを保存しました",
       "clearTitle": "チームポリシーをクリアしますか？",
-      "clearMessage": "全メンバーの Terminion が、それぞれの設定に戻ります。上記のアプリロックの制限も削除されます。",
+      "clearMessage": "全メンバーの Terma が、それぞれの設定に戻ります。上記のアプリロックの制限も削除されます。",
       "clearConfirm": "ポリシーをクリア",
       "clearing": "チームポリシーをクリアしています…",
       "cleared": "チームポリシーをクリアしました",
@@ -548,9 +548,9 @@
         "unknownKey": "はこのバージョンでは不明です。新しいアプリで使われている可能性があります",
         "type": "に、この設定では使えない値があります",
         "range": "に、この設定では使えない範囲があります",
-        "newerVersion": "このファイルには、新しいバージョンの Terminion が必要です",
+        "newerVersion": "このファイルには、新しいバージョンの Terma が必要です",
         "file": "このファイルは有効な policy.json ではありません",
-        "plainTimeout": "は新しい Terminion バージョンでのみ適用されます。古いバージョンでは最大値が必要です: {{example}}"
+        "plainTimeout": "は新しい Terma バージョンでのみ適用されます。古いバージョンでは最大値が必要です: {{example}}"
       }
     },
     "joinRequests": {

@@ -237,7 +237,7 @@
     "myDevices": {
       "title": "マイデバイス",
       "fileAccessOff": "このデバイスではファイルアクセスがオフです",
-      "needsAccount": "デバイス間のファイルアクセスには、Terminion アカウントが必要です。",
+      "needsAccount": "デバイス間のファイルアクセスには、Terma アカウントが必要です。",
       "offlineSeen": "オフライン · 最終確認 {{ago}}",
       "offline": "オフライン",
       "routeChip": "{{route}} · {{ms}} ms",

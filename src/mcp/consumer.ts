@@ -187,7 +187,7 @@ export const MCP_TEXT = {
       + "immediately; your own client is responsible for approval.",
     plugin_install:
       "Install a plugin from the marketplace catalog by id. Runs immediately; your own client is "
-      + "responsible for approval. The plugin's code then runs inside Terminion with the permissions "
+      + "responsible for approval. The plugin's code then runs inside Terma with the permissions "
       + "its manifest declares — call marketplace_search first and read them.",
     plugin_uninstall:
       "Remove an installed plugin. Runs immediately; your own client is responsible for approval. "

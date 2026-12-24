@@ -230,12 +230,12 @@
       "selectAll": "Select all",
       "selectNone": "Clear",
       "error": {
-        "unsupportedCatalog": "This snippet catalogue is in a format this version of Terminion doesn’t understand. Try updating the app."
+        "unsupportedCatalog": "This snippet catalogue is in a format this version of Terma doesn’t understand. Try updating the app."
       }
     },
     "deepLinkInstall": {
       "title": "Install these snippets?",
-      "body": "This link installs snippets from the Terminion community catalogue. Snippets are shell commands that run on your hosts when you use them.",
+      "body": "This link installs snippets from the Terma community catalogue. Snippets are shell commands that run on your hosts when you use them.",
       "summary": "{{name}} by {{author}} — {{count}} snippets",
       "unknownAuthor": "an unnamed author",
       "destination": "They will be added to the {{vault}} vault.",
@@ -286,7 +286,7 @@
         "noPassword": "{{targets}}: no sudo password saved.",
         "atPrompt": "{{targets}}: no command is running, so nothing is asking for a password."
       },
-      "unknown": "{{targets}}: shell integration is off, so Terminion can't tell whether sudo is asking. Send only if it is.",
+      "unknown": "{{targets}}: shell integration is off, so Terma can't tell whether sudo is asking. Send only if it is.",
       "sendAnyway": "Send anyway",
       "mixed": "\"{{name}}\" was not run: {{variable}} only works as the whole snippet, run from a terminal."
     }

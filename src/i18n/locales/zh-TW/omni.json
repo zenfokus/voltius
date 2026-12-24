@@ -139,7 +139,7 @@
       "terminalOutputCopied": "已複製終端機輸出",
       "databaseTool": "資料庫：{{tool}}",
       "vaultHistory": "保險庫歷史",
-      "vaultHistoryNeedsCloud": "保險庫歷史需要 Terminion Cloud 帳戶",
+      "vaultHistoryNeedsCloud": "保險庫歷史需要 Terma Cloud 帳戶",
       "recentlyDeleted": "最近刪除"
     },
     "dialogLabel": "指令面板",

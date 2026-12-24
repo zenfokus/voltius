@@ -341,13 +341,13 @@
           "desc": "Abre o seu cofre na inicialização sem pedir a senha. Enquanto esta opção estiver ativada, a senha fica guardada no chaveiro do sistema deste dispositivo, onde, no Linux e no Windows, outros programas executados com a sua conta podem lê-la. Desative para digitá-la a cada inicialização.",
           "enableTitle": "Lembrar sua senha mestra",
           "enableBody": "Digite sua senha mestra para guardá-la no chaveiro do sistema deste dispositivo.",
-          "systemAuthNeedsIt": "Requer \"Lembrar senha mestra\" neste dispositivo. Sem isso, o Terminion pede sua senha mestra na inicialização e depois que o cofre é bloqueado; só a tela de bloqueio abre com a autenticação do sistema.",
+          "systemAuthNeedsIt": "Requer \"Lembrar senha mestra\" neste dispositivo. Sem isso, o Terma pede sua senha mestra na inicialização e depois que o cofre é bloqueado; só a tela de bloqueio abre com a autenticação do sistema.",
           "removeFailed": "Não foi possível remover a senha mestra guardada do chaveiro do sistema.",
           "storeFailed": "Não foi possível guardar a senha mestra no chaveiro do sistema."
         },
         "title": "Segurança da sessão",
         "autoLockLabel": "Bloqueio automático após inatividade",
-        "autoLockDesc": "Bloqueia o Terminion após esse período de inatividade, ou assim que você sai do aplicativo.",
+        "autoLockDesc": "Bloqueia o Terma após esse período de inatividade, ou assim que você sai do aplicativo.",
         "timeout": {
           "never": "Nunca",
           "5min": "5 minutos",
@@ -364,8 +364,8 @@
           "label": "Ao bloquear",
           "vault": "Bloquear cofre (fechar sessões)",
           "screen": "Bloquear tela (manter sessões em execução)",
-          "vaultDesc": "Remove a chave do cofre da memória. As sessões abertas fecham e o Terminion recarrega.",
-          "screenDesc": "Cobre o Terminion enquanto sessões, encaminhamentos de portas e transferências continuam em execução."
+          "vaultDesc": "Remove a chave do cofre da memória. As sessões abertas fecham e o Terma recarrega.",
+          "screenDesc": "Cobre o Terma enquanto sessões, encaminhamentos de portas e transferências continuam em execução."
         },
         "systemAuth": {
           "toggle": "Desbloquear com autenticação do sistema",
@@ -380,7 +380,7 @@
           "keyProtection": {
             "hardware": "Vinculada ao TPM deste dispositivo.",
             "software": "Vinculada ao Windows Hello. Este dispositivo não tem um TPM utilizável, por isso o Windows guarda a chave em software.",
-            "unknown": "Vinculada ao Windows Hello. O Terminion não conseguiu verificar se o TPM guarda a chave."
+            "unknown": "Vinculada ao Windows Hello. O Terma não conseguiu verificar se o TPM guarda a chave."
           },
           "bindNow": "Vincular agora",
           "tpmRequired": "Sua equipe exige uma chave do Windows Hello protegida pelo TPM; a chave deste dispositivo é mantida em software.",
@@ -399,10 +399,10 @@
           }
         },
         "needsSystemAuth": "Ative a autenticação do sistema para bloquear uma conta sem senha mestra.",
-        "immediateVaultWarning": "Com Bloquear cofre, sair do Terminion, mesmo brevemente, fecha suas sessões abertas. Bloquear tela mantém as sessões em execução.",
+        "immediateVaultWarning": "Com Bloquear cofre, sair do Terma, mesmo brevemente, fecha suas sessões abertas. Bloquear tela mantém as sessões em execução.",
         "policy": {
           "timeout": "Definido por {{teams}}: no máximo {{duration}}.",
-          "timeoutImmediately": "Definido por {{teams}}: bloquear assim que você sair do Terminion.",
+          "timeoutImmediately": "Definido por {{teams}}: bloquear assim que você sair do Terma.",
           "vault": "Definido por {{teams}}: Bloquear cofre é obrigatório."
         }
       },
@@ -462,7 +462,7 @@
         "errorSamePassword": "A nova senha deve ser diferente da atual",
         "successMsg": "Senha alterada com sucesso.",
         "successNote": "Você continua conectado. Os itens do seu cofre não foram alterados.",
-        "deviceUnlockDropped": "O {{method}} não pode mais desbloquear o Terminion neste dispositivo: não foi possível salvar a nova senha. Desbloqueie uma vez com sua senha mestra para reativá-lo.",
+        "deviceUnlockDropped": "O {{method}} não pode mais desbloquear o Terma neste dispositivo: não foi possível salvar a nova senha. Desbloqueie uma vez com sua senha mestra para reativá-lo.",
         "done": "Concluído",
         "changing": "Alterando…",
         "changeBtn": "Alterar senha"
@@ -511,7 +511,7 @@
         "subOff": "Pedir um código ou uma passkey ao entrar em um novo dispositivo",
         "subOn": "Ativada. Entrar em um novo dispositivo pede uma segunda etapa",
         "intro": "Depois da sua senha mestra, entrar em um novo dispositivo pedirá uma segunda etapa. Escolha uma; você pode adicionar a outra depois.",
-        "introDevices": "Ativar isso desconecta seus outros dispositivos. Eles precisam de uma versão recente do Terminion para entrar novamente.",
+        "introDevices": "Ativar isso desconecta seus outros dispositivos. Eles precisam de uma versão recente do Terma para entrar novamente.",
         "continue": "Continuar",
         "scan": "Escaneie isto com seu aplicativo autenticador, ou digite a chave abaixo nele.",
         "qrLabel": "Código QR para seu aplicativo autenticador",
@@ -539,7 +539,7 @@
         "passkey": "Passkey",
         "passkeys": "Passkeys",
         "passkeySub": "Impressão digital, rosto ou uma chave de segurança, pelo seu navegador",
-        "passkeyIntro": "O Terminion abre seu navegador para criar a passkey e depois traz você de volta aqui.",
+        "passkeyIntro": "O Terma abre seu navegador para criar a passkey e depois traz você de volta aqui.",
         "passkeyName": "Nome, por exemplo Notebook",
         "passkeyCreate": "Continuar no navegador",
         "passkeyAdd": "Adicionar uma passkey",
@@ -559,7 +559,7 @@
       },
       "lockVault": {
         "label": "Bloquear agora",
-        "sub": "Bloqueia o Terminion com a ação escolhida acima"
+        "sub": "Bloqueia o Terma com a ação escolhida acima"
       },
       "signOut": {
         "label": "Sair da conta na nuvem",
@@ -632,7 +632,7 @@
           "mdm": "Configuração gerenciada (MDM)",
           "auditLogs": "Registros de auditoria locais",
           "cloudSync": "Sincronização em nuvem, mesmo quando seus dispositivos nunca estão online ao mesmo tempo",
-          "cloudBackup": "Backup criptografado no Terminion Cloud",
+          "cloudBackup": "Backup criptografado no Terma Cloud",
           "crossDeviceSessions": "Sessões entre dispositivos",
           "unlimitedVaults": "Cofres privados ilimitados",
           "terminalSharing_one": "Compartilhamento de terminal: 1 sessão, 1 convidado",
@@ -669,10 +669,10 @@
       }
     },
     "diagnostics": {
-      "intro": "Problemas com o Terminion? Crie um relatório e envie ao desenvolvedor — isso ajuda a rastrear bugs difíceis de reproduzir.",
+      "intro": "Problemas com o Terma? Crie um relatório e envie ao desenvolvedor — isso ajuda a rastrear bugs difíceis de reproduzir.",
       "troubleshootingTitle": "Solução de problemas",
       "verboseLabel": "Log detalhado (esta sessão)",
-      "verboseSub": "Registra detalhes extras para ajudar a diagnosticar problemas. Volta ao normal quando você reinicia o Terminion.",
+      "verboseSub": "Registra detalhes extras para ajudar a diagnosticar problemas. Volta ao normal quando você reinicia o Terma.",
       "verboseHint": "O log detalhado está ativado. Para capturar o problema:\n1. Reproduza o problema agora\n2. Volte e crie um relatório de bug",
       "reportTitle": "Relatório de bug",
       "createButton": "Criar relatório de bug",
@@ -680,7 +680,7 @@
       "createdButton": "Relatório salvo",
       "reportSub": "Inclui logs do aplicativo e informações do sistema. Nunca inclui suas senhas, chaves ou conteúdo do terminal.",
       "whatsIncluded": "O que está incluído?",
-      "includedBody": "Incluído:\n• Logs do aplicativo (o que o Terminion estava fazendo, com valores sensíveis removidos)\n• Versão do aplicativo, sistema operacional e plugins ativos\nNÃO incluído:\n• Senhas, conteúdo do cofre ou chaves privadas\n• Saída do terminal ou qualquer coisa que você digitou\nO relatório é salvo no seu computador. Nada é enviado automaticamente — você escolhe onde compartilhá-lo.",
+      "includedBody": "Incluído:\n• Logs do aplicativo (o que o Terma estava fazendo, com valores sensíveis removidos)\n• Versão do aplicativo, sistema operacional e plugins ativos\nNÃO incluído:\n• Senhas, conteúdo do cofre ou chaves privadas\n• Saída do terminal ou qualquer coisa que você digitou\nO relatório é salvo no seu computador. Nada é enviado automaticamente — você escolhe onde compartilhá-lo.",
       "toastSaved": "Relatório salvo — {{name}}",
       "toastError": "Não foi possível criar o relatório: {{reason}}",
       "toastGenericError": "Algo deu errado."
@@ -688,8 +688,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "Só no desktop: os clientes MCP acessam o Terminion por um socket local no seu computador.",
-        "sub": "Permite que clientes MCP locais (como o Claude Code) executem comandos, leiam, gravem e excluam arquivos em todos os hosts do seu cofre e neste computador, criem, alterem ou excluam conexões, chaves e identidades salvas, executem seus snippets salvos nesses hosts, autorizem chaves de host SSH, leiam os comandos que você digitou, vejam, cancelem ou repitam suas transferências de arquivos, vejam quais dos seus hosts salvos estão acessíveis, reorganizem suas abas de terminal e painéis divididos, gerenciem a associação e os convites da sua equipe, compartilhem suas sessões de terminal com sua equipe ou transfiram o controle delas, leiam e alterem todas as configurações deste aplicativo e leiam sua assinatura, por meio de um socket privado. A aprovação acontece nesse cliente, não no Terminion. Desativado por padrão. Também pode instalar, atualizar e remover plugins, e exportar ou importar seus objetos salvos.",
+        "desktopOnly": "Só no desktop: os clientes MCP acessam o Terma por um socket local no seu computador.",
+        "sub": "Permite que clientes MCP locais (como o Claude Code) executem comandos, leiam, gravem e excluam arquivos em todos os hosts do seu cofre e neste computador, criem, alterem ou excluam conexões, chaves e identidades salvas, executem seus snippets salvos nesses hosts, autorizem chaves de host SSH, leiam os comandos que você digitou, vejam, cancelem ou repitam suas transferências de arquivos, vejam quais dos seus hosts salvos estão acessíveis, reorganizem suas abas de terminal e painéis divididos, gerenciem a associação e os convites da sua equipe, compartilhem suas sessões de terminal com sua equipe ou transfiram o controle delas, leiam e alterem todas as configurações deste aplicativo e leiam sua assinatura, por meio de um socket privado. A aprovação acontece nesse cliente, não no Terma. Desativado por padrão. Também pode instalar, atualizar e remover plugins, e exportar ou importar seus objetos salvos.",
         "running": "Em execução",
         "quickSetup": {
           "title": "Configuração rápida",
@@ -709,7 +709,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "Execute isto uma vez para registrar o Terminion no Claude Code. O servidor precisa estar habilitado acima para que um cliente se conecte.",
+            "claudeCode": "Execute isto uma vez para registrar o Terma no Claude Code. O servidor precisa estar habilitado acima para que um cliente se conecte.",
             "mcpServers": "Adicione este bloco ao claude_desktop_config.json (Claude Desktop) ou .cursor/mcp.json (Cursor, Cline, Windsurf). O servidor precisa estar habilitado acima para que um cliente se conecte.",
             "vscode": "Adicione este bloco ao .vscode/mcp.json. O VS Code usa \"servers\", não \"mcpServers\" — colar um bloco no estilo do Cursor aqui não carrega nada silenciosamente.",
             "opencode": "Adicione este bloco ao opencode.json (projeto) ou ~/.config/opencode/opencode.json (global)."
@@ -752,8 +752,8 @@
           "apply": "Aplicar",
           "later": "Depois",
           "applyFailed": "Não foi possível aplicar {{count}} entradas. Elas continuam na lista.",
-          "removed": "Removida do {{manager}}. Desvincular? A cópia no Terminion continua.",
-          "conflict": "Alterado também no Terminion",
+          "removed": "Removida do {{manager}}. Desvincular? A cópia no Terma continua.",
+          "conflict": "Alterado também no Terma",
           "fields": {
             "username": "Usuário",
             "password": "Senha",
@@ -772,7 +772,7 @@
         "pluginInstallReview": "Desativa a tela de consentimento mostrada antes de instalar um plugin. Um plugin que pede uma permissão sensível ainda a mostrará.",
         "sessionTimeout": "Desativa ou aumenta o bloqueio automático.",
         "lockAction": "Muda o bloqueio para um bloqueio de tela que mantém a chave do cofre na memória.",
-        "systemAuthUnlock": "Permite que o login do dispositivo desbloqueie o Terminion, mantendo a chave do cofre no chaveiro do sistema enquanto bloqueado."
+        "systemAuthUnlock": "Permite que o login do dispositivo desbloqueie o Terma, mantendo a chave do cofre no chaveiro do sistema enquanto bloqueado."
       }
     },
     "about": {
@@ -792,7 +792,7 @@
       },
       "autoDownload": {
         "title": "Baixar atualizações automaticamente",
-        "desc": "Baixar novas versões em segundo plano. O Terminion as verifica de qualquer forma."
+        "desc": "Baixar novas versões em segundo plano. O Terma as verifica de qualquer forma."
       },
       "whatsNew": {
         "title": "Mostrar novidades após atualizações",
@@ -809,7 +809,7 @@
       "reportBug": "Relatar um bug"
     },
     "sync": {
-      "voltiusCloud": "Terminion Cloud",
+      "voltiusCloud": "Terma Cloud",
       "local": {
         "pairSub": "Sincronize com outro dispositivo da sua rede, sem conta.",
         "title": "Sincronização local",
@@ -838,7 +838,7 @@
       },
       "notConnected": {
         "title": "Sem login",
-        "sub": "O Terminion Cloud mantém seus dispositivos sincronizados mesmo quando não estão online ao mesmo tempo, com um backup criptografado. Com uma conta gratuita, seus dispositivos são pareados automaticamente.",
+        "sub": "O Terma Cloud mantém seus dispositivos sincronizados mesmo quando não estão online ao mesmo tempo, com um backup criptografado. Com uma conta gratuita, seus dispositivos são pareados automaticamente.",
         "signIn": "Entrar"
       },
       "providersTitle": "Plugins de sincronização",
@@ -916,9 +916,9 @@
           "unreadable": "A cópia está danificada e não pode ser lida"
         },
         "hint": {
-          "unavailable": "Geralmente é temporário. O Terminion tenta de novo na próxima sincronização.",
-          "undecryptable": "Esse dispositivo talvez ainda use uma chave de cofre antiga. Abra o Terminion nele para enviar uma nova cópia, ou remova-o aqui se não o usa mais.",
-          "unreadable": "Abra o Terminion nesse dispositivo para enviar uma nova cópia, ou remova-o aqui se não o usa mais."
+          "unavailable": "Geralmente é temporário. O Terma tenta de novo na próxima sincronização.",
+          "undecryptable": "Esse dispositivo talvez ainda use uma chave de cofre antiga. Abra o Terma nele para enviar uma nova cópia, ou remova-o aqui se não o usa mais.",
+          "unreadable": "Abra o Terma nesse dispositivo para enviar uma nova cópia, ou remova-o aqui se não o usa mais."
         },
         "changed": "Alterado {{time}}",
         "lastSynced": "Lido {{time}}",
@@ -1105,11 +1105,11 @@
       },
       "deepLinkInstall": {
         "title": "Instalar este plugin?",
-        "body": "Este link instala um plugin. Um plugin executa código dentro do Terminion com as permissões listadas abaixo.",
+        "body": "Este link instala um plugin. Um plugin executa código dentro do Terma com as permissões listadas abaixo.",
         "summary": "{{name}} {{version}} por {{author}}",
         "source": "Do catálogo {{source}}.",
         "action": "Instalar",
-        "failed": "Este link não indica um plugin que o Terminion possa instalar"
+        "failed": "Este link não indica um plugin que o Terma possa instalar"
       },
       "permissionModal": {
         "installTitle": "Instalar {{name}}?",
@@ -1143,7 +1143,7 @@
           "hostExec": { "label": "Executar qualquer comando nos seus hosts", "description": "Executar qualquer comando, como você, em qualquer host aberto e neste computador, e ler a saída. É acesso total ao shell: pode ler segredos, alterar configurações e destruir dados permanentemente." },
           "audit": { "label": "Registrar eventos de auditoria", "description": "Adicionar entradas ao seu registro de auditoria descrevendo o que ele fez. Para um host em um cofre de equipe, essas entradas também são enviadas ao servidor dessa equipe." },
           "auditRead": { "label": "Ler o registro de atividades", "description": "Ler o registro de atividades deste dispositivo, incluindo quais hosts foram acessados, quais arquivos foram tocados e o que outros plugins fizeram. Quando uma equipe é indicada, também lê o log do lado do servidor dessa equipe — a atividade de todos os membros." },
-          "mcpContribute": { "label": "Expor ferramentas a agentes de IA externos", "description": "Permite que este plugin adicione seus próprios comandos ao servidor MCP do Terminion, para que qualquer agente de IA externo que você tenha conectado possa executá-los — usando as próprias permissões deste plugin." },
+          "mcpContribute": { "label": "Expor ferramentas a agentes de IA externos", "description": "Permite que este plugin adicione seus próprios comandos ao servidor MCP do Terma, para que qualquer agente de IA externo que você tenha conectado possa executá-los — usando as próprias permissões deste plugin." },
           "vaultsRead": { "label": "Ver seus cofres", "description": "Ver os nomes dos seus cofres, incluindo cofres de equipe, e como estão organizados." },
           "vaultsWrite": { "label": "Criar e excluir cofres", "description": "Criar, renomear e excluir seus cofres. Excluir um cofre pode excluir tudo o que está nele." },
           "foldersRead": { "label": "Ver suas pastas", "description": "Ver as pastas em que você organiza hosts, chaves, encaminhamentos de portas e snippets." },
@@ -1180,7 +1180,7 @@
           "settingsRead": { "label": "Ler as configurações do aplicativo", "description": "Ver cada configuração deste aplicativo e seu valor atual." },
           "settingsWrite": { "label": "Alterar as configurações do aplicativo", "description": "Alterar qualquer configuração deste aplicativo, incluindo as que desativam uma proteção." },
           "accountRead": { "label": "Ler sua assinatura", "description": "Ver seu plano, status do teste, assentos e estado da cobrança." },
-          "pluginsManage": { "label": "Gerenciar plugins", "description": "Instalar, atualizar, remover, habilitar e desabilitar plugins, e adicionar fontes de marketplace. Um plugin instalado executa código dentro do Terminion com as permissões que declara." },
+          "pluginsManage": { "label": "Gerenciar plugins", "description": "Instalar, atualizar, remover, habilitar e desabilitar plugins, e adicionar fontes de marketplace. Um plugin instalado executa código dentro do Terma com as permissões que declara." },
           "importExportRead": { "label": "Exportar seus dados", "description": "Exportar conexões, identidades, chaves SSH, snippets e regras de encaminhamento de portas. Pacotes contendo senhas ou chaves privadas só podem ser exportados criptografados." },
           "importExportWrite": { "label": "Importar dados", "description": "Importar conexões, identidades, chaves SSH, snippets e regras de encaminhamento de portas para um cofre. Os itens existentes nunca são substituídos." },
           "databaseRead": { "label": "Ver as suas bases de dados abertas", "description": "Listar os separadores de base de dados abertos e ler os seus esquemas: tabelas, vistas e tipos de coluna. Nunca lê os dados das tabelas." },
@@ -1203,7 +1203,7 @@
     "devices": {
       "fileAccess": {
         "title": "Acesso a ficheiros",
-        "enable": { "title": "Permitir que os meus dispositivos abram ficheiros neste computador", "desc": "Os seus outros dispositivos Terminion podem navegar nas pastas abaixo através de SFTP. Desativado por predefinição." },
+        "enable": { "title": "Permitir que os meus dispositivos abram ficheiros neste computador", "desc": "Os seus outros dispositivos Terma podem navegar nas pastas abaixo através de SFTP. Desativado por predefinição." },
         "folders": "Pastas partilhadas",
         "addFolder": "Adicionar pasta",
         "noFolders": "Adicione uma pasta para a partilhar com os seus dispositivos.",
@@ -1277,9 +1277,9 @@
     "hosts": {
       "sshLinks": {
         "title": "Links ssh://",
-        "toggle": "Abrir links ssh:// com o Terminion",
-        "desc": "Links como ssh://user@host:22 abrem a conexão rápida já preenchida; você ainda clica em Conectar. Desativar remove o Terminion como manipulador da sua conta de usuário.",
-        "overridden": "O Windows envia links ssh:// para outro app que você escolheu em Configurações › Aplicativos › Aplicativos padrão. Redefina essa escolha lá para que o Terminion os abra.",
+        "toggle": "Abrir links ssh:// com o Terma",
+        "desc": "Links como ssh://user@host:22 abrem a conexão rápida já preenchida; você ainda clica em Conectar. Desativar remove o Terma como manipulador da sua conta de usuário.",
+        "overridden": "O Windows envia links ssh:// para outro app que você escolheu em Configurações › Aplicativos › Aplicativos padrão. Redefina essa escolha lá para que o Terma os abra.",
         "unsupported": {
           "store": "A versão da Microsoft Store não pode abrir links ssh://: o Windows não deixa apps da Store mudarem essa configuração. O instalador de voltius.app pode.",
           "platform": "Não disponível no macOS."
@@ -1350,14 +1350,14 @@
       },
       "persistentSessions": {
         "title": "Sessões persistentes",
-        "desc": "Mantenha seu shell e os processos em execução vivos entre desconexões envolvendo o shell remoto no tmux (recorre ao screen). Requer tmux ou screen no host. Pode ser substituído por host, em Avançado nas configurações da conexão. Se o host não tiver tmux, o Terminion pode instalar o seu próprio (sem root) pelas configurações do host."
+        "desc": "Mantenha seu shell e os processos em execução vivos entre desconexões envolvendo o shell remoto no tmux (recorre ao screen). Requer tmux ou screen no host. Pode ser substituído por host, em Avançado nas configurações da conexão. Se o host não tiver tmux, o Terma pode instalar o seu próprio (sem root) pelas configurações do host."
       },
       "tmuxAutoUpdate": {
-        "title": "Atualizar o tmux do Terminion automaticamente",
-        "desc": "Nos hosts onde o Terminion instalou o tmux, instala novas versões quando você se conecta. Sessões em execução mantêm sua versão até terminarem. Cada download é verificado com o checksum incluído nesta versão do Terminion. Desative para atualizar apenas pelas configurações do host."
+        "title": "Atualizar o tmux do Terma automaticamente",
+        "desc": "Nos hosts onde o Terma instalou o tmux, instala novas versões quando você se conecta. Sessões em execução mantêm sua versão até terminarem. Cada download é verificado com o checksum incluído nesta versão do Terma. Desative para atualizar apenas pelas configurações do host."
       },
       "voltiusTmux": {
-        "title": "tmux instalado pelo Terminion",
+        "title": "tmux instalado pelo Terma",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "{{pin}} disponível",
         "stillUsed_one": "{{old}} ainda usado por {{count}} sessão, removido quando terminar",
@@ -1390,7 +1390,7 @@
       "sshConfig": {
         "switch": {
           "title": "Sincronizar continuamente a partir de ~/.ssh/config",
-          "desc": "Os hosts do seu config são criados e mantidos atualizados no Terminion, em todos os seus computadores. Útil quando uma ferramenta escreve o config (gcloud, MDM…)."
+          "desc": "Os hosts do seu config são criados e mantidos atualizados no Terma, em todos os seus computadores. Útil quando uma ferramenta escreve o config (gcloud, MDM…)."
         },
         "vault": {
           "title": "Cofre",
@@ -1406,9 +1406,9 @@
         },
         "off": {
           "title": "Desativar a sincronização contínua?",
-          "message_one": "O host gerenciado permanece no Terminion e se torna um host normal: ele deixa de seguir ~/.ssh/config, em todos os seus computadores.",
-          "message_many": "Os {{count}} hosts gerenciados permanecem no Terminion e se tornam hosts normais: eles deixam de seguir ~/.ssh/config, em todos os seus computadores.",
-          "message_other": "Os {{count}} hosts gerenciados permanecem no Terminion e se tornam hosts normais: eles deixam de seguir ~/.ssh/config, em todos os seus computadores.",
+          "message_one": "O host gerenciado permanece no Terma e se torna um host normal: ele deixa de seguir ~/.ssh/config, em todos os seus computadores.",
+          "message_many": "Os {{count}} hosts gerenciados permanecem no Terma e se tornam hosts normais: eles deixam de seguir ~/.ssh/config, em todos os seus computadores.",
+          "message_other": "Os {{count}} hosts gerenciados permanecem no Terma e se tornam hosts normais: eles deixam de seguir ~/.ssh/config, em todos os seus computadores.",
           "confirm": "Desativar"
         },
         "dialog": {
@@ -1526,7 +1526,7 @@
         "label": "Sessões persistentes"
       },
       "tmuxAutoUpdate": {
-        "label": "Atualizar o tmux do Terminion automaticamente"
+        "label": "Atualizar o tmux do Terma automaticamente"
       },
       "detachedSessionTtl": {
         "label": "Encerrar sessões desanexadas inativas"

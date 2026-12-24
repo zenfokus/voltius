@@ -7,7 +7,7 @@
       "sqlitePath": "データベースファイル",
       "sqlitePathPlaceholder": "~/data/app.db",
       "browse": "参照…",
-      "urlInvalid": "Terminion が読み取れる接続 URL ではありません。postgres://、mysql://、mariadb://、sqlserver://、sqlite: のいずれかを使用してください。",
+      "urlInvalid": "Terma が読み取れる接続 URL ではありません。postgres://、mysql://、mariadb://、sqlserver://、sqlite: のいずれかを使用してください。",
       "urlNamedInstance": "SQL Server の名前付きインスタンスは動的ポートで待ち受けます。インスタンスのポートを URL に追加してください。",
       "pgpassImport": ".pgpass からインポート",
       "pgpassDesktopOnly": ".pgpass の読み取りはデスクトップアプリでのみ使用できます。",
@@ -38,11 +38,11 @@
       "caInvalid": "PEM 形式の証明書ではありません。-----BEGIN CERTIFICATE----- で始まる必要があります。",
       "caNeedsVerify": "証明書を検証する場合のみ使用されます。",
       "clientCertificate": "クライアント証明書",
-      "clientHint": "Terminion の身元の証明を求めるサーバー向けの設定です。証明書はホストとともに保存され、秘密鍵はパスワードと同じように保管庫に保存されます。",
+      "clientHint": "Terma の身元の証明を求めるサーバー向けの設定です。証明書はホストとともに保存され、秘密鍵はパスワードと同じように保管庫に保存されます。",
       "clientCertField": "証明書",
       "clientKey": "秘密鍵",
       "clientKeyInvalid": "暗号化されていない PEM 形式の秘密鍵ではありません。-----BEGIN PRIVATE KEY-----（または RSA / EC PRIVATE KEY）で始まる必要があります。",
-      "clientCertUnsupported": "Terminion では、{{engine}} はクライアント証明書に対応していません。",
+      "clientCertUnsupported": "Terma では、{{engine}} はクライアント証明書に対応していません。",
       "clientCertNeedsTls": "TLS がオンの場合のみ使用されます。",
       "sectionSafety": "安全設定",
       "environmentLabel": "環境",
@@ -53,7 +53,7 @@
         "production": "本番"
       },
       "readOnly": "読み取り専用",
-      "readOnlyHint": "Terminion からの変更をブロックします。確実に保証できるのは、読み取り専用のデータベースアカウントだけです。",
+      "readOnlyHint": "Terma からの変更をブロックします。確実に保証できるのは、読み取り専用のデータベースアカウントだけです。",
       "test": "テスト",
       "testTitle": "この設定で接続を開き、そのあと閉じます",
       "testSucceeded": "{{name}} に接続しました。",
@@ -886,7 +886,7 @@
         },
         "own": {
           "monitor": "モニター",
-          "workspace": "Terminion",
+          "workspace": "Terma",
           "workspaceTip": "このウィンドウの {{database}} への接続"
         },
         "column": {
@@ -1238,7 +1238,7 @@
       },
       "note": {
         "sqliteRebuild": "SQLite ではこの変更をその場で行えません。テーブルを手動で再構築する必要があるため、SQL は作成されません",
-        "sqliteRebuildLoses": "この SQLite テーブルを再構築すると {{features}} が失われます。Terminion はまだこれを引き継げません。この変更は SQL で行ってください。",
+        "sqliteRebuildLoses": "この SQLite テーブルを再構築すると {{features}} が失われます。Terma はまだこれを引き継げません。この変更は SQL で行ってください。",
         "generatedColumn": "生成列と IDENTITY 列の変更はスクリプト化されません。手動で行ってください",
         "unnamedConstraint": "名前のない制約は名前で削除できないため、SQL は作成されません",
         "indexNotRebuilt": "インデックス {{name}} は {{method}} を使用しており、SQL では再構築されません",
@@ -1407,7 +1407,7 @@
         "transaction": "先に開いているトランザクションをコミットまたはロールバックしてください。",
         "identitySqlite": "SQLite が列に自動で番号を振るのは、INTEGER PRIMARY KEY の場合のみです",
         "identityMssql": "SQL Server では、既存の列に IDENTITY を追加したり削除したりできません",
-        "notEditable": "Terminion ではまだ編集できません。そのままになります。",
+        "notEditable": "Terma ではまだ編集できません。そのままになります。",
         "commentSqlite": "SQLite にはコメント機能がありません",
         "onePrimaryKey": "このテーブルにはすでに主キーがあります",
         "pickTableFirst": "先に参照先のテーブルを選択してください",

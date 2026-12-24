@@ -6,7 +6,7 @@ export const DEFAULT_LIGHT_THEME_ID = "voltius-light";
 export const BUILT_IN_THEMES: AppTheme[] = [
   {
     id: "voltius",
-    name: "Terminion",
+    name: "Terma",
     builtIn: true,
     uiFontFamily: "'Inter Variable', system-ui, sans-serif",
     uiFontSize: 14,
@@ -123,7 +123,7 @@ export const BUILT_IN_THEMES: AppTheme[] = [
   },
   {
     id: "voltius-light",
-    name: "Terminion Light",
+    name: "Terma Light",
     builtIn: true,
     uiFontFamily: "'Inter Variable', system-ui, sans-serif",
     uiFontSize: 14,

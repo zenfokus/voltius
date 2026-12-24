@@ -340,13 +340,13 @@
           "desc": "Öffnet deinen Tresor beim Start, ohne danach zu fragen. Solange das aktiv ist, wird das Passwort im Schlüsselbund dieses Geräts gespeichert, wo es unter Linux und Windows andere Programme lesen können, die unter deinem Benutzer laufen. Schalte es aus, um es bei jedem Start einzugeben.",
           "enableTitle": "Masterpasswort merken",
           "enableBody": "Gib dein Masterpasswort ein, um es im Schlüsselbund dieses Geräts zu speichern.",
-          "systemAuthNeedsIt": "Benötigt „Masterpasswort merken“ auf diesem Gerät. Ohne das fragt Terminion beim Start und nach dem Sperren des Tresors nach deinem Masterpasswort; nur der Sperrbildschirm lässt sich per Systemauthentifizierung öffnen.",
+          "systemAuthNeedsIt": "Benötigt „Masterpasswort merken“ auf diesem Gerät. Ohne das fragt Terma beim Start und nach dem Sperren des Tresors nach deinem Masterpasswort; nur der Sperrbildschirm lässt sich per Systemauthentifizierung öffnen.",
           "removeFailed": "Das gespeicherte Masterpasswort konnte nicht aus dem Schlüsselbund des Systems entfernt werden.",
           "storeFailed": "Das Masterpasswort konnte nicht im Schlüsselbund des Systems gespeichert werden."
         },
         "title": "Sitzungssicherheit",
         "autoLockLabel": "Automatisch sperren bei Inaktivität",
-        "autoLockDesc": "Sperrt Terminion nach dieser Zeit ohne Aktivität oder sobald du die App verlässt.",
+        "autoLockDesc": "Sperrt Terma nach dieser Zeit ohne Aktivität oder sobald du die App verlässt.",
         "timeout": {
           "never": "Nie",
           "5min": "5 Minuten",
@@ -362,8 +362,8 @@
           "label": "Beim Sperren",
           "vault": "Tresor sperren (Sitzungen schließen)",
           "screen": "Bildschirm sperren (Sitzungen laufen weiter)",
-          "vaultDesc": "Entfernt deinen Tresorschlüssel aus dem Speicher. Offene Sitzungen werden geschlossen und Terminion lädt neu.",
-          "screenDesc": "Verdeckt Terminion, während Sitzungen, Portweiterleitungen und Übertragungen weiterlaufen."
+          "vaultDesc": "Entfernt deinen Tresorschlüssel aus dem Speicher. Offene Sitzungen werden geschlossen und Terma lädt neu.",
+          "screenDesc": "Verdeckt Terma, während Sitzungen, Portweiterleitungen und Übertragungen weiterlaufen."
         },
         "systemAuth": {
           "toggle": "Mit Systemauthentifizierung entsperren",
@@ -378,7 +378,7 @@
           "keyProtection": {
             "hardware": "An das TPM dieses Geräts gebunden.",
             "software": "An Windows Hello gebunden. Dieses Gerät hat kein nutzbares TPM, daher speichert Windows den Schlüssel in Software.",
-            "unknown": "An Windows Hello gebunden. Terminion konnte nicht prüfen, ob das TPM den Schlüssel hält."
+            "unknown": "An Windows Hello gebunden. Terma konnte nicht prüfen, ob das TPM den Schlüssel hält."
           },
           "bindNow": "Jetzt binden",
           "tpmRequired": "Dein Team verlangt einen TPM-gestützten Windows-Hello-Schlüssel; der Schlüssel dieses Geräts wird in Software gehalten.",
@@ -397,10 +397,10 @@
           }
         },
         "needsSystemAuth": "Schalte die Systemauthentifizierung ein, um ein Konto ohne Masterpasswort zu sperren.",
-        "immediateVaultWarning": "Mit „Tresor sperren“ schließt schon ein kurzes Verlassen von Terminion deine offenen Sitzungen. „Bildschirm sperren“ lässt sie weiterlaufen.",
+        "immediateVaultWarning": "Mit „Tresor sperren“ schließt schon ein kurzes Verlassen von Terma deine offenen Sitzungen. „Bildschirm sperren“ lässt sie weiterlaufen.",
         "policy": {
           "timeout": "Festgelegt von {{teams}}: höchstens {{duration}}.",
-          "timeoutImmediately": "Festgelegt von {{teams}}: sperren, sobald du Terminion verlässt.",
+          "timeoutImmediately": "Festgelegt von {{teams}}: sperren, sobald du Terma verlässt.",
           "vault": "Festgelegt von {{teams}}: „Tresor sperren“ ist vorgeschrieben."
         }
       },
@@ -460,7 +460,7 @@
         "errorSamePassword": "Das neue Passwort muss sich vom aktuellen unterscheiden",
         "successMsg": "Passwort erfolgreich geändert.",
         "successNote": "Du bist weiterhin angemeldet. Deine Tresoreinträge sind unverändert.",
-        "deviceUnlockDropped": "{{method}} kann Terminion auf diesem Gerät nicht mehr entsperren: Das neue Passwort konnte nicht gespeichert werden. Entsperre einmal mit deinem Master-Passwort, um es wieder einzuschalten.",
+        "deviceUnlockDropped": "{{method}} kann Terma auf diesem Gerät nicht mehr entsperren: Das neue Passwort konnte nicht gespeichert werden. Entsperre einmal mit deinem Master-Passwort, um es wieder einzuschalten.",
         "done": "Fertig",
         "changing": "Wird geändert…",
         "changeBtn": "Passwort ändern"
@@ -509,7 +509,7 @@
         "subOff": "Bei der Anmeldung auf einem neuen Gerät nach einem Code oder Passkey fragen",
         "subOn": "An. Die Anmeldung auf einem neuen Gerät verlangt einen zweiten Schritt",
         "intro": "Nach deinem Masterpasswort verlangt die Anmeldung auf einem neuen Gerät einen zweiten Schritt. Wähle eine Methode; die andere kannst du später hinzufügen.",
-        "introDevices": "Das Einschalten meldet deine anderen Geräte ab. Sie brauchen eine aktuelle Version von Terminion, um sich wieder anzumelden.",
+        "introDevices": "Das Einschalten meldet deine anderen Geräte ab. Sie brauchen eine aktuelle Version von Terma, um sich wieder anzumelden.",
         "continue": "Weiter",
         "scan": "Scanne das mit deiner Authenticator-App oder gib den Schlüssel unten dort ein.",
         "qrLabel": "QR-Code für deine Authenticator-App",
@@ -537,7 +537,7 @@
         "passkey": "Passkey",
         "passkeys": "Passkeys",
         "passkeySub": "Fingerabdruck, Gesicht oder Sicherheitsschlüssel, über deinen Browser",
-        "passkeyIntro": "Terminion öffnet deinen Browser, um den Passkey zu erstellen, und bringt dich dann hierher zurück.",
+        "passkeyIntro": "Terma öffnet deinen Browser, um den Passkey zu erstellen, und bringt dich dann hierher zurück.",
         "passkeyName": "Name, zum Beispiel Laptop",
         "passkeyCreate": "Im Browser fortfahren",
         "passkeyAdd": "Passkey hinzufügen",
@@ -557,7 +557,7 @@
       },
       "lockVault": {
         "label": "Jetzt sperren",
-        "sub": "Sperrt Terminion mit der oben gewählten Aktion"
+        "sub": "Sperrt Terma mit der oben gewählten Aktion"
       },
       "signOut": {
         "label": "Vom Cloud-Konto abmelden",
@@ -630,7 +630,7 @@
           "mdm": "Verwaltete Konfiguration (MDM)",
           "auditLogs": "Lokale Audit-Protokolle",
           "cloudSync": "Cloud-Synchronisierung, auch wenn deine Geräte nie gleichzeitig online sind",
-          "cloudBackup": "Verschlüsselte Sicherung in der Terminion Cloud",
+          "cloudBackup": "Verschlüsselte Sicherung in der Terma Cloud",
           "crossDeviceSessions": "Geräteübergreifende Sitzungen",
           "unlimitedVaults": "Unbegrenzt viele private Tresore",
           "terminalSharing_one": "Terminalfreigabe: 1 Sitzung, 1 Gast",
@@ -664,10 +664,10 @@
       }
     },
     "diagnostics": {
-      "intro": "Probleme mit Terminion? Erstelle einen Bericht und schick ihn an den Entwickler. Das hilft, Fehler zu finden, die schwer nachzustellen sind.",
+      "intro": "Probleme mit Terma? Erstelle einen Bericht und schick ihn an den Entwickler. Das hilft, Fehler zu finden, die schwer nachzustellen sind.",
       "troubleshootingTitle": "Fehlerbehebung",
       "verboseLabel": "Ausführliche Protokollierung (diese Sitzung)",
-      "verboseSub": "Zeichnet zusätzliche Details auf, um Probleme zu analysieren. Wird beim Neustart von Terminion auf normal zurückgesetzt.",
+      "verboseSub": "Zeichnet zusätzliche Details auf, um Probleme zu analysieren. Wird beim Neustart von Terma auf normal zurückgesetzt.",
       "verboseHint": "Die ausführliche Protokollierung ist an. So erfasst du das Problem:\n1. Stelle das Problem jetzt nach\n2. Komm zurück und erstelle einen Fehlerbericht",
       "reportTitle": "Fehlerbericht",
       "createButton": "Fehlerbericht erstellen",
@@ -675,7 +675,7 @@
       "createdButton": "Bericht gespeichert",
       "reportSub": "Enthält App-Protokolle und Systeminformationen. Enthält nie deine Passwörter, Schlüssel oder Terminalinhalte.",
       "whatsIncluded": "Was ist enthalten?",
-      "includedBody": "Enthalten:\n• App-Protokolle (was Terminion getan hat, ohne sensible Werte)\n• App-Version, Betriebssystem und aktive Plugins\nNICHT enthalten:\n• Passwörter, Tresorinhalte oder private Schlüssel\n• Terminalausgabe oder alles, was du eingegeben hast\nDer Bericht wird auf deinem Computer gespeichert. Nichts wird automatisch gesendet; du entscheidest, wo du ihn teilst.",
+      "includedBody": "Enthalten:\n• App-Protokolle (was Terma getan hat, ohne sensible Werte)\n• App-Version, Betriebssystem und aktive Plugins\nNICHT enthalten:\n• Passwörter, Tresorinhalte oder private Schlüssel\n• Terminalausgabe oder alles, was du eingegeben hast\nDer Bericht wird auf deinem Computer gespeichert. Nichts wird automatisch gesendet; du entscheidest, wo du ihn teilst.",
       "toastSaved": "Bericht gespeichert: {{name}}",
       "toastError": "Bericht konnte nicht erstellt werden: {{reason}}",
       "toastGenericError": "Etwas ist schiefgelaufen."
@@ -683,8 +683,8 @@
     "integrations": {
       "mcp": {
         "title": "MCP",
-        "desktopOnly": "Nur auf dem Desktop: MCP-Clients erreichen Terminion über einen lokalen Socket auf deinem Computer.",
-        "sub": "Erlaubt lokalen MCP-Clients (wie Claude Code), über einen privaten Socket auf jedem Host in deinem Tresor und auf diesem Computer Befehle auszuführen sowie Dateien zu lesen, zu schreiben und zu löschen, gespeicherte Verbindungen, Schlüssel und Identitäten anzulegen, zu ändern oder zu löschen, deine gespeicherten Snippets auf diesen Hosts auszuführen, SSH-Host-Schlüssel zu autorisieren, die von dir eingegebenen Befehle zu lesen, deine Dateiübertragungen einzusehen, abzubrechen oder zu wiederholen, zu sehen, welche deiner gespeicherten Hosts erreichbar sind, deine Terminal-Tabs und geteilten Bereiche neu anzuordnen, die Mitglieder und Einladungen deines Teams zu verwalten, deine Terminalsitzungen mit deinem Team zu teilen oder die Steuerung abzugeben, jede Einstellung dieser App zu lesen und zu ändern und dein Abo einzusehen. Die Freigabe erfolgt in diesem Client, nicht in Terminion. Standardmäßig aus. Außerdem kann er Plugins installieren, aktualisieren und entfernen sowie deine gespeicherten Objekte exportieren oder importieren.",
+        "desktopOnly": "Nur auf dem Desktop: MCP-Clients erreichen Terma über einen lokalen Socket auf deinem Computer.",
+        "sub": "Erlaubt lokalen MCP-Clients (wie Claude Code), über einen privaten Socket auf jedem Host in deinem Tresor und auf diesem Computer Befehle auszuführen sowie Dateien zu lesen, zu schreiben und zu löschen, gespeicherte Verbindungen, Schlüssel und Identitäten anzulegen, zu ändern oder zu löschen, deine gespeicherten Snippets auf diesen Hosts auszuführen, SSH-Host-Schlüssel zu autorisieren, die von dir eingegebenen Befehle zu lesen, deine Dateiübertragungen einzusehen, abzubrechen oder zu wiederholen, zu sehen, welche deiner gespeicherten Hosts erreichbar sind, deine Terminal-Tabs und geteilten Bereiche neu anzuordnen, die Mitglieder und Einladungen deines Teams zu verwalten, deine Terminalsitzungen mit deinem Team zu teilen oder die Steuerung abzugeben, jede Einstellung dieser App zu lesen und zu ändern und dein Abo einzusehen. Die Freigabe erfolgt in diesem Client, nicht in Terma. Standardmäßig aus. Außerdem kann er Plugins installieren, aktualisieren und entfernen sowie deine gespeicherten Objekte exportieren oder importieren.",
         "running": "Läuft",
         "quickSetup": {
           "title": "Schnelleinrichtung",
@@ -704,7 +704,7 @@
             "opencode": "OpenCode"
           },
           "help": {
-            "claudeCode": "Führe das einmal aus, um Terminion bei Claude Code zu registrieren. Der Server muss oben aktiviert sein, damit sich ein Client verbinden kann.",
+            "claudeCode": "Führe das einmal aus, um Terma bei Claude Code zu registrieren. Der Server muss oben aktiviert sein, damit sich ein Client verbinden kann.",
             "mcpServers": "Füge diesen Block in claude_desktop_config.json (Claude Desktop) oder .cursor/mcp.json (Cursor, Cline, Windsurf) ein. Der Server muss oben aktiviert sein, damit sich ein Client verbinden kann.",
             "vscode": "Füge diesen Block in .vscode/mcp.json ein. VS Code verwendet \"servers\", nicht \"mcpServers\": Ein Block im Cursor-Format lädt hier stillschweigend nichts.",
             "opencode": "Füge diesen Block in opencode.json (Projekt) oder ~/.config/opencode/opencode.json (global) ein."
@@ -746,8 +746,8 @@
           "apply": "Übernehmen",
           "later": "Später",
           "applyFailed": "{{count}} Einträge konnten nicht übernommen werden. Sie bleiben in der Liste.",
-          "removed": "Aus {{manager}} entfernt. Verknüpfung lösen? Die Kopie in Terminion bleibt.",
-          "conflict": "Auch in Terminion geändert",
+          "removed": "Aus {{manager}} entfernt. Verknüpfung lösen? Die Kopie in Terma bleibt.",
+          "conflict": "Auch in Terma geändert",
           "fields": {
             "username": "Benutzername",
             "password": "Passwort",
@@ -766,7 +766,7 @@
         "pluginInstallReview": "Schaltet den Zustimmungsbildschirm vor der Installation eines Plugins aus. Ein Plugin, das eine sensible Berechtigung anfordert, zeigt ihn trotzdem an.",
         "sessionTimeout": "Schaltet die automatische Sperre aus oder verlängert sie.",
         "lockAction": "Stellt das Sperren auf eine Bildschirmsperre um, die deinen Tresorschlüssel im Speicher behält.",
-        "systemAuthUnlock": "Lässt die Geräteanmeldung Terminion entsperren; dein Tresorschlüssel bleibt dabei im gesperrten Zustand im Schlüsselbund des Systems."
+        "systemAuthUnlock": "Lässt die Geräteanmeldung Terma entsperren; dein Tresorschlüssel bleibt dabei im gesperrten Zustand im Schlüsselbund des Systems."
       }
     },
     "about": {
@@ -786,7 +786,7 @@
       },
       "autoDownload": {
         "title": "Updates automatisch herunterladen",
-        "desc": "Neue Versionen im Hintergrund herunterladen. Terminion sucht in jedem Fall danach."
+        "desc": "Neue Versionen im Hintergrund herunterladen. Terma sucht in jedem Fall danach."
       },
       "whatsNew": {
         "title": "Neuigkeiten nach Updates anzeigen",
@@ -803,7 +803,7 @@
       "reportBug": "Fehler melden"
     },
     "sync": {
-      "voltiusCloud": "Terminion Cloud",
+      "voltiusCloud": "Terma Cloud",
       "local": {
         "pairSub": "Ohne Konto mit einem anderen Gerät in deinem Netzwerk synchronisieren.",
         "title": "Lokale Synchronisierung",
@@ -832,7 +832,7 @@
       },
       "notConnected": {
         "title": "Nicht angemeldet",
-        "sub": "Terminion Cloud hält deine Geräte synchron, auch wenn sie nicht gleichzeitig online sind, mit einer verschlüsselten Sicherung. Mit einem kostenlosen Konto werden deine Geräte automatisch gekoppelt.",
+        "sub": "Terma Cloud hält deine Geräte synchron, auch wenn sie nicht gleichzeitig online sind, mit einer verschlüsselten Sicherung. Mit einem kostenlosen Konto werden deine Geräte automatisch gekoppelt.",
         "signIn": "Anmelden"
       },
       "providersTitle": "Synchronisierungs-Plugins",
@@ -910,9 +910,9 @@
           "unreadable": "Die Kopie ist beschädigt und kann nicht gelesen werden"
         },
         "hint": {
-          "unavailable": "Meist nur vorübergehend. Terminion versucht es bei der nächsten Synchronisierung erneut.",
-          "undecryptable": "Das Gerät verwendet möglicherweise noch einen älteren Tresorschlüssel. Öffne Terminion dort, damit es eine neue Kopie hochlädt, oder entferne es hier, wenn du es nicht mehr nutzt.",
-          "unreadable": "Öffne Terminion auf diesem Gerät, damit es eine neue Kopie hochlädt, oder entferne es hier, wenn du es nicht mehr nutzt."
+          "unavailable": "Meist nur vorübergehend. Terma versucht es bei der nächsten Synchronisierung erneut.",
+          "undecryptable": "Das Gerät verwendet möglicherweise noch einen älteren Tresorschlüssel. Öffne Terma dort, damit es eine neue Kopie hochlädt, oder entferne es hier, wenn du es nicht mehr nutzt.",
+          "unreadable": "Öffne Terma auf diesem Gerät, damit es eine neue Kopie hochlädt, oder entferne es hier, wenn du es nicht mehr nutzt."
         },
         "changed": "Geändert {{time}}",
         "lastSynced": "Zuletzt gelesen {{time}}",
@@ -1096,11 +1096,11 @@
       },
       "deepLinkInstall": {
         "title": "Dieses Plugin installieren?",
-        "body": "Dieser Link installiert ein Plugin. Ein Plugin führt Code in Terminion mit den unten aufgeführten Berechtigungen aus.",
+        "body": "Dieser Link installiert ein Plugin. Ein Plugin führt Code in Terma mit den unten aufgeführten Berechtigungen aus.",
         "summary": "{{name}} {{version}} von {{author}}",
         "source": "Aus dem Katalog {{source}}.",
         "action": "Installieren",
-        "failed": "Dieser Link nennt kein Plugin, das Terminion installieren kann"
+        "failed": "Dieser Link nennt kein Plugin, das Terma installieren kann"
       },
       "permissionModal": {
         "installTitle": "{{name}} installieren?",
@@ -1134,7 +1134,7 @@
           "hostExec": { "label": "Beliebige Befehle auf deinen Hosts ausführen", "description": "Beliebige Befehle als du auf jedem geöffneten Host und auf diesem Computer ausführen und ihre Ausgabe lesen. Das ist voller Shell-Zugriff: Es kann Geheimnisse lesen, die Konfiguration ändern und Daten dauerhaft zerstören." },
           "audit": { "label": "Audit-Ereignisse aufzeichnen", "description": "Einträge in dein Audit-Protokoll schreiben, die beschreiben, was es getan hat. Bei einem Host in einem Team-Tresor werden diese Einträge auch an den Server dieses Teams gesendet." },
           "auditRead": { "label": "Das Aktivitätsprotokoll lesen", "description": "Das Aktivitätsprotokoll dieses Geräts lesen, einschließlich der erreichten Hosts, der berührten Dateien und dessen, was andere Plugins getan haben. Wird ein Team angegeben, liest es auch das serverseitige Protokoll dieses Teams, also die Aktivität aller Mitglieder." },
-          "mcpContribute": { "label": "Tools für externe KI-Agenten bereitstellen", "description": "Lässt dieses Plugin eigene Befehle zum Terminion-MCP-Server hinzufügen, sodass jeder verbundene externe KI-Agent sie ausführen kann, mit den Berechtigungen dieses Plugins." },
+          "mcpContribute": { "label": "Tools für externe KI-Agenten bereitstellen", "description": "Lässt dieses Plugin eigene Befehle zum Terma-MCP-Server hinzufügen, sodass jeder verbundene externe KI-Agent sie ausführen kann, mit den Berechtigungen dieses Plugins." },
           "vaultsRead": { "label": "Deine Tresore sehen", "description": "Die Namen deiner Tresore, einschließlich Team-Tresoren, und ihre Organisation sehen." },
           "vaultsWrite": { "label": "Tresore anlegen und löschen", "description": "Deine Tresore anlegen, umbenennen und löschen. Das Löschen eines Tresors kann alles darin Abgelegte löschen." },
           "foldersRead": { "label": "Deine Ordner sehen", "description": "Die Ordner sehen, in denen du Hosts, Schlüssel, Portweiterleitungen und Snippets organisierst." },
@@ -1171,7 +1171,7 @@
           "settingsRead": { "label": "App-Einstellungen lesen", "description": "Jede Einstellung dieser App und ihren aktuellen Wert sehen." },
           "settingsWrite": { "label": "App-Einstellungen ändern", "description": "Jede Einstellung dieser App ändern, auch solche, die eine Schutzfunktion ausschalten." },
           "accountRead": { "label": "Dein Abo lesen", "description": "Deinen Tarif, den Status der Testphase, Plätze und den Abrechnungsstatus sehen." },
-          "pluginsManage": { "label": "Plugins verwalten", "description": "Plugins installieren, aktualisieren, entfernen, aktivieren und deaktivieren sowie Marktplatz-Quellen hinzufügen. Ein installiertes Plugin führt Code in Terminion mit den Berechtigungen aus, die es angibt." },
+          "pluginsManage": { "label": "Plugins verwalten", "description": "Plugins installieren, aktualisieren, entfernen, aktivieren und deaktivieren sowie Marktplatz-Quellen hinzufügen. Ein installiertes Plugin führt Code in Terma mit den Berechtigungen aus, die es angibt." },
           "importExportRead": { "label": "Deine Daten exportieren", "description": "Verbindungen, Identitäten, SSH-Schlüssel, Snippets und Portweiterleitungsregeln exportieren. Pakete mit Passwörtern oder privaten Schlüsseln lassen sich nur verschlüsselt exportieren." },
           "importExportWrite": { "label": "Daten importieren", "description": "Verbindungen, Identitäten, SSH-Schlüssel, Snippets und Portweiterleitungsregeln in einen Tresor importieren. Vorhandene Einträge werden nie überschrieben." },
           "databaseRead": { "label": "Deine offenen Datenbanken sehen", "description": "Die geöffneten Datenbank-Tabs auflisten und ihre Schemas lesen: Tabellen, Views und Spaltentypen. Liest nie Tabellendaten." },
@@ -1194,7 +1194,7 @@
     "devices": {
       "fileAccess": {
         "title": "Dateizugriff",
-        "enable": { "title": "Meinen Geräten erlauben, Dateien auf diesem Computer zu öffnen", "desc": "Deine anderen Terminion-Geräte können die Ordner unten per SFTP durchsuchen. Standardmäßig aus." },
+        "enable": { "title": "Meinen Geräten erlauben, Dateien auf diesem Computer zu öffnen", "desc": "Deine anderen Terma-Geräte können die Ordner unten per SFTP durchsuchen. Standardmäßig aus." },
         "folders": "Freigegebene Ordner",
         "addFolder": "Ordner hinzufügen",
         "noFolders": "Füge einen Ordner hinzu, um ihn für deine Geräte freizugeben.",
@@ -1268,9 +1268,9 @@
     "hosts": {
       "sshLinks": {
         "title": "ssh://-Links",
-        "toggle": "ssh://-Links mit Terminion öffnen",
-        "desc": "Links wie ssh://user@host:22 öffnen die Schnellverbindung bereits ausgefüllt; auf Verbinden drückst du weiterhin selbst. Ausschalten entfernt Terminion als Handler für dein Benutzerkonto.",
-        "overridden": "Windows öffnet ssh://-Links mit einer anderen App, die du unter Einstellungen › Apps › Standard-Apps gewählt hast. Setze diese Auswahl dort zurück, damit Terminion sie öffnet.",
+        "toggle": "ssh://-Links mit Terma öffnen",
+        "desc": "Links wie ssh://user@host:22 öffnen die Schnellverbindung bereits ausgefüllt; auf Verbinden drückst du weiterhin selbst. Ausschalten entfernt Terma als Handler für dein Benutzerkonto.",
+        "overridden": "Windows öffnet ssh://-Links mit einer anderen App, die du unter Einstellungen › Apps › Standard-Apps gewählt hast. Setze diese Auswahl dort zurück, damit Terma sie öffnet.",
         "unsupported": {
           "store": "Die Microsoft-Store-Version kann keine ssh://-Links übernehmen: Windows schließt Store-Apps von diesen Einstellungen aus. Der Installer von voltius.app kann es.",
           "platform": "Unter macOS nicht verfügbar."
@@ -1341,14 +1341,14 @@
       },
       "persistentSessions": {
         "title": "Dauerhafte Sitzungen",
-        "desc": "Hält deine Shell und laufende Prozesse über Verbindungsabbrüche hinweg am Leben, indem die entfernte Shell in tmux läuft (ersatzweise screen). Erfordert tmux oder screen auf dem Host. Lässt sich pro Host unter „Erweitert“ in den Einstellungen der Verbindung überschreiben. Hat der Host kein tmux, kann Terminion in den Einstellungen des Hosts ein eigenes installieren (ohne Root-Rechte)."
+        "desc": "Hält deine Shell und laufende Prozesse über Verbindungsabbrüche hinweg am Leben, indem die entfernte Shell in tmux läuft (ersatzweise screen). Erfordert tmux oder screen auf dem Host. Lässt sich pro Host unter „Erweitert“ in den Einstellungen der Verbindung überschreiben. Hat der Host kein tmux, kann Terma in den Einstellungen des Hosts ein eigenes installieren (ohne Root-Rechte)."
       },
       "tmuxAutoUpdate": {
-        "title": "tmux von Terminion automatisch aktualisieren",
-        "desc": "Auf Hosts, auf denen Terminion tmux installiert hat, beim Verbinden neue Versionen installieren. Laufende Sitzungen behalten ihre Version, bis sie enden. Jeder Download wird mit der Prüfsumme abgeglichen, die mit dieser Terminion-Version ausgeliefert wird. Ausschalten, um nur über die Einstellungen des Hosts zu aktualisieren."
+        "title": "tmux von Terma automatisch aktualisieren",
+        "desc": "Auf Hosts, auf denen Terma tmux installiert hat, beim Verbinden neue Versionen installieren. Laufende Sitzungen behalten ihre Version, bis sie enden. Jeder Download wird mit der Prüfsumme abgeglichen, die mit dieser Terma-Version ausgeliefert wird. Ausschalten, um nur über die Einstellungen des Hosts zu aktualisieren."
       },
       "voltiusTmux": {
-        "title": "Von Terminion installiertes tmux",
+        "title": "Von Terma installiertes tmux",
         "desc": "tmux {{active}} · ~/.voltius/bin",
         "available": "{{pin}} verfügbar",
         "stillUsed_one": "{{old}} wird noch von {{count}} Sitzung verwendet und entfernt, sobald sie endet",
@@ -1378,7 +1378,7 @@
       "sshConfig": {
         "switch": {
           "title": "Laufend aus ~/.ssh/config synchronisieren",
-          "desc": "Hosts aus deiner Konfiguration werden in Terminion angelegt und auf allen deinen Computern aktuell gehalten. Nützlich, wenn ein Tool die Konfiguration schreibt (gcloud, MDM…)."
+          "desc": "Hosts aus deiner Konfiguration werden in Terma angelegt und auf allen deinen Computern aktuell gehalten. Nützlich, wenn ein Tool die Konfiguration schreibt (gcloud, MDM…)."
         },
         "vault": {
           "title": "Tresor",
@@ -1394,8 +1394,8 @@
         },
         "off": {
           "title": "Laufende Synchronisierung ausschalten?",
-          "message_one": "Der verwaltete Host bleibt in Terminion und wird zu einem normalen Host: Er folgt ~/.ssh/config auf keinem deiner Computer mehr.",
-          "message_other": "Die {{count}} verwalteten Hosts bleiben in Terminion und werden zu normalen Hosts: Sie folgen ~/.ssh/config auf keinem deiner Computer mehr.",
+          "message_one": "Der verwaltete Host bleibt in Terma und wird zu einem normalen Host: Er folgt ~/.ssh/config auf keinem deiner Computer mehr.",
+          "message_other": "Die {{count}} verwalteten Hosts bleiben in Terma und werden zu normalen Hosts: Sie folgen ~/.ssh/config auf keinem deiner Computer mehr.",
           "confirm": "Ausschalten"
         },
         "dialog": {
@@ -1513,7 +1513,7 @@
         "label": "Dauerhafte Sitzungen"
       },
       "tmuxAutoUpdate": {
-        "label": "tmux von Terminion automatisch aktualisieren"
+        "label": "tmux von Terma automatisch aktualisieren"
       },
       "detachedSessionTtl": {
         "label": "Inaktive getrennte Sitzungen schließen"

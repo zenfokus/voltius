@@ -69,9 +69,9 @@ export default function AboutSection() {
           data-settings-card
           className={`${SETTINGS_SURFACE} px-4 py-3 flex items-center gap-3`}
         >
-          <LogoBadge size={10} />
+          <LogoBadge size={10} bare />
           <div>
-            <p className="text-sm font-medium text-(--t-text-primary)">Terminion</p>
+            <p className="text-sm font-medium text-(--t-text-primary)">Terma</p>
             <p className="text-xs mt-0.5 text-(--t-text-dim)">
               {appVersion ? `v${appVersion}` : t("settings.about.loading")}
             </p>

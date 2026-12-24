@@ -192,7 +192,7 @@ pub fn run() {
     let mut builder = tauri::Builder::default();
 
     // Must be the first plugin registered (the plugin's own requirement).
-    // Without it a second launch — the user clicking the icon while Voltius is
+    // Without it a second launch — the user clicking the icon while Terma is
     // already running — spawns a process that cannot create its webview,
     // because WebView2 refuses the user-data folder the live instance holds
     // ("failed to create webview: 0x800700AA, resource in use"), leaving a dead

@@ -116,7 +116,7 @@
     "convert": {
       "title": "Sdílet „{{vault}}“ s dalšími lidmi?",
       "body": "Tím se váš soukromý trezor změní na týmový. Vše, co už obsahuje, se přesune, takže to uvidí i lidé, které přidáte.",
-      "offlineWarning": "Lze ho otevřít jen při připojení Terminionu k synchronizačnímu serveru — přístup offline není možný.",
+      "offlineWarning": "Lze ho otevřít jen při připojení aplikace Terma k synchronizačnímu serveru — přístup offline není možný.",
       "keyCustody": "Každý, koho přidáte, dostane kopii jeho klíče. Pozdějším odebráním mu ji nevezmete.",
       "change": "Později ho můžete opět nastavit jako soukromý — tím všem odeberete přístup, ale ne kopie, které už mají.",
       "cancel": "Zrušit",
@@ -257,7 +257,7 @@
       "copyInviteLink": "Kopírovat odkaz pozvánky",
       "revoke": "Zrušit pozvánku",
       "remove": "Odebrat z trezoru",
-      "inviteLinkCopied": "Odkaz pozvánky zkopírován — otevře pozvánku ve Terminionu."
+      "inviteLinkCopied": "Odkaz pozvánky zkopírován — otevře pozvánku v aplikaci Terma."
     },
     "cta": {
       "signInTitle": "Pro týmové funkce se přihlaste",
@@ -340,7 +340,7 @@
     },
     "enrollment": {
       "title": "Registrace zařízení",
-      "explainer": "Jeden firemní token pro nasazení Terminionu pomocí Ansible nebo MDM. Lidé, kteří ho použijí, požádají o vstup do týmu {{team}}.",
+      "explainer": "Jeden firemní token pro nasazení aplikace Terma pomocí Ansible nebo MDM. Lidé, kteří ho použijí, požádají o vstup do týmu {{team}}.",
       "domainsLabel": "Povolené e-mailové domény",
       "domainPlaceholder": "Přidat doménu",
       "removeDomain": "Odebrat {{domain}}",
@@ -407,7 +407,7 @@
         "forbidden": "Nemáte oprávnění spravovat registraci zařízení."
       },
       "copyLink": "Kopírovat odkaz",
-      "copyLinkTitle": "Zkopírovat odkaz, který otevře Terminion na této registraci"
+      "copyLinkTitle": "Zkopírovat odkaz, který otevře Terma na této registraci"
     },
     "offboarding": {
       "removeTitle_one": "Odebrat {{names}} z tohoto týmu?",
@@ -444,7 +444,7 @@
       "maxLabel": "Zamknout nejpozději po",
       "forceVault": "Vyžadovat „Zamknout trezor“",
       "forceVaultDesc": "Členové nemohou zvolit zamčení obrazovky, takže zamčení vždy odstraní klíč trezoru z paměti.",
-      "immediateVaultWarning": "Při volbě „Okamžitě“ se zámkem trezoru se otevřené relace členů zavřou pokaždé, když opustí Terminion, i jen na chvíli.",
+      "immediateVaultWarning": "Při volbě „Okamžitě“ se zámkem trezoru se otevřené relace členů zavřou pokaždé, když opustí Terma, i jen na chvíli.",
       "appliesToAll": "Platí pro všechny členy včetně vás.",
       "requireTpm": "Vyžadovat TPM pro Windows Hello",
       "requireTpmDesc": "Členové na Windows mohou odemknout trezor přes Windows Hello, jen pokud klíč Windows Hello drží TPM zařízení. Ostatní platformy se to netýká.",
@@ -540,7 +540,7 @@
     },
     "devicePolicy": {
       "title": "Zásady zařízení",
-      "empty": "Uzamkněte nastavení ve Terminionu každého člena. Používá stejný formát jako policy.json.",
+      "empty": "Uzamkněte nastavení v aplikaci Terma každého člena. Používá stejný formát jako policy.json.",
       "locked_one": "Uzamčeno: {{count}}",
       "locked_few": "Uzamčeno: {{count}}",
       "locked_many": "Uzamčeno: {{count}}",
@@ -560,7 +560,7 @@
       "export": "Exportovat",
       "clear": "Vymazat",
       "lapsed": "Import zásady vyžaduje tarif Business.",
-      "olderVersions": "Starší verze Terminion uplatňují jen nastavení zámku aplikace.",
+      "olderVersions": "Starší verze Terma uplatňují jen nastavení zámku aplikace.",
       "loadFailed": "Zásady zařízení se nepodařilo načíst.",
       "rangeMin": "min. {{value}}",
       "rangeMax": "max. {{value}}",
@@ -571,12 +571,12 @@
       "fixErrors_many": "Opravte {{count}} chyby v souboru a importujte ho znovu. Varování ukládání nebrání.",
       "fixErrors_other": "Opravte {{count}} chyb v souboru a importujte ho znovu. Varování ukládání nebrání.",
       "warningsOnly": "Varování ukládání nebrání.",
-      "replaces": "Uložením se nahradí týmová zásada ve Terminionu každého člena.",
+      "replaces": "Uložením se nahradí týmová zásada v aplikaci Terma každého člena.",
       "save": "Uložit zásadu",
       "saving": "Ukládání týmové zásady…",
       "saved": "Týmová zásada uložena",
       "clearTitle": "Vymazat týmovou zásadu?",
-      "clearMessage": "Terminion každého člena se vrátí k vlastnímu nastavení. Tím se odstraní i výše uvedené limity zámku aplikace.",
+      "clearMessage": "Terma každého člena se vrátí k vlastnímu nastavení. Tím se odstraní i výše uvedené limity zámku aplikace.",
       "clearConfirm": "Vymazat zásadu",
       "clearing": "Mazání týmové zásady…",
       "cleared": "Týmová zásada vymazána",
@@ -586,9 +586,9 @@
         "unknownKey": "tato verze nezná; novější verze ho mohou používat",
         "type": "má hodnotu, kterou toto nastavení nepřijímá",
         "range": "má rozsah, který toto nastavení nepřijímá",
-        "newerVersion": "Tento soubor vyžaduje novější verzi Terminion",
+        "newerVersion": "Tento soubor vyžaduje novější verzi Terma",
         "file": "Tento soubor není platný policy.json",
-        "plainTimeout": "platí jen v novějších verzích Terminion. Starší vyžadují maximum: {{example}}"
+        "plainTimeout": "platí jen v novějších verzích Terma. Starší vyžadují maximum: {{example}}"
       }
     },
     "joinRequests": {

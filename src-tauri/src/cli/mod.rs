@@ -177,13 +177,13 @@ fn queue(dir: &Path, change: Change, out: &mut Output) -> Result<(), CliError> {
     };
     pending::append(dir, change).map_err(CliError::Io)?;
     out.line(format!(
-        "Queued: {what}. Applies when Terminion next opens or regains focus."
+        "Queued: {what}. Applies when Terma next opens or regains focus."
     ));
     Ok(())
 }
 
 #[derive(Parser, Debug)]
-#[command(name = "voltius-cli", version, about = "Terminion command line")]
+#[command(name = "voltius-cli", version, about = "Terma command line")]
 struct Cli {
     /// Print machine-readable JSON
     #[arg(long, global = true)]
@@ -217,9 +217,9 @@ enum Command {
     },
     /// Show who is signed in
     Whoami,
-    /// Sign this user in to their Terminion account
+    /// Sign this user in to their Terma account
     Login(LoginArgs),
-    /// Sign this user out and remove their Terminion data from this device
+    /// Sign this user out and remove their Terma data from this device
     Logout,
     /// List the devices signed in to this account, or sign one out
     Sessions(SessionsArgs),

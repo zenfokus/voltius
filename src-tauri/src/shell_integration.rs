@@ -513,7 +513,7 @@ pub fn tmux_session_key(session_id: &str) -> String {
 /// The wrapper is meant to be invisible to whatever the user runs inside it, so
 /// it also gives up the prefix key: `prefix None` leaves `C-b` to the user's own
 /// tmux instead of being swallowed by ours (#159). Nothing here needs a prefix —
-/// the status line is off and every Voltius command addresses the session by
+/// the status line is off and every Terma command addresses the session by
 /// name over its `-L voltius*` socket. It is set two ways because a config file
 /// is only read when the server starts: `-f` covers a cold server, and the
 /// `set -g` push covers one an earlier session already left running. Both are
@@ -1410,7 +1410,7 @@ mod tests {
     fn persistent_probe_detects_both_multiplexers() {
         let script = decode_bootstrap(&persistent_probe_command("voltius_s1"));
         assert!(script.contains(&format!("{TMUX_FIND}{TMUX_PICK}if F voltius_s1; then")));
-        // No multiplexer means none a new session could use, the Voltius copy included.
+        // No multiplexer means none a new session could use, the Terma copy included.
         assert!(script.contains("elif P; [ -z \"$T\" ]; then\n  printf VOLTIUS_NOMUX"));
         // Dead screen entries must not read as present (attach -x would fail).
         assert!(script.contains("screen -wipe"));

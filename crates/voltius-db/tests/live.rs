@@ -3285,7 +3285,7 @@ async fn ended_while_sleeping(
         assert!(seen.running_ms.is_some_and(|ms| ms < 60_000), "{seen:?}");
         assert_eq!(current_ids(&activity), [monitor_id]);
         if named {
-            assert_eq!(seen.application.as_deref(), Some("Voltius"), "{seen:?}");
+            assert_eq!(seen.application.as_deref(), Some("Terma"), "{seen:?}");
         }
         let stale = EndTarget {
             started: Some("1999-01-01T00:00:00.000Z".into()),

@@ -237,7 +237,7 @@
     "myDevices": {
       "title": "Meine Geräte",
       "fileAccessOff": "Dateizugriff ist auf diesem Gerät ausgeschaltet",
-      "needsAccount": "Für den Dateizugriff zwischen deinen Geräten brauchst du ein Terminion-Konto.",
+      "needsAccount": "Für den Dateizugriff zwischen deinen Geräten brauchst du ein Terma-Konto.",
       "offlineSeen": "Offline · gesehen {{ago}}",
       "offline": "Offline",
       "routeChip": "{{route}} · {{ms}} ms",

@@ -1,14 +1,19 @@
-import LogoSvg from "/logo.svg?react";
+import LogoSvg from "@/assets/terma-logo.svg?react";
 
 interface Props {
   size?: number;
   className?: string;
   active?: boolean;
   borderRadius?: string;
+  /** Mark only, without the framed tile (onboarding, splash, about). */
+  bare?: boolean;
 }
 
-export default function LogoBadge({ size = 12, className = "", active = true, borderRadius }: Props) {
+export default function LogoBadge({ size = 12, className = "", active = true, borderRadius, bare = false }: Props) {
   const px = size * 4;
+  if (bare) {
+    return <LogoSvg className={className} width={px} height={px} style={{ display: "inline-block", width: px, height: px }} />;
+  }
   const radius = borderRadius ?? `${size}px`;
   const borderWidth = Math.max(1, Math.round(size / 6));
   return (

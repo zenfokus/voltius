@@ -5,7 +5,7 @@
         <item quantity="one">%d Port weitergeleitet</item>
         <item quantity="other">%d Ports weitergeleitet</item>
     </plurals>
-    <string name="session_notification_text">Tippen, um zu Introitus zurückzukehren</string>
+    <string name="session_notification_text">Tippen, um zu Terma zurückzukehren</string>
     <plurals name="session_notification_title">
         <item quantity="one">%d SSH-Sitzung verbunden</item>
         <item quantity="other">%d SSH-Sitzungen verbunden</item>

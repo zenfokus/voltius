@@ -237,7 +237,7 @@
     "myDevices": {
       "title": "My devices",
       "fileAccessOff": "File access is off on this device",
-      "needsAccount": "File access between your devices needs a Terminion account.",
+      "needsAccount": "File access between your devices needs a Terma account.",
       "offlineSeen": "Offline · seen {{ago}}",
       "offline": "Offline",
       "routeChip": "{{route}} · {{ms}} ms",

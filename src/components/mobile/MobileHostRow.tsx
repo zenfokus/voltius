@@ -7,7 +7,7 @@ import { ConnectionAvatar } from "@/components/shared/ConnectionAvatar";
 import { PreviewSubtitle } from "@/components/preview/PreviewHint";
 import { ManagedBadge } from "@/components/sshConfig/ManagedHost";
 import { EnvironmentPill } from "@/components/shared/HostPill";
-import { databaseSubtitle, isDatabaseProtocol } from "@/utils/connectionType";
+import { hostCardSubtitle } from "./hostCardSubtitle";
 import type { Connection } from "@/types";
 import MobileListRow from "./MobileListRow";
 
@@ -47,10 +47,8 @@ export default function MobileHostRow({
   const isSerial = c.connection_type === "serial";
   const showPingDot = !isSerial && pingEnabled && !c.ping_disabled;
 
-  const named = !!c.name?.trim();
   const name = connectionDisplayName(c);
-  // Unnamed hosts already show "user@host" as their display name — don't repeat it.
-  const subtitle = !c.host ? "" : isDatabaseProtocol(c) ? databaseSubtitle(c) : named ? `${c.username ? `${c.username}@` : ""}${c.host}${c.port !== 22 ? `:${c.port}` : ""}` : "";
+  const subtitle = hostCardSubtitle(c, name);
   const latency = showPingDot && pingStatus === "up" && pingLatency !== undefined ? `${pingLatency} ms` : null;
 
   return (

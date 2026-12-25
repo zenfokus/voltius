@@ -80,3 +80,10 @@ test("Groups opens the existing folder navigation with large rows", async () => 
   await act(async () => {});
   expect(ids(container)).toEqual(["filed"]);
 });
+
+test("unnamed host card shows its address only once", () => {
+  useConnectionStore.setState({ connections: [host("unnamed", { name: "", port: 2222 })] });
+  const { container } = render(<MobileHostsScreen />);
+  expect(within(container).getAllByText("root@unnamed.example:2222")).toHaveLength(1);
+  expect(container.textContent).not.toContain("root@unnamed.example:2222root@");
+});

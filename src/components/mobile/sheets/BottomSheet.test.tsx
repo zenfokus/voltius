@@ -33,3 +33,21 @@ test("titled_sheet_keeps_its_48px_title_row", () => {
   expect(handle.className).toContain("min-h-12");
   expect(handle.textContent).toBe("web-01");
 });
+
+test("sheet tracks the usable viewport above the keyboard and keeps its body shrinkable", () => {
+  const previous = Object.getOwnPropertyDescriptor(window, "visualViewport");
+  Object.defineProperty(window, "visualViewport", { configurable: true, value: {
+    height: 320, offsetTop: 40, addEventListener() {}, removeEventListener() {},
+  } });
+  try {
+    render(<BottomSheet onClose={() => {}} title="Sessions"><div style={{ height: 1000 }} /></BottomSheet>);
+    const sheet = document.querySelector<HTMLElement>("[data-mobile-sheet]")!;
+    expect(sheet.style.height).toBe("320px");
+    expect(sheet.style.top).toBe("40px");
+    expect(document.querySelector("[data-mobile-sheet-panel]")!.className).toContain("min-h-0");
+    expect(document.querySelector("[data-mobile-sheet-body]")!.className).toContain("min-h-0 overflow-y-auto");
+  } finally {
+    if (previous) Object.defineProperty(window, "visualViewport", previous);
+    else Reflect.deleteProperty(window, "visualViewport");
+  }
+});

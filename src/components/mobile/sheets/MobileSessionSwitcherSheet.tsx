@@ -16,7 +16,7 @@ export default function MobileSessionSwitcherSheet({ onClose }: { onClose: () =>
   const setActive = useSessionStore((s) => s.setActive);
   return (
     <BottomSheet title={t("mobile.terminalTopBar.sessions", { count: sessions.length })} onClose={onClose}>
-      <div className="max-h-[60vh] overflow-y-auto flex flex-col gap-2" data-mobile-session-switcher>
+      <div className="flex flex-col gap-2" data-mobile-session-switcher>
         {sessions.map((session) => (
           <div key={session.id} className="flex items-center rounded-2xl px-2" style={mobileChipStyle(session.id === activeId)}>
             <button data-mobile-switch-session={session.id} aria-current={session.id === activeId ? "true" : undefined}

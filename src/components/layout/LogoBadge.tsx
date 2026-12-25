@@ -12,7 +12,7 @@ interface Props {
 export default function LogoBadge({ size = 12, className = "", active = true, borderRadius, bare = false }: Props) {
   const px = size * 4;
   if (bare) {
-    return <LogoSvg className={className} width={px} height={px} style={{ display: "inline-block", width: px, height: px }} />;
+    return <LogoSvg className={className} width={px * 1.5} height={px * 1.5} style={{ display: "inline-block", width: px * 1.5, height: px * 1.5 }} />;
   }
   const radius = borderRadius ?? `${size}px`;
   const borderWidth = Math.max(1, Math.round(size / 6));

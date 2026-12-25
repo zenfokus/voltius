@@ -280,7 +280,7 @@ export default function BottomSheet({ onClose, children, title, footer }: {
       />
       <div
         ref={panelRef}
-        className="relative rounded-t-2xl max-h-[80%] flex flex-col"
+        className="relative rounded-t-2xl min-h-0 max-h-[80%] flex flex-col"
         data-mobile-sheet-panel
         style={{
           background: "var(--t-bg-elevated)",
@@ -304,7 +304,7 @@ export default function BottomSheet({ onClose, children, title, footer }: {
           <div className="w-9 h-1 rounded-full" style={{ background: "var(--t-border)" }} />
           {title && <div className="text-sm font-semibold mt-2 text-(--t-text-primary)">{title}</div>}
         </div>
-        <div ref={bodyRef} className="overflow-y-auto overscroll-contain px-2 pb-2" data-mobile-sheet-body>
+        <div ref={bodyRef} className="min-h-0 overflow-y-auto overscroll-contain px-2 pb-2" data-mobile-sheet-body>
           {children}
         </div>
         {footer && <div className="shrink-0" data-mobile-sheet-footer>{footer}</div>}
